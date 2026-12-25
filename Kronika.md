@@ -36,7 +36,7 @@ W 1748 roku urzędnicy spisali majątek starostwa. Dzięki nim znamy prawie ws
 
 W 1753 roku w parafii w Borzyszkowach policzono ludzi. W Borowym Młynie było 185 dusz, w tym sześć wyznania luterskiego. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Proboszcz Jan Gotfryd Bork zapisał w tamtych latach, że najpierw stał tu młyn, a wieś zbudowano przy nim później. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
-Jego zapiski wydał w 1905 roku Konstanty Kościński. Dodał nazwy pól: Borowa niwa, Chojamy, Ostrów, Kaliska, Pieczyska. Jedna łąka nazywała się Okop. Kościński myślał, że to ślad ludzi z bardzo dawnych czasów. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+Jego zapiski wydał w 1905 roku Konstanty Kościński. Dodał nazwy pól: Borowa niwa, Ostrów, Kaliska, Pieczyska i jeszcze pole „Chojami nazwane”. Jedna łąka nazywała się Okop. Kościński myślał, że to ślad ludzi z bardzo dawnych czasów. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
 ### Pstrągi, niewód i żyto
 
