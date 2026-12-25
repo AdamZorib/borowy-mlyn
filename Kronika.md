@@ -186,7 +186,7 @@ W 1920 roku wieś znalazła się w Polsce, tuż przy granicy. O tym, jak ta 
 
 Najstarszy zapis, jaki znaleźliśmy, jest z 12 grudnia 1924 roku. Jakiś parafianin napisał do gazety w Chojnicach. Parafię chciano przepołowić, „lecz kochany ludek miejscowy kijami odpędziwszy straż niemiecką, wytknął sobie granice”. Polska zyskała na tym „trzy leśniczówki wykwintnego lasu”. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
-Jedno nazwisko autor podał. To Wiktor Kulerski, znany wydawca gazet. Miał chcieć podziału parafii. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Nie ma za to daty, liczby ludzi ani nazwiska nikogo, kto trzymał kij. O palikach i strzałach autor nie wspomina.
+Przy sporze o granicę autor podał jedno nazwisko. To Wiktor Kulerski, znany wydawca gazet. Miał chcieć podziału parafii. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Nie ma za to daty, liczby ludzi ani nazwiska nikogo, kto trzymał kij. O palikach i strzałach autor nie wspomina. Późny opis pokazuje Kulerskiego inaczej. Według niego delegacja ze wsi pojechała do komisji w Toruniu i tam to on zajął się sprawą granicy. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
 
 ![„Kijami odpędziwszy straż niemiecką”](assets/1924_kijami.webp)
 
@@ -200,13 +200,13 @@ W 1932 roku, przy poświęceniu strzelnicy, wójt Słomiński z Glisna chwali
 
 ### Co dopowiedziano później
 
-Dziś mówi się o „wojnie palikowej”. W najbardziej znanej opowieści jest 16 lutego 1920 roku. Nad jezioro Gwiazdy przyjeżdżają dwa samochody z drewnianymi palikami. Ludzie wyrywają je z ziemi. Polscy żołnierze strzelają dwa razy w powietrze, żeby cofnąć tłum. Poturbowanych zostaje kilku Niemców, a według innych tylko jeden. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
+Dziś mówi się o „wojnie palikowej”. W najbardziej znanej opowieści jest 16 lutego 1920 roku. Nad jeziorem Gwiazdy stoją dwa niemieckie samochody z palikami. Tłum podchodzi coraz bliżej. Polscy żołnierze strzelają dwa razy w powietrze, żeby go cofnąć. Potem Niemcy zaczynają wbijać paliki, a ludzie je wyrywają. Poturbowanych zostaje kilku Niemców, a według innych tylko jeden. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
 
 Ta opowieść opiera się głównie na wspomnieniach rodzin, które wydrukowano w 2005 roku. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) O „palikowej bitwie” i o lutym 1920 roku pisano już w 1985 roku. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3357) [85](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg) Dokładnego dnia, palików i strzałów nie ma jednak w żadnym znanym nam zapisie sprzed wojny. To nie znaczy, że są zmyślone. Nie umiemy ich tylko potwierdzić.
 
-Najlepsza scena też pochodzi z późnej opowieści. W imieniu mieszkańców mówił Józef Spiczak-Brzeziński, inwalida bez ręki. Polski oficer odpowiedział, że ma rozkaz i go wykona. Na to Brzeziński: „Ja też w 1914 roku otrzymałem rozkaz od cesarza Wilhelma zajęcia Paryża i do tej pory go nie wykonałem”. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
+Najlepsza scena też pochodzi z późnej opowieści. W imieniu mieszkańców mówił Józef Spiczak-Brzeziński, inwalida bez ręki. Polski oficer odpowiedział, że ma rozkaz i go wykona. Na to Brzeziński: „Ja też w 1914 roku otrzymałem rozkaz od cesarza Wilhelma zajęcia Paryża i do tej pory go nie wykonałem”. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) Spiczak-Brzeziński zostawił też własną relację. Znamy tylko jej fragment, o przygotowaniach do spotkania nad jeziorem. Nie wiemy, kiedy powstała. [86](https://pl.wikipedia.org/wiki/Wojna_palikowa)
 
-Najbardziej różni się liczba ludzi. Jedni piszą o prawie tysiącu, inni o trzech tysiącach. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) [86](https://pl.wikipedia.org/wiki/Wojna_palikowa) Cała parafia miała w 1924 roku tysiąc dwustu. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Zabitych nie wymienia nikt.
+Najbardziej różni się liczba ludzi. Raz jest ich kilkuset, raz prawie tysiąc, a raz trzy tysiące. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) [86](https://pl.wikipedia.org/wiki/Wojna_palikowa) Cała parafia miała w 1924 roku tysiąc dwustu. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Zabitych nie wymienia nikt.
 
 ### Bal na plebanii
 
@@ -216,7 +216,7 @@ Po wojnie parafii brakowało plebanii. Do dworca było pięćdziesiąt kilometr�
 
 ### Wojewoda w piaskach
 
-3 marca 1925 roku przyjechał wojewoda. Z Upiłki jechał powozem. Droga była taka, że trzeba się było trzymać „rękami i nogami, aby nie wypaść”. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Dopiero dalej, do Brzeźna, dało się pojechać samochodem. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
+3 marca 1925 roku przyjechał wojewoda Stanisław Wachowiak. Z Upiłki jechał powozem. Droga była taka, że trzeba się było trzymać „rękami i nogami, aby nie wypaść”. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Z Borowego Młyna też ruszył powozem. Dopiero po drodze do Brzeźna przesiadł się do samochodu. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
 W sali Rudnika przemówił delegat mieszkańców, Adamczyk. Powiedział, że to pewnie najbiedniejszy zakątek Pomorza. W czerwcu żyto jest tak marne, że wronę widać w nim z kilkuset metrów. Wiatr sypie piaskiem „jak w zimie śniegiem”. Gospodarze czasem tygodniami nie widzą chleba i jedzą kartofle. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002)
 
@@ -230,7 +230,7 @@ Wieś miała ich czternaście. Chciała kolei, szosy, jarmarków i lekarza. „
 
 Ludzie prosili też, żeby łatwiej im było chodzić przez granicę. Chcieli robić zakupy w Miastku i Bytowie bez cła albo za małą opłatą. Chcieli sprzedawać tam gęsi, masło i jajka. Do pracy w Niemczech prosili o bezpłatne przepustki na osiem miesięcy, bo na miejscu pracy nie było. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Nowa granica odcięła ich od sklepów.
 
-Wojewoda obiecał kolejkę, lekarza i dyżury starosty co dwa tygodnie. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) W październiku gazeta zapowiedziała lekarza, doktora Kalickiego. [50](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_228_266563) W 1929 roku do Chojnic jeździł już autobus pana Rudnika. [56](https://archive.org/details/kpbc.umk.pl.KM_01205_1929_290_238730) Kolei wieś nie ma do dziś. [81](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
+Wojewoda obiecał, że rząd pomoże zbudować kolejkę i że będzie lekarz. Co najmniej raz na dwa tygodnie miał przyjeżdżać starosta albo jego urzędnik. Przepustki graniczne miały być na miejscu. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) W październiku gazeta zapowiedziała lekarza, doktora Kalickiego. [50](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_228_266563) W 1929 roku do Chojnic jeździł już autobus pana Rudnika. [56](https://archive.org/details/kpbc.umk.pl.KM_01205_1929_290_238730) Kolei wieś nie ma do dziś. [81](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
 
 ### Sto czterdzieści osiem dzieci
 
@@ -316,13 +316,13 @@ Już w lipcu był w Borowym Młynie i spisywał, co wojna zniszczyła. Nie br
 
 ### Chleb
 
-To znamy tylko z późnego opisu. W lipcu 1942 roku trzech obcych ukryło się na skraju wsi. Na podwórku stał piec, a w nim świeży chleb. Zabrali go i uciekli w zboże. Ktoś to zauważył i zawiadomił żandarmów w Brzeźnie. Złapanym kazano wykopać dół. Potem ich zastrzelono. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
+To znamy tylko z późnego opisu. Jego autor przyznaje, że mimo wielu świadków nie wszystko udało się wyjaśnić. W lipcu 1942 roku trzech obcych ukryło się na skraju wsi. Na podwórku stał piec, a w nim świeży chleb. Zabrali go i uciekli w zboże. Ktoś to zauważył i zawiadomił żandarmów w Brzeźnie. Złapanym kazano wykopać dół. Potem ich zastrzelono. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
 
-Kim byli? We wsi mówiono, że to ksiądz, lekarz i nauczyciel. Autor opisu sądzi, że raczej zbiegli jeńcy, najpewniej radzieccy. Po latach szukano ich ciał. Nie znaleziono. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
+Kim byli? Najczęściej opowiada się, że to Polacy: ksiądz, lekarz i nauczyciel. Mieli uciec z obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/) albo w Bornem Sulinowie. Autor opisu w to nie wierzy. Uważa, że byli to jeńcy radzieccy, którzy uciekli z bliższego obozu albo z gospodarstwa. Ich ciał szukano przez kilka lat. Autor pisze, że do dziś ich nie znaleziono. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
 
 ### Wywiezione rodziny
 
-Rodziny innych urzędników i strażników granicznych Niemcy zebrali w Borowym Młynie i wywieźli. Kiedy i dokąd, źródło nie mówi. [77](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-wierzchocina/franciszek-golis) Szkoła po kilku miesiącach przerwy ruszyła jako niemiecka. Działała do początku 1945 roku. [79](https://zsborowymlyn.pl/historia-szkoly,31,pl)
+Żonie Golisa grożono wywiezieniem, ale została w Upiłce. Rodziny innych urzędników i strażników granicznych Niemcy zebrali w Borowym Młynie i wywieźli. Kiedy i dokąd, źródło nie mówi. [77](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-wierzchocina/franciszek-golis) Szkoła po kilku miesiącach przerwy ruszyła jako niemiecka. Działała do początku 1945 roku. [79](https://zsborowymlyn.pl/historia-szkoly,31,pl)
 
 ### Ośmiu z Wierzchociny
 
@@ -454,7 +454,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 XI 1924** — Poświęcenie plebanii i bal. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
-**3 III 1925** — Wojewoda we wsi, czternaście próśb. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002)
+**3 III 1925** — Wojewoda we wsi, czternaście próśb. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
 **29 IV 1928** — Józef Brzeziński strzela jedną ręką. [52](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_108_269782)
 
@@ -476,7 +476,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 VII 1940** — Ksiądz Gończ umiera w obozie Sachsenhausen. [67](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
 
-**VII 1942** — Żandarmi rozstrzeliwują trzech uciekinierów. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
+**VII 1942** — Według późnego opisu żandarmi zabijają trzech uciekinierów. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
 
 **23 III 1944** — Żandarmi chwytają Franciszka Golisa. [77](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-wierzchocina/franciszek-golis)
 
@@ -560,7 +560,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Wiktor Kulerski** — wydawca gazet, wspomniany w liście z 1924 roku
 
-**Józef Spiczak-Brzeziński** — inwalida, z późnej opowieści o 1920 roku
+**Józef Spiczak-Brzeziński** — inwalida z Upiłki, według późnej opowieści mówił w 1920 roku w imieniu mieszkańców
 
 **Sartowski** — proboszcz, zbudował plebanię
 
@@ -952,7 +952,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 86. [Wikipedia: Wojna palikowa](https://pl.wikipedia.org/wiki/Wojna_palikowa) · PL  
    „Około trzytysięczny tłum”, relacja Józefa Spiczaka-Brzezińskiego za M. Frydą (2019), upamiętnienia — Opracowanie wtórne · odczyt XII 2026
 
-87. [„Egzekucje na Polakach”, strona wsi Brzeźno Szlacheckie, 17 czerwca 2025](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293) · PL  
+87. [Andrzej Szutowicz, „Egzekucje na Polakach”, strona wsi Brzeźno Szlacheckie, 17 czerwca 2025](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293) · PL  
    Rozdział 6: trzej uciekinierzy zastrzeleni w Borowym Młynie w lipcu 1942 roku; wersje i wątpliwości autora — Opracowanie wtórne · odczyt XII 2026
 
 88. [Grób Saperów, Borowy Młyn, polska-org.pl, 2022](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html) · PL  
