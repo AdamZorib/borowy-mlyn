@@ -66,6 +66,12 @@ Pod Prusami wieś rosła szybko, choć leżała na piaskach i daleko od miast. 
 
 W 1788 roku mieszkał tu fabrykant szkła Piwonka. [5](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Huta działała jeszcze w latach trzydziestych XIX wieku. Stała najpewniej na Kobylej Górze, bo spis z 1821 roku nazywa to miejsce „hutą szkła z Heidemühl”. [6](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=162) [8](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=349) W 1835 roku autor opisu Prus wymienił ją wśród hut na Pomorzu. Pruskie huty robią prawie samo zwykłe, zielone szkło, napisał. Białemu daleko do zagranicznego. [9](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=310)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Heidemühl”, najpewniej szkoła wiejska w Borowym Młynie. [98](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) To najstarszy ślad tutejszej szkoły, jaki mamy. Książka była po niemiecku. Dwadzieścia siedem lat później posłowie w Berlinie rozpatrywali list pastora z Sąpolna. Pisał, że dla niemieckich dzieci nie ma w okolicy żadnej szkoły.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [98](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Dwie włóki Jakuba Szypryta
 
 We wsi mieszkały w 1821 roku 163 osoby, a na folwarku i w młynie jeszcze dwadzieścia siedem. [6](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=162) Siedem lat później Jakub Szypryt nie zapłacił na czas podatków. Urząd ogłosił, że wydzierżawi komuś jego gospodarstwo, ponad dwie włóki. Termin wyznaczono na 21 marca 1828 roku. [7](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=168) Jak się to skończyło, nie wiemy.
@@ -435,6 +441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1788** — We wsi mieszka fabrykant szkła Piwonka. [5](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 **1821** — 163 mieszkańców wsi, 27 na folwarku i w młynie. [6](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=162)
+
+**1823** — Szkoła w Borowym Młynie zamawia kronikę wydaną w Królewcu. [98](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **21 III 1828** — Termin dzierżawy gospodarstwa Jakuba Szypryta. [7](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=168)
 
@@ -1003,6 +1011,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174) · DE  
    S. 6 (obraz 174): piaski koło Klonisnitza, drzewa zasypane do korony, chleb z ziemniaków. — Odczyt ze skanu · XII 2026
+
+98. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Die Dorfschule zu Heidemühl”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
