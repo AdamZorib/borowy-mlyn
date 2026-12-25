@@ -154,6 +154,10 @@ W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciel
 
 O całym powiecie zapisał, że chleb piecze się z suszonych i zmielonych ziemniaków. Mąki dodawano jedną część na pięć. Taki chleb miał kolor torfu. [97](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
 
+### Dziesięć marek na obiady
+
+Niektóre dzieci miały do szkoły bardzo daleko. W południe nie szły do domu, tylko siedziały w klasie bez obiadu. Ktoś poprosił dla nich o pomoc. 24 listopada 1894 roku żydowskie stowarzyszenie kobiet w [Człuchowie](https://adamzorib.github.io/czluchow/) dało dziesięć marek na ciepły posiłek dla najbiedniejszych. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_278_247877/page/n1)
+
 ### Wyrok za cudzą sarnę
 
 Dwóch mieszkańców Borowego Młyna oskarżono o to, że w czasie ochronnym zastrzelili sarnę. Obaj mówili, że są niewinni, ale nie umieli tego dowieść. Dostali po czternaście dni więzienia. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_017_257403/page/n5)
@@ -171,6 +175,12 @@ Podejrzenie padło na robotnika z Upiłki, Johanna Ernsta Stanislawskiego. Mia�
 W noc po pierwszym pożarze ktoś spotkał go przy pogorzelisku. Stanislawski pytał, kto się spalił. „A Schweda jeszcze stoi?”, dodał. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
 
 Złapano go i w piątek 19 czerwca przywieziono do Upiłki ze związanymi rękami i nogami. Gazeta pisze, że z uśmiechem przyznał się do podpalenia. Zrobił to z zemsty. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_148_257711/page/n1) 28 października sąd przysięgłych w Chojnicach obradował dziewięć godzin. Skazał go na dziesięć lat ciężkiego więzienia za kradzież i za dwa pożary, wsi i lasu. O trzecim obrona dowiodła, że nie mógł go podłożyć. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2) Kto podpalił Schwedów, nie wiemy.
+
+### Kapelusz na stole
+
+We wrześniu 1897 roku na szosie pod Chojnicami ktoś zabił pocztyliona Fritza. Sprawę opisuje [kronika Nieżywięcia](https://adamzorib.github.io/niezywiec/). Jego kapelusz znaleziono na stole w karczmie Babylon. Kto go tam położył? Po kilku dniach wyjaśniło się, że drugi nauczyciel z Borowego Młyna. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1)
+
+W niedzielę był na zaręczynach pod Müskendorf, dziś Charzykowami. Nad ranem wracał przez las i zobaczył na ziemi kapelusz. Wszedł do karczmy, ale nikogo nie zastał. Zostawił więc kapelusz na stole i zaraz ruszył dalej, bo się spieszył. O zabójstwie najpewniej jeszcze nie wiedział. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1)
 
 ### Dwaj Ollikowie
 
@@ -488,11 +498,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1885** — Parafia ewangelicka, z pastorem wspólnym z Pietrzykowem. [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
 
+**24 XI 1894** — Dziesięć marek na obiady dla biednych uczniów. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_278_247877/page/n1)
+
 **16 I 1896** — Sąd uniewinnia dwóch ludzi skazanych za cudzą sarnę. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_017_257403/page/n5)
 
 **7–8 VI 1896** — Dwa pożary niszczą większość Upiłki. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_137_257700/page/n1)
 
 **28 X 1896** — Dziesięć lat ciężkiego więzienia dla podpalacza. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
+
+**IX 1897** — Nauczyciel wyjaśnia, skąd wziął się kapelusz zabitego pocztyliona. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1)
 
 **27 X 1898** — Wybór dwóch Ollików z Upiłki. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
 
@@ -1069,6 +1083,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [Der Gesellige (Grudziądz), nr 256, 30 X 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2) · DE  
    Proces o podpalenie Upiłki, Chojnice, 28 października. — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 278, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_278_247877/page/n1) · DE  
+   Wiadomość z Człuchowa z 26 listopada: dziesięć marek na obiady dla uczniów z Borowego Młyna — Odczyt ze skanu · XII 2026
+
+107. [„Der Gesellige”, Grudziądz, nr 219, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1) · DE  
+   Wiadomość z Chojnic z 16 września: kto przyniósł kapelusz do karczmy Babylon — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
