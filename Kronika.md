@@ -12,7 +12,7 @@ Stary młyn, zwany prądzońskim, był zrujnowany. Starosta z Człuchowa, Andrz
 
 Bracia zbudowali młyn od fundamentu, w nowym miejscu. „Od początku świata” żaden młyn tam nie stał, czytamy w przywileju. 18 grudnia 1492 roku Górski dał im ten młyn na zawsze, z prawem do dziedziczenia. Do niego staw, łąki, trzy [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi i wolne łowienie ryb w jeziorze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Zapisano je jako „Quesden”. To dzisiejsze jezioro Gwiazdy, które jeszcze na mapie z 1940 roku nazywa się *Quesensee*. [81](https://igrek.amzp.pl/TK25_2069)
 
-Osiem wsi musiało odtąd wozić zboże do braci, między innymi Prądzona, Łąkie, Lipnica i [Brzeźno](https://adamzorib.github.io/brzezno/). Za młyn bracia płacili zamkowi osiem starych marek rocznie. Dostali też osobliwą wolność: nie musieli nosić worków. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Osiem wsi musiało odtąd wozić zboże do braci, między innymi Prądzona, [Łąkie](https://adamzorib.github.io/lakie/), Lipnica i [Brzeźno](https://adamzorib.github.io/brzezno/). Za młyn bracia płacili zamkowi osiem starych marek rocznie. Dostali też osobliwą wolność: nie musieli nosić worków. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![„Zwe brueder, mit Namen Michel und Matthias”](assets/mlyn-1492.webp)
 
@@ -31,6 +31,12 @@ W 1664 roku na młynie siedział Michał Trzebiatowski. Młyn miał jedno koł
 ### Piętnaście dymów
 
 W 1748 roku urzędnicy spisali majątek starostwa. Dzięki nim znamy prawie wszystkich gospodarzy. Było piętnaście [dymów](https://adamzorib.github.io/czarne/slownik.html#dym) i dwóch sołtysów, Jakub Rekowski i Ignacy Tyborski. Gospodarzyli Paweł Koza, czterej Rudnikowie, Tomasz Kapiszka i Maciej Dorowa. Karczmę trzymał Krzysztof Kapiszka. Byli też kowal, krawiec, bednarz i Marcin Szram, „borowy i strzelec wolny”. [4](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+### 185 dusz
+
+W 1753 roku w parafii w Borzyszkowach policzono ludzi. W Borowym Młynie było 185 dusz, w tym sześć wyznania luterskiego. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Proboszcz Jan Gotfryd Bork zapisał w tamtych latach, że najpierw stał tu młyn, a wieś zbudowano przy nim później. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+
+Jego zapiski wydał w 1905 roku Konstanty Kościński. Dodał nazwy pól: Borowa niwa, Chojamy, Ostrów, Kaliska, Pieczyska. Jedna łąka nazywała się Okop. Kościński myślał, że to ślad ludzi z bardzo dawnych czasów. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
 ### Pstrągi, niewód i żyto
 
@@ -414,6 +420,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1748** — Piętnaście dymów i dwóch sołtysów. [4](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
+**1753** — Parafia liczy ludzi: 185 dusz. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+
 **1788** — We wsi mieszka fabrykant szkła Piwonka. [5](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 **1821** — 163 mieszkańców wsi, 27 na folwarku i w młynie. [6](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=162)
@@ -508,6 +516,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1753 | 185 | W tym sześć osób wyznania luterskiego. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) |
 | 1821 | 163 | Sama wieś. Na folwarku i w młynie mieszkało jeszcze 27 osób. [6](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=162) |
 | 1846 | 355 | W sześćdziesięciu domach, z folwarkiem i młynem. Osobno huta szkła: 57 osób. [44](https://www.digitale-sammlungen.de/de/view/bsb11416181?page=35) |
 | 1867 | 737 | Podano przy spisie z 1871 roku. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
@@ -604,7 +613,7 @@ Szukaj zestawu *Heidemühl, Kreis Schlochau*. Samo *Heidemühl* i sam *Borowy M
 
 Urząd stanu cywilnego Heidemühl działał od 1874 roku. Zapisywał też ludzi z Upiłki, Wierzchociny i Osowa. Pierwszy urzędnik mieszkał w Osusznicy. [18](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Od 1896 roku był nim nauczyciel Kanthak z Borowego Młyna. [42](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=73) Katolicy należeli do parafii w Borzyszkowach, dopóki wieś nie miała własnego kościoła. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Ewangelicy mieli od 1885 roku parafię wspólną z [Pietrzykowem](https://adamzorib.github.io/pietrzykowo/). [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Od 1920 roku wieś była w Polsce, w powiecie chojnickim. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
-Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [94](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [95](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -654,7 +663,7 @@ W 1863 roku miała z Borowym Młynem jednego wędrownego nauczyciela. [15](ht
 
 Jedna z ośmiu wsi, które musiały mleć w Borowym Młynie. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Żychce](https://adamzorib.github.io/zychce/) · [Starzno](https://adamzorib.github.io/starzno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Koczała](https://adamzorib.github.io/koczala/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Łąkie](https://adamzorib.github.io/lakie/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Żychce](https://adamzorib.github.io/zychce/) · [Starzno](https://adamzorib.github.io/starzno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Koczała](https://adamzorib.github.io/koczala/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Borowy Młyn na mapie z 1940 roku
 
@@ -973,7 +982,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 93. [„Kawalerzy”, 2020, tekst A. Szutowicza](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72692) · PL  
    Uroczystość w Borowym Młynie 14 lutego 2020 roku. — Tekst rozpoznany maszynowo · XII 2026
 
-94. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+94. [K. Kościński, Parafia borzyszkowska wedle zapisków ks. proboszcza Jana Gotfryda Borka, Roczniki Towarzystwa Naukowego w Toruniu, R. 12, 1905](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) · PL  
+   S. 390–391 (obrazy 268–269): młyn, wieś i nazwy pól. S. 426 (obraz 304): statystyka parafii z 1753 roku, 185 dusz. — Odczyt ze skanu · XII 2026
+
+95. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
