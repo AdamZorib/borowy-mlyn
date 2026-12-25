@@ -12,7 +12,7 @@ Stary młyn, zwany prądzońskim, był zrujnowany. Starosta z Człuchowa, Andrz
 
 Bracia zbudowali młyn od fundamentu, w nowym miejscu. „Od początku świata” żaden młyn tam nie stał, czytamy w przywileju. 18 grudnia 1492 roku Górski dał im ten młyn na zawsze, z prawem do dziedziczenia. Do niego staw, łąki, trzy [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi i wolne łowienie ryb w jeziorze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Zapisano je jako „Quesden”. To dzisiejsze jezioro Gwiazdy, które jeszcze na mapie z 1940 roku nazywa się *Quesensee*. [81](http://igrek.amzp.pl/TK25_2069)
 
-Osiem wsi musiało odtąd wozić zboże do braci, między innymi Prądzona, [Łąkie](https://adamzorib.github.io/lakie/), Lipnica i [Brzeźno](https://adamzorib.github.io/brzezno/). Za młyn bracia płacili zamkowi osiem starych marek rocznie. Dostali też osobliwą wolność: nie musieli nosić worków. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Osiem wsi musiało odtąd wozić zboże do braci, między innymi Prądzona, [Łąkie](https://adamzorib.github.io/lakie/), Lipnica i [Brzeźno](https://adamzorib.github.io/brzezno-szlacheckie/). Za młyn bracia płacili zamkowi osiem starych marek rocznie. Dostali też osobliwą wolność: nie musieli nosić worków. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![„Zwe brueder, mit Namen Michel und Matthias”](assets/mlyn-1492.webp)
 
@@ -404,6 +404,10 @@ Nad jeziorem Gwiazdy stoi od 2008 roku Leśna Strażnica Tradycji i Patriotyzm
 
 Ślad dawnej granicy widać w lesie. Biegnie nią przecinka, a stare kamienie rozdzielają dziś dwa nadleśnictwa. W 2010 roku leśniczy z Wierzchociny pokazał dziennikarzowi stary kamień graniczny. Stał na swoim miejscu. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3718)
 
+### Dwanaście chałup
+
+Powiatowy wykaz zabytków z lat 2023–2026 ma w Borowym Młynie dwanaście wpisów o starych chałupach. Do tego dochodzą zabudowania młyna, piwnica i kościół. W Upiłce zapisano cztery chałupy, pozostałości drugiego młyna i cmentarz radzieckich żołnierzy. [96](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf)
+
 ### Czego nie wiemy
 
 Nie znaleźliśmy żadnego listu, raportu ani gazety z lutego 1920 roku, które mówiłyby o sporze o granicę. Nie wiemy, kiedy powstała wieś przy młynie ani co się z tym młynem stało. Losy wsi w czasie okupacji znamy tylko w okruchach. Nie znamy też nazwisk wszystkich wywiezionych w 1945 roku. Książek Benedykta Reszki jeszcze nie czytaliśmy.
@@ -663,7 +667,7 @@ W 1863 roku miała z Borowym Młynem jednego wędrownego nauczyciela. [15](ht
 
 Jedna z ośmiu wsi, które musiały mleć w Borowym Młynie. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**Kroniki okolicy** [Łąkie](https://adamzorib.github.io/lakie/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Żychce](https://adamzorib.github.io/zychce/) · [Starzno](https://adamzorib.github.io/starzno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Koczała](https://adamzorib.github.io/koczala/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Łąkie](https://adamzorib.github.io/lakie/) · [Brzeźno Szlacheckie](https://adamzorib.github.io/brzezno-szlacheckie/) · [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Żychce](https://adamzorib.github.io/zychce/) · [Starzno](https://adamzorib.github.io/starzno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Borowy Młyn na mapie z 1940 roku
 
@@ -987,6 +991,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+96. [Program opieki nad zabytkami powiatu bytowskiego na lata 2023–2026](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf) · PL  
+   Wykaz zabytków gminy Lipnica: chałupy, stodoły, piwnice, młyny, kościoły i cmentarze. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
