@@ -154,6 +154,24 @@ W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciel
 
 O całym powiecie zapisał, że chleb piecze się z suszonych i zmielonych ziemniaków. Mąki dodawano jedną część na pięć. Taki chleb miał kolor torfu. [97](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
 
+### Wyrok za cudzą sarnę
+
+Dwóch mieszkańców Borowego Młyna oskarżono o to, że w czasie ochronnym zastrzelili sarnę. Obaj mówili, że są niewinni, ale nie umieli tego dowieść. Dostali po czternaście dni więzienia. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_017_257403/page/n5)
+
+Wtedy zgłosili się ci, którzy naprawdę strzelali. Żal im było, że niewinni mają siedzieć za nich. 16 stycznia 1896 roku sąd w Chojnicach uniewinnił obu skazanych. Prawdziwi sprawcy też wyszli wolno, bo ich czyn się przedawnił. Gazeta nazwała ten proces osobliwym. Nazwisk nie podała. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_017_257403/page/n5)
+
+### „A Schweda jeszcze stoi?”
+
+W niedzielę 7 czerwca 1896 roku wieczorem zapaliła się sąsiednia wieś, Upiłka. Spłonęło osiem gospodarstw, prawie pół wsi. Następnego dnia przed południem płonął młody las w nadleśnictwie Eisenbrück, 800 morgów, czyli około dwustu hektarów. Jeszcze tego samego dnia ogień wyszedł z dachu stajni karczmarza Schwedy i zniszczył gospodarstwa Alberta i Johanna Schwedów. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
+
+Spaliło się dużo bydła. Prawie nikt nie był ubezpieczony. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_137_257700/page/n1) Ucierpiało siedemnaście rodzin, w większości biednych. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_138_257701/page/n1)
+
+Podejrzenie padło na robotnika z Upiłki, Johanna Ernsta Stanislawskiego. Miał dwadzieścia pięć lat i kilka wyroków. Pierwszy, tydzień więzienia, dostał za kradzież u karczmarza Schwedy. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2) Później odsiedział już dwa i pół roku za podpalenie. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_148_257711/page/n1) Kiedy odchodził ze wsi, powiedział: „Jak wrócę, wieś będzie jeszcze płakać krwawymi łzami”. Przed pożarem służył pod fałszywym nazwiskiem u gospodarza w Kelpin. 6 czerwca w nocy uciekł stamtąd ze skradzioną strzelbą. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
+
+W noc po pierwszym pożarze ktoś spotkał go przy pogorzelisku. Stanislawski pytał, kto się spalił. „A Schweda jeszcze stoi?”, dodał. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
+
+Złapano go i w piątek 19 czerwca przywieziono do Upiłki ze związanymi rękami i nogami. Gazeta pisze, że z uśmiechem przyznał się do podpalenia. Zrobił to z zemsty. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_148_257711/page/n1) 28 października sąd przysięgłych w Chojnicach obradował dziewięć godzin. Skazał go na dziesięć lat ciężkiego więzienia za kradzież i za dwa pożary, wsi i lasu. O trzecim obrona dowiodła, że nie mógł go podłożyć. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2) Kto podpalił Schwedów, nie wiemy.
+
 ### Dwaj Ollikowie
 
 27 października 1898 roku wybierano we wsi ludzi, którzy mieli potem wybrać posła. Wygrali Johann i Jakob Ollikowie z Upiłki. Popierali księdza Gehrta z Lichnów. Stali za nim wyborcy katolickiej partii Centrum i Polacy. Tydzień później, 3 listopada, wybrani zebrali się w Chojnicach. Wybory prowadził [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) z Chojnic, baron von Zedlitz. Zakwestionował obu Ollików. Są tu przecież inni ludzie o tym nazwisku, powiedział, więc nie wiadomo, o których chodzi. Wniosek przeszedł niepewną większością i wybór Ollików unieważniono. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
@@ -470,6 +488,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1885** — Parafia ewangelicka, z pastorem wspólnym z Pietrzykowem. [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
 
+**16 I 1896** — Sąd uniewinnia dwóch ludzi skazanych za cudzą sarnę. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_017_257403/page/n5)
+
+**7–8 VI 1896** — Dwa pożary niszczą większość Upiłki. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_137_257700/page/n1)
+
+**28 X 1896** — Dziesięć lat ciężkiego więzienia dla podpalacza. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
+
 **27 X 1898** — Wybór dwóch Ollików z Upiłki. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
 
 **15 III 1899** — Komisja sejmu w Berlinie przyznaje rację Ollikom. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
@@ -586,6 +610,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Franz Schust, Paul Kuschel i Bernhard Prabucki** — nauczyciele, około 1887 roku
 
 **Johann i Jakob Ollikowie** — gospodarze z Upiłki, 1898 rok
+
+**Johann Ernst Stanislawski** — robotnik z Upiłki, podpalacz, 1896 rok
+
+**Schweda** — karczmarz w Upiłce, 1896 rok
 
 **Kanthak** — nauczyciel i urzędnik stanu cywilnego, zapisywał burze
 
@@ -1026,6 +1054,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Veröffentlichungen des Kaiserlichen Gesundheitsamtes 9, 1885](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80) · DE  
    S. 72: tyfus plamisty w miejscowościach Lipnitz, Ostrowitt, Kiedran i Brozyszkowo, 107 chorych. — Odczyt ze skanu · XII 2026
+
+101. [Der Gesellige (Grudziądz), nr 17, 21 I 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_017_257403/page/n5) · DE  
+   Proces mieszkańców Heidemühl o zabitą sarnę, wyrok z 16 stycznia. — Odczyt ze skanu · XII 2026
+
+102. [Der Gesellige (Grudziądz), nr 137, 13 VI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_137_257700/page/n1) · DE  
+   Dwa pożary w Upiłce i pożar lasu, wiadomość z 10 czerwca. — Odczyt ze skanu · XII 2026
+
+103. [Der Gesellige (Grudziądz), nr 138, 14 VI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_138_257701/page/n1) · DE  
+   Po pożarach w Upiłce: siedemnaście rodzin. Zdanie urywa się na końcu strony. — Odczyt ze skanu · XII 2026
+
+104. [Der Gesellige (Grudziądz), nr 148, 26 VI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_148_257711/page/n1) · DE  
+   Stanislawski przywieziony do Upiłki ze związanymi rękami i nogami. — Odczyt ze skanu · XII 2026
+
+105. [Der Gesellige (Grudziądz), nr 256, 30 X 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2) · DE  
+   Proces o podpalenie Upiłki, Chojnice, 28 października. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
