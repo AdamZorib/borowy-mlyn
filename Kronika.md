@@ -466,9 +466,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 VII 1881** — Prokurator szuka siedmiu młodych ludzi. [24](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=751)
 
-**1885** — Parafia ewangelicka, z pastorem wspólnym z Pietrzykowem. [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
-
 **jesień 1884** — Tyfus plamisty w czterech sąsiednich wsiach. [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80)
+
+**1885** — Parafia ewangelicka, z pastorem wspólnym z Pietrzykowem. [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
 
 **27 X 1898** — Wybór dwóch Ollików z Upiłki. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
 
