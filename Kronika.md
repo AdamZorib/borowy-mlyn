@@ -10,7 +10,7 @@ Wieś wzięła nazwę od młyna. Zbudowali go dwaj bracia w miejscu, gdzie wcze
 
 Stary młyn, zwany prądzońskim, był zrujnowany. Starosta z Człuchowa, Andrzej Górski, szukał kogoś, kto go odbuduje. Nikogo nie znalazł. Aż przyszli do niego dwaj bracia, Michał i Maciej Roggenbuckowie. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Bracia zbudowali młyn od fundamentu, w nowym miejscu. „Od początku świata” żaden młyn tam nie stał, czytamy w przywileju. 18 grudnia 1492 roku Górski dał im ten młyn na zawsze, z prawem do dziedziczenia. Do niego staw, łąki, trzy [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi i wolne łowienie ryb w jeziorze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Zapisano je jako „Quesden”. To dzisiejsze jezioro Gwiazdy, które jeszcze na mapie z 1940 roku nazywa się *Quesensee*. [81](https://igrek.amzp.pl/TK25_2069)
+Bracia zbudowali młyn od fundamentu, w nowym miejscu. „Od początku świata” żaden młyn tam nie stał, czytamy w przywileju. 18 grudnia 1492 roku Górski dał im ten młyn na zawsze, z prawem do dziedziczenia. Do niego staw, łąki, trzy [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi i wolne łowienie ryb w jeziorze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Zapisano je jako „Quesden”. To dzisiejsze jezioro Gwiazdy, które jeszcze na mapie z 1940 roku nazywa się *Quesensee*. [81](http://igrek.amzp.pl/TK25_2069)
 
 Osiem wsi musiało odtąd wozić zboże do braci, między innymi Prądzona, [Łąkie](https://adamzorib.github.io/lakie/), Lipnica i [Brzeźno](https://adamzorib.github.io/brzezno/). Za młyn bracia płacili zamkowi osiem starych marek rocznie. Dostali też osobliwą wolność: nie musieli nosić worków. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -683,7 +683,7 @@ Budowany w latach 1914–1916. Kobiety zastąpiły mężczyzn, którzy poszli n
 
 ### Szkoła (Schule)
 
-Na mapie z 1940 roku zostało tu polskie słowo „Szk”. Na ścianie wisi tablica z 1985 roku. [81](https://igrek.amzp.pl/TK25_2069) [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
+Na mapie z 1940 roku zostało tu polskie słowo „Szk”. Na ścianie wisi tablica z 1985 roku. [81](http://igrek.amzp.pl/TK25_2069) [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
 
 ### Cmentarz ()
 
@@ -943,7 +943,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 80. [ks. Jacek Halman, „Historia i kalendarium parafii pod wezwaniem Ducha Świętego w Borowym Młynie”, cz. I, „Osorya” nr 2 (21) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) · PL  
    S. 4: żart o zającu na tutejszych piaskach. — Opracowanie wtórne · odczyt XII 2026
 
-81. [Meßtischblatt 1∶25 000, arkusze 2069 Eisenbrück, 1940, i 2070 Liepnitz, 1944](https://igrek.amzp.pl/TK25_2069) · MAPA  
+81. [Meßtischblatt 1∶25 000, arkusze 2069 Eisenbrück, 1940, i 2070 Liepnitz, 1944](http://igrek.amzp.pl/TK25_2069) · MAPA  
    Wieś, Mühlenteich, Quesensee, szkoła i strumienie. Mapa okolicy jest złożona z tych arkuszy i z dwóch północnych. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 82. [OpenStreetMap, mapa Borowego Młyna i okolicy](https://www.openstreetmap.org/#map=15/53.9682/17.3152) · MAPA  
