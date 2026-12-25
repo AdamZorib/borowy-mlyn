@@ -10,7 +10,7 @@ Wieś wzięła nazwę od młyna. Zbudowali go dwaj bracia w miejscu, gdzie wcze
 
 Stary młyn, zwany prądzońskim, był zrujnowany. Starosta z Człuchowa, Andrzej Górski, szukał kogoś, kto go odbuduje. Nikogo nie znalazł. Aż przyszli do niego dwaj bracia, Michał i Maciej Roggenbuckowie. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Bracia zbudowali młyn od fundamentu, w nowym miejscu. „Od początku świata” żaden młyn tam nie stał, czytamy w przywileju. 18 grudnia 1492 roku Górski dał im ten młyn na zawsze, z prawem do dziedziczenia. Do niego staw, łąki, trzy [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi i wolne łowienie ryb w jeziorze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Zapisano je jako „Quesden”. To dzisiejsze jezioro Gwiazdy, które jeszcze na mapie z 1940 roku nazywa się *Quesensee*. [80](https://igrek.amzp.pl/TK25_2069)
+Bracia zbudowali młyn od fundamentu, w nowym miejscu. „Od początku świata” żaden młyn tam nie stał, czytamy w przywileju. 18 grudnia 1492 roku Górski dał im ten młyn na zawsze, z prawem do dziedziczenia. Do niego staw, łąki, trzy [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi i wolne łowienie ryb w jeziorze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Zapisano je jako „Quesden”. To dzisiejsze jezioro Gwiazdy, które jeszcze na mapie z 1940 roku nazywa się *Quesensee*. [81](https://igrek.amzp.pl/TK25_2069)
 
 Osiem wsi musiało odtąd wozić zboże do braci, między innymi Prądzona, Łąkie, Lipnica i [Brzeźno](https://adamzorib.github.io/brzezno/). Za młyn bracia płacili zamkowi osiem starych marek rocznie. Dostali też osobliwą wolność: nie musieli nosić worków. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -176,7 +176,7 @@ Katolicy chcieli mieć własny kościół. Biskup zażądał czternastu tysięcy
 
 Przyjechał ksiądz Bernard Gończ. Przez dwa lata odprawiał msze w salce pana Rudnika. Parafianie sami zwieźli materiał z dalekiego dworca. W 1914 roku zaczęto budowę. Wybuchła wojna, mężczyźni poszli na front, a na budowie zastąpiły ich kobiety. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) W czerwcu 1915 roku niemieckie pismo podało, że niedawno położono kamień węgielny. [39](https://www.digitale-sammlungen.de/de/view/bsb00004261?page=314) Wiosną 1916 roku kościół stał. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
-Landrat był najpierw przeciwny całej budowie. W końcu ustąpił, ale wieży zabronił. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Dziś kościół ma wysoką wieżę z zegarem. [82](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg)
+Landrat był najpierw przeciwny całej budowie. W końcu ustąpił, ale wieży zabronił. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Dziś kościół ma wysoką wieżę z zegarem. [83](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg)
 
 ## 1918–1939 · Granica wytyczona kijami
 
@@ -202,11 +202,11 @@ W 1932 roku, przy poświęceniu strzelnicy, wójt Słomiński z Glisna chwali
 
 Dziś mówi się o „wojnie palikowej”. W najbardziej znanej opowieści jest 16 lutego 1920 roku. Nad jeziorem Gwiazdy stoją dwa niemieckie samochody z palikami. Tłum podchodzi coraz bliżej. Polscy żołnierze strzelają dwa razy w powietrze, żeby go cofnąć. Potem Niemcy zaczynają wbijać paliki, a ludzie je wyrywają. Poturbowanych zostaje kilku Niemców, a według innych tylko jeden. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
 
-Ta opowieść opiera się głównie na wspomnieniach rodzin, które wydrukowano w 2005 roku. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) O „palikowej bitwie” i o lutym 1920 roku pisano już w 1985 roku. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3357) [85](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg) Dokładnego dnia, palików i strzałów nie ma jednak w żadnym znanym nam zapisie sprzed wojny. To nie znaczy, że są zmyślone. Nie umiemy ich tylko potwierdzić.
+Ta opowieść opiera się głównie na wspomnieniach rodzin, które wydrukowano w 2005 roku. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) O „palikowej bitwie” i o lutym 1920 roku pisano już w 1985 roku. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3357) [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg) Dokładnego dnia, palików i strzałów nie ma jednak w żadnym znanym nam zapisie sprzed wojny. To nie znaczy, że są zmyślone. Nie umiemy ich tylko potwierdzić.
 
-Najlepsza scena też pochodzi z późnej opowieści. W imieniu mieszkańców mówił Józef Spiczak-Brzeziński, inwalida bez ręki. Polski oficer odpowiedział, że ma rozkaz i go wykona. Na to Brzeziński: „Ja też w 1914 roku otrzymałem rozkaz od cesarza Wilhelma zajęcia Paryża i do tej pory go nie wykonałem”. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) Spiczak-Brzeziński zostawił też własną relację. Znamy tylko jej fragment, o przygotowaniach do spotkania nad jeziorem. Nie wiemy, kiedy powstała. [86](https://pl.wikipedia.org/wiki/Wojna_palikowa)
+Najlepsza scena też pochodzi z późnej opowieści. W imieniu mieszkańców mówił Józef Spiczak-Brzeziński, inwalida bez ręki. Polski oficer odpowiedział, że ma rozkaz i go wykona. Na to Brzeziński: „Ja też w 1914 roku otrzymałem rozkaz od cesarza Wilhelma zajęcia Paryża i do tej pory go nie wykonałem”. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) Spiczak-Brzeziński zostawił też własną relację. Znamy tylko jej fragment, o przygotowaniach do spotkania nad jeziorem. Nie wiemy, kiedy powstała. [87](https://pl.wikipedia.org/wiki/Wojna_palikowa)
 
-Najbardziej różni się liczba ludzi. Raz jest ich kilkuset, raz prawie tysiąc, a raz trzy tysiące. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) [86](https://pl.wikipedia.org/wiki/Wojna_palikowa) Cała parafia miała w 1924 roku tysiąc dwustu. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Zabitych nie wymienia nikt.
+Najbardziej różni się liczba ludzi. Raz jest ich kilkuset, raz prawie tysiąc, a raz trzy tysiące. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) [87](https://pl.wikipedia.org/wiki/Wojna_palikowa) Cała parafia miała w 1924 roku tysiąc dwustu. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Zabitych nie wymienia nikt.
 
 ### Bal na plebanii
 
@@ -218,7 +218,7 @@ Po wojnie parafii brakowało plebanii. Do dworca było pięćdziesiąt kilometr�
 
 3 marca 1925 roku przyjechał wojewoda Stanisław Wachowiak. Z Upiłki jechał powozem. Droga była taka, że trzeba się było trzymać „rękami i nogami, aby nie wypaść”. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Z Borowego Młyna też ruszył powozem. Dopiero po drodze do Brzeźna przesiadł się do samochodu. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
-W sali Rudnika przemówił delegat mieszkańców, Adamczyk. Powiedział, że to pewnie najbiedniejszy zakątek Pomorza. W czerwcu żyto jest tak marne, że wronę widać w nim z kilkuset metrów. Wiatr sypie piaskiem „jak w zimie śniegiem”. Gospodarze czasem tygodniami nie widzą chleba i jedzą kartofle. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002)
+W sali Rudnika przemówił delegat mieszkańców, Adamczyk. Powiedział, że to pewnie najbiedniejszy zakątek Pomorza. W czerwcu żyto jest tak marne, że wronę widać w nim z kilkuset metrów. Wiatr sypie piaskiem „jak w zimie śniegiem”. Gospodarze czasem tygodniami nie widzą chleba i jedzą kartofle. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) O tych stronach do dziś krąży żart: zając potrzebuje stu hektarów, żeby się wyżywić, i jeszcze musi kraść. Miejscowy ksiądz, który go zapisał, wcale się z nim nie zgadza. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf)
 
 ![„Wiatr piaskiem wieje jak w zimie śniegiem”](assets/1925_piasek.webp)
 
@@ -230,7 +230,7 @@ Wieś miała ich czternaście. Chciała kolei, szosy, jarmarków i lekarza. „
 
 Ludzie prosili też, żeby łatwiej im było chodzić przez granicę. Chcieli robić zakupy w Miastku i Bytowie bez cła albo za małą opłatą. Chcieli sprzedawać tam gęsi, masło i jajka. Do pracy w Niemczech prosili o bezpłatne przepustki na osiem miesięcy, bo na miejscu pracy nie było. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Nowa granica odcięła ich od sklepów.
 
-Wojewoda obiecał, że rząd pomoże zbudować kolejkę i że będzie lekarz. Co najmniej raz na dwa tygodnie miał przyjeżdżać starosta albo jego urzędnik. Przepustki graniczne miały być na miejscu. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) W październiku gazeta zapowiedziała lekarza, doktora Kalickiego. [50](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_228_266563) W 1929 roku do Chojnic jeździł już autobus pana Rudnika. [56](https://archive.org/details/kpbc.umk.pl.KM_01205_1929_290_238730) Kolei wieś nie ma do dziś. [81](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
+Wojewoda obiecał, że rząd pomoże zbudować kolejkę i że będzie lekarz. Co najmniej raz na dwa tygodnie miał przyjeżdżać starosta albo jego urzędnik. Przepustki graniczne miały być na miejscu. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) W październiku gazeta zapowiedziała lekarza, doktora Kalickiego. [50](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_228_266563) W 1929 roku do Chojnic jeździł już autobus pana Rudnika. [56](https://archive.org/details/kpbc.umk.pl.KM_01205_1929_290_238730) Kolei wieś nie ma do dziś. [82](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
 
 ### Sto czterdzieści osiem dzieci
 
@@ -250,7 +250,7 @@ Zimą 1926 roku ktoś poskarżył się w gazecie, że zabawa rzemieślników b
 
 ### Strajk szkolny
 
-Kuratorium zamknęło szkołę w Wierzchocinie. Dzieci miały chodzić do Borowego Młyna. Gazeta podała w 1929 roku, że to około trzech kilometrów. [55](https://archive.org/details/kpbc.umk.pl.publikacja29203_188067) Na mapie, nawet w linii prostej, wychodzą ponad cztery. [81](https://www.openstreetmap.org/#map=15/53.9682/17.3152) Rodzice zaprotestowali i nie posłali dzieci do szkoły. Sąd ukarał ich grzywną od trzydziestu do sześćdziesięciu złotych. [55](https://archive.org/details/kpbc.umk.pl.publikacja29203_188067)
+Kuratorium zamknęło szkołę w Wierzchocinie. Dzieci miały chodzić do Borowego Młyna. Gazeta podała w 1929 roku, że to około trzech kilometrów. [55](https://archive.org/details/kpbc.umk.pl.publikacja29203_188067) Na mapie, nawet w linii prostej, wychodzą ponad cztery. [82](https://www.openstreetmap.org/#map=15/53.9682/17.3152) Rodzice zaprotestowali i nie posłali dzieci do szkoły. Sąd ukarał ich grzywną od trzydziestu do sześćdziesięciu złotych. [55](https://archive.org/details/kpbc.umk.pl.publikacja29203_188067)
 
 ### Obrona przed Hitlerem
 
@@ -290,11 +290,11 @@ W marcu 1939 roku gazeta pochwaliła Rodzinę Wojskową, czyli związek żon i
 
 ### Niespodziewany gość
 
-25 lipca 1939 roku do wsi przyjechał niespodziewanie wojewoda Władysław Raczkiewicz. Ślad po nim został w szkolnej kronice. Dwa miesiące później, już we Francji, został prezydentem Polski. [89](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article)
+25 lipca 1939 roku do wsi przyjechał niespodziewanie wojewoda Władysław Raczkiewicz. Ślad po nim został w szkolnej kronice. Dwa miesiące później, już we Francji, został prezydentem Polski. [90](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article)
 
 ## 1939–1989 · Jeden kamień, różne mundury
 
-O okupacji w samej wsi wiemy bardzo mało. Więcej mówią kamienie: tablica w Wierzchocinie i grób przy kościele. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3718) [88](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
+O okupacji w samej wsi wiemy bardzo mało. Więcej mówią kamienie: tablica w Wierzchocinie i grób przy kościele. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3718) [89](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
 
 ### Urlop
 
@@ -316,9 +316,9 @@ Już w lipcu był w Borowym Młynie i spisywał, co wojna zniszczyła. Nie br
 
 ### Chleb
 
-To znamy tylko z późnego opisu. Jego autor przyznaje, że mimo wielu świadków nie wszystko udało się wyjaśnić. W lipcu 1942 roku trzech obcych ukryło się na skraju wsi. Na podwórku stał piec, a w nim świeży chleb. Zabrali go i uciekli w zboże. Ktoś to zauważył i zawiadomił żandarmów w Brzeźnie. Złapanym kazano wykopać dół. Potem ich zastrzelono. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
+To znamy tylko z późnego opisu. Jego autor przyznaje, że mimo wielu świadków nie wszystko udało się wyjaśnić. W lipcu 1942 roku trzech obcych ukryło się na skraju wsi. Na podwórku stał piec, a w nim świeży chleb. Zabrali go i uciekli w zboże. Ktoś to zauważył i zawiadomił żandarmów w Brzeźnie. Złapanym kazano wykopać dół. Potem ich zastrzelono. [88](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
 
-Kim byli? Najczęściej opowiada się, że to Polacy: ksiądz, lekarz i nauczyciel. Mieli uciec z obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/) albo w Bornem Sulinowie. Autor opisu w to nie wierzy. Uważa, że byli to jeńcy radzieccy, którzy uciekli z bliższego obozu albo z gospodarstwa. Ich ciał szukano przez kilka lat. Autor pisze, że do dziś ich nie znaleziono. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
+Kim byli? Najczęściej opowiada się, że to Polacy: ksiądz, lekarz i nauczyciel. Mieli uciec z obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/) albo w Bornem Sulinowie. Autor opisu w to nie wierzy. Uważa, że byli to jeńcy radzieccy, którzy uciekli z bliższego obozu albo z gospodarstwa. Ich ciał szukano przez kilka lat. Autor pisze, że do dziś ich nie znaleziono. [88](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
 
 ### Wywiezione rodziny
 
@@ -340,11 +340,11 @@ Jedna kobieta z tej wsi wróciła z zesłania po pięćdziesięciu trzech lata
 
 ### Trzej saperzy
 
-Latem 1945 roku do wsi przyjechało ponad trzydziestu polskich saperów. Mieli kuchnię polową i trzy wozy. Większość spała w szkole, sześciu u karczmarza Rudnika. [88](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
+Latem 1945 roku do wsi przyjechało ponad trzydziestu polskich saperów. Mieli kuchnię polową i trzy wozy. Większość spała w szkole, sześciu u karczmarza Rudnika. [89](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
 
-16 sierpnia trzech pojechało do Rekowa, do niewypału leżącego niedaleko szkoły. Wybuch słychać było aż tutaj. Zginęli Stanisław Piętka, Stanisław Gdula i Stefan Szymczyk. Pochowano ich w jednej trumnie, przy kościele. Grób jest tam do dziś. [88](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
+16 sierpnia trzech pojechało do Rekowa, do niewypału leżącego niedaleko szkoły. Wybuch słychać było aż tutaj. Zginęli Stanisław Piętka, Stanisław Gdula i Stefan Szymczyk. Pochowano ich w jednej trumnie, przy kościele. Grób jest tam do dziś. [89](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
 
-Ich koledzy rozminowywali okolicę jeszcze co najmniej tydzień. [88](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
+Ich koledzy rozminowywali okolicę jeszcze co najmniej tydzień. [89](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
 
 ### Dwa duże hole
 
@@ -360,11 +360,11 @@ Wiosną 1985 roku trzydziestu młodych ludzi postawiło płot przy szkolnym boi
 
 ### Tablica na szkole
 
-W 1985 roku na ceglanej ścianie szkoły zawisła rzeźbiona tablica. Przypomina ludzi, „którzy w lutym 1920 r. sercem stanęli przy Polsce a granicę odepchnęli na zachód”. [85](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
+W 1985 roku na ceglanej ścianie szkoły zawisła rzeźbiona tablica. Przypomina ludzi, „którzy w lutym 1920 r. sercem stanęli przy Polsce a granicę odepchnęli na zachód”. [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
 
 ![„Granicę odepchnęli na zachód”](assets/tablica.webp)
 
-Rzeźbiona tablica na ścianie szkoły. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons. Kadr przycięto. [85](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
+Rzeźbiona tablica na ścianie szkoły. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimedia Commons. Kadr przycięto. [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
 
 ## Od 1990 roku · Prawie tyle samo ludzi
 
@@ -372,27 +372,27 @@ W 1921 roku wieś miała 910 mieszkańców. Sto lat później miała ich 915. 
 
 ### Kościół z wieżą
 
-Kościół Ducha Świętego jest od 2000 roku zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski)) Dziś ma wieżę, której kiedyś zabronił landrat. [82](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg) [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Kiedy ją zbudowano, jeszcze nie ustaliliśmy.
+Kościół Ducha Świętego jest od 2000 roku zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski)) Dziś ma wieżę, której kiedyś zabronił landrat. [83](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg) [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Kiedy ją zbudowano, jeszcze nie ustaliliśmy.
 
 ### Szkoła, która biega
 
-W kwietniu 2001 roku w [Koczale](https://adamzorib.github.io/koczala/) ścigało się blisko trzystu młodych biegaczy z pięciu szkół. Ekipa z Borowego Młyna była druga. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67584) A pod koniec 2007 roku do wsi przyjechali biegacze z Człuchowa, na doroczny Bieg Mikołajkowy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+W kwietniu 2001 roku w [Koczale](https://adamzorib.github.io/koczala/) ścigało się blisko trzystu młodych biegaczy z pięciu szkół. Ekipa z Borowego Młyna była druga. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67584) A pod koniec 2007 roku do wsi przyjechali biegacze z Człuchowa, na doroczny Bieg Mikołajkowy. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 ![Szkoła](assets/szkola.webp)
 
-Stary budynek z czerwonej cegły i nowsza część. Zdjęcie: Gdaniec, CC BY-SA 4.0, Wikimedia Commons. [83](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_szko%C5%82a_1368.jpg)
+Stary budynek z czerwonej cegły i nowsza część. Zdjęcie: Gdaniec, CC BY-SA 4.0, Wikimedia Commons. [84](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_szko%C5%82a_1368.jpg)
 
 ### Kaszubskie słówka
 
-W 2007 roku dzieci i młodzież z Borowego Młyna pojechały do przedszkola w [Człuchowie](https://adamzorib.github.io/czluchow/). Śpiewały po kaszubsku. Potem przedszkolaki zgadywały, co znaczą kaszubskie słowa, a goście im podpowiadali. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+W 2007 roku dzieci i młodzież z Borowego Młyna pojechały do przedszkola w [Człuchowie](https://adamzorib.github.io/czluchow/). Śpiewały po kaszubsku. Potem przedszkolaki zgadywały, co znaczą kaszubskie słowa, a goście im podpowiadali. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 ### Sto lat później
 
-Nad jeziorem Gwiazdy stoi od 2008 roku Leśna Strażnica Tradycji i Patriotyzmu. 14 lutego 2020 roku odsłonięto tam kamień na stulecie „wojny palikowej”. Strzelały armaty, a list przysłał prezydent. Przyszli też potomkowie tych, którzy bronili granicy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66626) [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72692)
+Nad jeziorem Gwiazdy stoi od 2008 roku Leśna Strażnica Tradycji i Patriotyzmu. 14 lutego 2020 roku odsłonięto tam kamień na stulecie „wojny palikowej”. Strzelały armaty, a list przysłał prezydent. Przyszli też potomkowie tych, którzy bronili granicy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66626) [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72692)
 
 ![Leśna Strażnica](assets/straznica.webp)
 
-„Tu bëła - je - ji bãdze Polskô”, głosi kamień po lewej. Zdjęcie: YazJazz, CC BY-SA 4.0, Wikimedia Commons. [84](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn_-_Le%C5%9Bna_Stra%C5%BCnica_Tradycji_i_Patriotyzmu.jpg)
+„Tu bëła - je - ji bãdze Polskô”, głosi kamień po lewej. Zdjęcie: YazJazz, CC BY-SA 4.0, Wikimedia Commons. [85](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn_-_Le%C5%9Bna_Stra%C5%BCnica_Tradycji_i_Patriotyzmu.jpg)
 
 ### Kamień w lesie
 
@@ -472,15 +472,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1938** — Malich oświetla gospody prądem z rzeczki. [63](https://polona.pl/preview/8bd39689-b639-4291-8003-299e9347bbf9)
 
-**25 VII 1939** — Niespodziewana wizyta wojewody Raczkiewicza. [89](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article)
+**25 VII 1939** — Niespodziewana wizyta wojewody Raczkiewicza. [90](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article)
 
 **11 VII 1940** — Ksiądz Gończ umiera w obozie Sachsenhausen. [67](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
 
-**VII 1942** — Według późnego opisu żandarmi zabijają trzech uciekinierów. [87](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
+**VII 1942** — Według późnego opisu żandarmi zabijają trzech uciekinierów. [88](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
 
 **23 III 1944** — Żandarmi chwytają Franciszka Golisa. [77](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-wierzchocina/franciszek-golis)
 
-**16 VIII 1945** — Giną trzej saperzy. [88](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
+**16 VIII 1945** — Giną trzej saperzy. [89](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
 
 **1954–1961** — Wieś jest siedzibą gromady. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski))
 
@@ -488,7 +488,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 I 1969** — Gazeta pisze o siedmiu murarzach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69538)
 
-**1985** — Tablica na szkole. [85](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
+**1985** — Tablica na szkole. [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
 
 **28 VI 2000** — Kościół zostaje zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski))
 
@@ -498,7 +498,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2008** — Leśna Strażnica nad jeziorem Gwiazdy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66626)
 
-**14 II 2020** — Obchody stulecia. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72692)
+**14 II 2020** — Obchody stulecia. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72692)
 
 ## Liczby, nazwy, osoby
 
@@ -604,7 +604,7 @@ Szukaj zestawu *Heidemühl, Kreis Schlochau*. Samo *Heidemühl* i sam *Borowy M
 
 Urząd stanu cywilnego Heidemühl działał od 1874 roku. Zapisywał też ludzi z Upiłki, Wierzchociny i Osowa. Pierwszy urzędnik mieszkał w Osusznicy. [18](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Od 1896 roku był nim nauczyciel Kanthak z Borowego Młyna. [42](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=73) Katolicy należeli do parafii w Borzyszkowach, dopóki wieś nie miała własnego kościoła. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Ewangelicy mieli od 1885 roku parafię wspólną z [Pietrzykowem](https://adamzorib.github.io/pietrzykowo/). [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Od 1920 roku wieś była w Polsce, w powiecie chojnickim. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
-Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [93](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [94](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -644,7 +644,7 @@ Jedno z trzech leśnictw, które zostały w Polsce. [57](https://archive.org/d
 
 ### Leśna Strażnica (Leśna Strażnica)
 
-Pomnik z 2008 roku, niedaleko miejsca, gdzie według późniejszej opowieści wyrywano paliki. [84](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn_-_Le%C5%9Bna_Stra%C5%BCnica_Tradycji_i_Patriotyzmu.jpg) [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
+Pomnik z 2008 roku, niedaleko miejsca, gdzie według późniejszej opowieści wyrywano paliki. [85](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn_-_Le%C5%9Bna_Stra%C5%BCnica_Tradycji_i_Patriotyzmu.jpg) [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
 
 ### Lipnica (Liepnitz)
 
@@ -662,23 +662,23 @@ Idziemy od strumienia, przez wieś, na cmentarz. Część miejsc może być pryw
 
 ### Strumień Gwiazda ()
 
-Płynie z jeziora Gwiazdy do stawu. W 1748 roku pisano, że młyn stoi „na rzeczce borowej bystro ciekącej”. [81](https://www.openstreetmap.org/#map=15/53.9682/17.3152) [4](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+Płynie z jeziora Gwiazdy do stawu. W 1748 roku pisano, że młyn stoi „na rzeczce borowej bystro ciekącej”. [82](https://www.openstreetmap.org/#map=15/53.9682/17.3152) [4](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 ### Staw Młyński (Mühlenteich)
 
-W 1492 roku młyn dostał też staw. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Dziś jest tu Młyński Staw. [81](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
+W 1492 roku młyn dostał też staw. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Dziś jest tu Młyński Staw. [82](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
 
 ### Kościół Ducha Świętego ()
 
-Budowany w latach 1914–1916. Kobiety zastąpiły mężczyzn, którzy poszli na wojnę. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) [81](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
+Budowany w latach 1914–1916. Kobiety zastąpiły mężczyzn, którzy poszli na wojnę. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) [82](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
 
 ### Szkoła (Schule)
 
-Na mapie z 1940 roku zostało tu polskie słowo „Szk”. Na ścianie wisi tablica z 1985 roku. [80](https://igrek.amzp.pl/TK25_2069) [85](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
+Na mapie z 1940 roku zostało tu polskie słowo „Szk”. Na ścianie wisi tablica z 1985 roku. [81](https://igrek.amzp.pl/TK25_2069) [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
 
 ### Cmentarz ()
 
-Kiedy budowano kościół, brak cmentarza był drugim kłopotem. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) [81](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
+Kiedy budowano kościół, brak cmentarza był drugim kłopotem. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) [82](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
 
 ## Heidemühl im Kreis Schlochau
 
@@ -931,46 +931,49 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 79. [Zespół Szkół w Borowym Młynie: Historia szkoły, oprac. Mirosław Bukowski, 2022](https://zsborowymlyn.pl/historia-szkoly,31,pl) · PL  
    Szkoła w okupacji, siedem i osiem klas po wojnie, rozbudowa od 1963, boisko 1992/93, Zespół Szkół — Opracowanie wtórne · odczyt XII 2026
 
-80. [Meßtischblatt 1∶25 000, arkusze 2069 Eisenbrück, 1940, i 2070 Liepnitz, 1944](https://igrek.amzp.pl/TK25_2069) · MAPA  
+80. [ks. Jacek Halman, „Historia i kalendarium parafii pod wezwaniem Ducha Świętego w Borowym Młynie”, cz. I, „Osorya” nr 2 (21) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) · PL  
+   S. 4: żart o zającu na tutejszych piaskach. — Opracowanie wtórne · odczyt XII 2026
+
+81. [Meßtischblatt 1∶25 000, arkusze 2069 Eisenbrück, 1940, i 2070 Liepnitz, 1944](https://igrek.amzp.pl/TK25_2069) · MAPA  
    Wieś, Mühlenteich, Quesensee, szkoła i strumienie. Mapa okolicy jest złożona z tych arkuszy i z dwóch północnych. Skany w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
-81. [OpenStreetMap, mapa Borowego Młyna i okolicy](https://www.openstreetmap.org/#map=15/53.9682/17.3152) · MAPA  
+82. [OpenStreetMap, mapa Borowego Młyna i okolicy](https://www.openstreetmap.org/#map=15/53.9682/17.3152) · MAPA  
    Dzisiejsze nazwy jezior i osad, kościół, cmentarz, pomniki, naniesione przez wolontariuszy. © autorzy OpenStreetMap, licencja ODbL. — Sprawdzono ze źródłem · XII 2026
 
-82. [Borowy Młyn, kościół, zdjęcie z 26 czerwca 2025 roku, autor: Gdaniec, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg) · PL  
+83. [Borowy Młyn, kościół, zdjęcie z 26 czerwca 2025 roku, autor: Gdaniec, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg) · PL  
    Jasne ściany, czerwony dach, wysoka wieża z zegarem. — Sprawdzono ze źródłem · XII 2026
 
-83. [Borowy Młyn, szkoła, zdjęcie z 26 czerwca 2025 roku, autor: Gdaniec, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_szko%C5%82a_1368.jpg) · PL  
+84. [Borowy Młyn, szkoła, zdjęcie z 26 czerwca 2025 roku, autor: Gdaniec, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_szko%C5%82a_1368.jpg) · PL  
    Stary budynek z czerwonej cegły i nowsza część obok. — Sprawdzono ze źródłem · XII 2026
 
-84. [Leśna Strażnica w Borowym Młynie, zdjęcie z 20 kwietnia 2019 roku, autor: YazJazz, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn_-_Le%C5%9Bna_Stra%C5%BCnica_Tradycji_i_Patriotyzmu.jpg) · PL  
+85. [Leśna Strażnica w Borowym Młynie, zdjęcie z 20 kwietnia 2019 roku, autor: YazJazz, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn_-_Le%C5%9Bna_Stra%C5%BCnica_Tradycji_i_Patriotyzmu.jpg) · PL  
    Napis na kamieniu z 22 listopada 2008 roku, po kaszubsku i po polsku. — Odczyt ze zdjęcia · XII 2026
 
-85. [Tablica z 1985 roku w Borowym Młynie, zdjęcie, autor: Gdaniec, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg) · PL  
+86. [Tablica z 1985 roku w Borowym Młynie, zdjęcie, autor: Gdaniec, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg) · PL  
    Treść tablicy o lutym 1920 roku. — Odczyt ze zdjęcia · XII 2026
 
-86. [Wikipedia: Wojna palikowa](https://pl.wikipedia.org/wiki/Wojna_palikowa) · PL  
+87. [Wikipedia: Wojna palikowa](https://pl.wikipedia.org/wiki/Wojna_palikowa) · PL  
    „Około trzytysięczny tłum”, relacja Józefa Spiczaka-Brzezińskiego za M. Frydą (2019), upamiętnienia — Opracowanie wtórne · odczyt XII 2026
 
-87. [Andrzej Szutowicz, „Egzekucje na Polakach”, strona wsi Brzeźno Szlacheckie, 17 czerwca 2025](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293) · PL  
+88. [Andrzej Szutowicz, „Egzekucje na Polakach”, strona wsi Brzeźno Szlacheckie, 17 czerwca 2025](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293) · PL  
    Rozdział 6: trzej uciekinierzy zastrzeleni w Borowym Młynie w lipcu 1942 roku; wersje i wątpliwości autora — Opracowanie wtórne · odczyt XII 2026
 
-88. [Grób Saperów, Borowy Młyn, polska-org.pl, 2022](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html) · PL  
+89. [Grób Saperów, Borowy Młyn, polska-org.pl, 2022](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html) · PL  
    Napis z płyty i opis wypadku z 16 sierpnia 1945 roku. A. Szutowicz spisał go według relacji B. Reszki i E. Lipińskiego. — Opracowanie wtórne · odczyt XII 2026
 
-89. [„Borowy Młyn”, strona wsi Brzeźno Szlacheckie, 28 czerwca 2022](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article) · PL  
+90. [„Borowy Młyn”, strona wsi Brzeźno Szlacheckie, 28 czerwca 2022](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article) · PL  
    Wizyta wojewody Raczkiewicza 25 lipca 1939 roku, za kroniką szkolną. — Opracowanie wtórne · odczyt XII 2026
 
-90. [Dziennik Człuchowski, nr 17, 27 kwietnia 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67584) · PL  
+91. [Dziennik Człuchowski, nr 17, 27 kwietnia 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67584) · PL  
    Biegi przełajowe w Koczale 20 kwietnia, drugie miejsce szkoły z Borowego Młyna. — Tekst rozpoznany maszynowo · XII 2026
 
-91. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 grudnia 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+92. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 grudnia 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
    Dzieci z Borowego Młyna w człuchowskim przedszkolu; Bieg Mikołajkowy. — Tekst rozpoznany maszynowo · XII 2026
 
-92. [„Kawalerzy”, 2020, tekst A. Szutowicza](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72692) · PL  
+93. [„Kawalerzy”, 2020, tekst A. Szutowicza](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72692) · PL  
    Uroczystość w Borowym Młynie 14 lutego 2020 roku. — Tekst rozpoznany maszynowo · XII 2026
 
-93. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+94. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
