@@ -654,7 +654,7 @@ W 1863 roku miała z Borowym Młynem jednego wędrownego nauczyciela. [15](ht
 
 Jedna z ośmiu wsi, które musiały mleć w Borowym Młynie. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Starzno](https://adamzorib.github.io/starzno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Koczała](https://adamzorib.github.io/koczala/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Łękinia](https://adamzorib.github.io/lekinia/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Żychce](https://adamzorib.github.io/zychce/) · [Starzno](https://adamzorib.github.io/starzno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Koczała](https://adamzorib.github.io/koczala/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Borowy Młyn na mapie z 1940 roku
 
