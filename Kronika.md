@@ -110,6 +110,10 @@ W 1871 roku mieszkało tu 757 osób. [17](https://www.digitale-sammlungen.de/
 
 W 1871 roku urzędnicy zapytali mieszkańców, czy umieją czytać i pisać. Dzieci do dziesięciu lat liczono osobno. Starszych osób było 532. Umiało sto, nie umiało czterysta dziewiętnaście. O trzynastu nic nie zapisano. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
+### Urzędnik pilnuje szkoły
+
+Od 1875 roku katolicką szkołę we wsi sprawdzał urzędnik, naczelnik okręgu Lassmann z Mielna. Przejął to po inspektorze szkolnym z [Debrzna](https://adamzorib.github.io/debrzno/). Robił to przez dwadzieścia sześć lat. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361) [35](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=407)
+
 ### Strach
 
 W marcu 1877 roku gazeta z Chojnic opisała straszną historię. We wsi umarło dziecko. Ludzie podejrzewali, że to wampir, który szkodzi żywym. W nocy odkopali trumnę i odcięli zmarłemu głowę. Położyli ją między nogami. Kawałeczek ciała dali do zjedzenia innemu dziecku. [20](https://www.digitale-sammlungen.de/de/view/bsb11351329?page=308)
@@ -122,13 +126,13 @@ Przedruk w gazecie ze Schweinfurtu w Bawarii, 24 marca 1877 roku. [20](https:
 
 ### Tyfus
 
-Ludzie mieli się wtedy czego bać. W 1877 roku w powiecie szalał tyfus, a do tego była wielka bieda. [23](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) We wrześniu książę Karol Pruski przyznał z kasy zakonu joannitów trzy tysiące marek dla chorych z pięciu okręgów na północy powiatu. Wśród nich był Borowy Młyn. [22](https://www.digitale-sammlungen.de/de/view/bsb11325290?page=751)
+W 1877 roku w powiecie szalał tyfus, a do tego była wielka bieda. [23](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) We wrześniu książę Karol Pruski przyznał z kasy zakonu joannitów trzy tysiące marek dla chorych z pięciu okręgów na północy powiatu. Wśród nich był Borowy Młyn. [22](https://www.digitale-sammlungen.de/de/view/bsb11325290?page=751)
 
 W 1878 roku w okręgu Borowego Młyna zachorowało jeszcze piętnaście osób. Pięć umarło. [23](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
 
-### Urzędnik pilnuje szkoły
+Od wiosny 1881 roku w powiecie panował tyfus głodowy. W sierpniu katolicka gazeta z Monachium napisała, że do chorych wysłano dwie ewangelickie diakonisy, czyli siostry, które opiekowały się chorymi. Chorzy byli katolikami. Mówili po polsku, a po niemiecku słabo albo wcale. Siostry nie znały polskiego. [99](https://www.digitale-sammlungen.de/de/view/bsb11483484?page=122) W których wsiach to było, gazeta nie podała.
 
-Od 1875 roku katolicką szkołę we wsi sprawdzał urzędnik, naczelnik okręgu Lassmann z Mielna. Przejął to po inspektorze szkolnym z [Debrzna](https://adamzorib.github.io/debrzno/). Robił to przez dwadzieścia sześć lat. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361) [35](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=407)
+Jesienią 1884 roku tyfus plamisty wybuchł w sąsiednich wsiach: w Lipnicy, Ostrowitem, Kiedrowicach i Borzyszkowach. Do końca lutego zachorowało 107 osób, w tym 92 dzieci. Dzieci przechodziły go lekko. Z piętnastu chorych dorosłych czworo zmarło. [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80) O Borowym Młynie raport nie wspomina.
 
 ### Siedmiu poszukiwanych
 
@@ -463,6 +467,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 VII 1881** — Prokurator szuka siedmiu młodych ludzi. [24](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=751)
 
 **1885** — Parafia ewangelicka, z pastorem wspólnym z Pietrzykowem. [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
+
+**jesień 1884** — Tyfus plamisty w czterech sąsiednich wsiach. [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80)
 
 **27 X 1898** — Wybór dwóch Ollików z Upiłki. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
 
@@ -1014,6 +1020,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX: „Die Dorfschule zu Heidemühl”. — Odczyt ze skanu · XII 2026
+
+99. [„Das Bayerische Vaterland” (Monachium), nr 178, sierpień 1881](https://www.digitale-sammlungen.de/de/view/bsb11483484?page=122) · DE  
+   Kreis Schlochau: tyfus głodowy od wiosny i dwie diakonisy, które nie znają polskiego. — Odczyt ze skanu · XII 2026
+
+100. [Veröffentlichungen des Kaiserlichen Gesundheitsamtes 9, 1885](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80) · DE  
+   S. 72: tyfus plamisty w miejscowościach Lipnitz, Ostrowitt, Kiedran i Brozyszkowo, 107 chorych. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
