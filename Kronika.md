@@ -138,6 +138,12 @@ Kościoła nie mieli nadal. Modlili się w klasie szkolnej. W 1892 roku pismo
 
 Około 1887 roku we wsi była szkoła wspólna dla katolików i ewangelików. Uczyli w niej dwaj katolicy, Franz Schust i Bernhard Prabucki, oraz ewangelik Paul Kuschel. Schust miał czterdzieści trzy lata, pozostali po niecałe trzydzieści. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
+### Drzewa w piasku
+
+W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciela. Kilkanaście kilometrów na wschód od Borowego Młyna, koło Kłonecznicy, miejscami prawie nie było widać dróg. Zasypał je lotny piasek. W ogrodach drzewa owocowe stały w nim nieraz po same korony. Schultz uznał to za bardzo osobliwy widok. [97](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+
+O całym powiecie zapisał, że chleb piecze się z suszonych i zmielonych ziemniaków. Mąki dodawano jedną część na pięć. Taki chleb miał kolor torfu. [97](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+
 ### Dwaj Ollikowie
 
 27 października 1898 roku wybierano we wsi ludzi, którzy mieli potem wybrać posła. Wygrali Johann i Jakob Ollikowie z Upiłki. Popierali księdza Gehrta z Lichnów. Stali za nim wyborcy katolickiej partii Centrum i Polacy. Tydzień później, 3 listopada, wybrani zebrali się w Chojnicach. Wybory prowadził [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) z Chojnic, baron von Zedlitz. Zakwestionował obu Ollików. Są tu przecież inni ludzie o tym nazwisku, powiedział, więc nie wiadomo, o których chodzi. Wniosek przeszedł niepewną większością i wybór Ollików unieważniono. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
@@ -994,6 +1000,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Program opieki nad zabytkami powiatu bytowskiego na lata 2023–2026](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf) · PL  
    Wykaz zabytków gminy Lipnica: chałupy, stodoły, piwnice, młyny, kościoły i cmentarze. — Sprawdzono ze źródłem · XII 2026
+
+97. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174) · DE  
+   S. 6 (obraz 174): piaski koło Klonisnitza, drzewa zasypane do korony, chleb z ziemniaków. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
