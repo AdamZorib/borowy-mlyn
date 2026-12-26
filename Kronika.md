@@ -106,6 +106,16 @@ Komisja sejmu streszcza pismo leśnika Giesego. [13](https://www.digitale-sammlu
 
 W 1870 roku do parlamentu w Berlinie napisał Giese, były leśniczy z sąsiedniej Upiłki. Prosił, żeby posłowie kazali prokuraturze w Chojnicach albo w Kwidzynie dokładnie zbadać jego doniesienie na gospodarza Zielinskiego. Powołał się na kodeks karny i na przepisy o ochronie pól. [114](https://www.digitale-sammlungen.de/de/view/bsb10518330?page=295) O co go oskarżał, w spisie nie napisano. Czy to ten sam Giese, nie wiemy.
 
+### Proces o gęś
+
+Wiosną 1862 roku gazety opisały zdarzenie z północy powiatu człuchowskiego. Nauczyciel W. ze wsi S. wszedł do gospodarza we wsi O. Siedziało tam kilku ludzi i piło trunek, który gazeta nazywa „kaszubskim winem”. Zarzucili nauczycielowi morderstwo i kradzież. Na dowód przynieśli z podwórza nieżywą gęś. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4V3DJSKOHW5FB7VAY6XL5SIMHNB54K7M?issuepage=3)
+
+Potem urządzili sąd. Jeden ogłosił się prokuratorem. Przewodniczył handlarz koni L. Do składu posłali jeszcze po wiejskiego przysięgłego, a on chętnie przyszedł. Wyrok brzmiał: pięć lat ciężkiego więzienia i 50 talarów kary. Więzienie zamienili na bicie i sami bili. Zabrali nauczycielowi talara za gęś i zegarek. Ktoś pożyczył im pod ten zegarek jeszcze talara. Przepili go. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6)
+
+Latem sprawa trafiła do prawdziwego sądu, w Chojnicach. Trzech oskarżonych uniewinniono. „Przewodniczący” dostał osiem miesięcy więzienia. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5)
+
+Nazwy wsi gazety nie podały, tylko pierwszą literę. Pewne jest jedno: działo się to na północy powiatu człuchowskiego, w okolicy, gdzie mieszkali Kaszubi. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) Na literę O zaczynają się tu Osusznica, Osowo i Ostrowite. [18](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80) Czy to któraś z tych wsi, nie wiemy. Letnia wiadomość opisuje to trochę inaczej. Pobity uczył w tej samej wsi, a do karczmy go zwabiono. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5)
+
 ### Sto talarów za jezioro
 
 Marianna Jesewska była wdową po karczmarzu Rudniku i wyszła za mąż po raz drugi. W 1862 roku napisała do sejmu. Pierwszemu mężowi odebrano kiedyś na pewien czas połów na jeziorze Długim. Chciała za to sto talarów. [14](https://www.digitale-sammlungen.de/de/view/bsb10517786?page=82) Odpowiedzi nie znamy.
@@ -125,6 +135,22 @@ Licytację wyznaczono na 14 grudnia o dziesiątej rano w osadzie Glashütte Ei
 Mathias Ringwelski z Upiłki miał 23 lata. Służył w pruskiej artylerii jako kanonier, czyli żołnierz przy armacie. 3 lipca 1866 roku pod Königgrätz, dzisiejszym Hradcem Králové w Czechach, Prusacy bili się z Austriakami. Ringwelski został ranny w lewy bark. [113](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391)
 
 W sierpniu leżał w szpitalu w Libercu, a potem w Görlitz. 17 sierpnia lekarze go zoperowali. Zmarł 23 września. [113](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391) Wiemy o nim z książki dla lekarzy, wydanej trzynaście lat później.
+
+### Kaszubski chłop w sejmie
+
+W Osusznicy, około sześciu kilometrów na wschód stąd, gospodarzył Johann Rutz. Urzędowy spis nazywa go właścicielem majątku, a gazeta z Wrocławia „kaszubskim chłopem”. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRKVA2OFUPSCGVJJSDG632A4SOVLIR75?issuepage=8) [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2) W listopadzie 1870 roku został posłem do pruskiego sejmu w Berlinie. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11)
+
+Powiaty chojnicki i człuchowski wybierały posłów razem. Polscy wyborcy umówili się z niemieckimi katolikami, że poprą dwóch ludzi: Rutza i Friedricha von Kehlera, byłego dyplomatę z Berlina. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) Obaj dostali po 241 głosów, a ich przeciwnicy po 216. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TOIKTO6TF246KPRXUS475ZQ5R72DKZB?issuepage=3)
+
+![Umowa przed wyborami](assets/u_rutz1870.webp)
+
+Berlińska gazeta z 8 listopada 1870 roku pisze, że Polacy i niemieccy katolicy poprą Rutza z Osusznicy i Friedricha von Kehlera. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9)
+
+Kim był Rutz, gazety pisały różnie. Wiosną 1870 roku jedna podała, że jest niemieckim katolikiem. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIRVTF3WKQQ46RTMY6Q7RCEBXMGFCELG?issuepage=6) Jesienią inna nazwała go „polskim Kaszubą”. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) W Berlinie wstąpił do polskiej frakcji. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2)
+
+W lutym 1872 roku sejm głosował nad ustawą o nadzorze nad szkołami. Inspektorów szkolnych miało wyznaczać tylko państwo. Tych, którzy robili to obok innej pracy, mogło w każdej chwili odwołać. Byli wśród nich duchowni. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) 10 lutego głosy zapisywano po nazwisku. Rutz głosował przeciw, Kehler też. Za było 197 posłów, przeciw 171. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S5H3FNXN5BWCCM7OTY3TAYNX2EDDYKTS?issuepage=14) [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) Trzy dni później, w ostatnim głosowaniu, sejm przyjął ustawę 207 głosami do 155. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5AQLCES43VXWAP465ICASKMGM7656UH?issuepage=2) Trzy lata później urzędnik zaczął sprawdzać katolicką szkołę w Borowym Młynie. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361)
+
+Przemówienia Rutza nie znaleźliśmy. W 1873 roku na jego miejsce wystawiono kogoś innego i wybory wygrali przeciwnicy. [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY26X3H2NCQDVKFOIKFLBBC22N4JANQO?issuepage=1) [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HYS2CGO4UGLNHBLM32OCPTK62JQS6BB?issuepage=2) W 1890 roku majątek w Osusznicy należał do Johanna Josepha Rutza. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) Rok później właściciel majątku Rutz z Osusznicy był ławnikiem w Człuchowie, w sądzie do spraw nowych rent. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Czy to dawny poseł, czy ktoś z rodziny, nie wiemy.
 
 ## 1871–1918 · Czternaście tysięcy w czternaście dni
 
@@ -330,9 +356,17 @@ Najczęstsze nazwisko to Rudnick, pisane też Rudnik. Ma je kilkunastu żołnier
 
 W 1920 roku wieś znalazła się w Polsce, tuż przy granicy. O tym, jak ta granica powstała, opowiada się tu do dziś. Sprawdziliśmy, co zapisano po czterech latach, a co dopiero po kilkudziesięciu. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
 
+### Strzały koło nadleśnictwa
+
+Na początku grudnia 1918 roku, kilka tygodni po końcu wojny, gazeta z Królewca podała wiadomość z Czarnego. Uzbrojeni ludzie mieli niedawno oblegać nadleśnictwo Eisenbrück, dzisiejszą Żołnę. Mocno przy tym strzelano. Według gazety byli to polscy żołnierze z Borowego Młyna i Upiłki, którzy rabowali, oraz zbiegli jeńcy. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
+
+Z Czarnego pojechało tam trzydziestu ludzi z karabinem maszynowym. Byli to ranni z tamtejszych szpitali, którzy sami się zgłosili. Rozpędzili oblegających i zatrzymali przywódców. W Czarnem powstała straż obywatelska. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
+
+Znamy to tylko z jednej niemieckiej gazety, wrogiej Polakom. Pisała o „bandzie” i o rabowaniu, ale dowodów nie podała. Co mówiła druga strona, nie wiemy. Nie podała dnia ani nazwisk. Nie napisała też, czy ktoś zginął. „Polscy żołnierze” to może miejscowi Kaszubi i Polacy, którzy wrócili z niemieckiego wojska. To nasz domysł.
+
 ### Kije
 
-Najstarszy zapis, jaki znaleźliśmy, jest z 12 grudnia 1924 roku. Jakiś parafianin napisał do gazety w Chojnicach. Parafię chciano przepołowić, „lecz kochany ludek miejscowy kijami odpędziwszy straż niemiecką, wytknął sobie granice”. Polska zyskała na tym „trzy leśniczówki wykwintnego lasu”. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
+Najstarszy zapis o wytyczaniu granicy, jaki znaleźliśmy, jest z 12 grudnia 1924 roku. Jakiś parafianin napisał do gazety w Chojnicach. Parafię chciano przepołowić, „lecz kochany ludek miejscowy kijami odpędziwszy straż niemiecką, wytknął sobie granice”. Polska zyskała na tym „trzy leśniczówki wykwintnego lasu”. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
 Przy sporze o granicę autor podał jedno nazwisko. To Wiktor Kulerski, znany wydawca gazet. Miał chcieć podziału parafii. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Nie ma za to daty, liczby ludzi ani nazwiska nikogo, kto trzymał kij. O palikach i strzałach autor nie wspomina. Późny opis pokazuje Kulerskiego inaczej. Według niego delegacja ze wsi pojechała do komisji w Toruniu i tam to on zajął się sprawą granicy. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
 
@@ -610,6 +644,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 XII 1859** — Leśnik Giese wysyła do sejmu 144 strony. [13](https://www.digitale-sammlungen.de/de/view/bsb10517773?page=277)
 
+**III 1862** — Gazety opisują samozwańczy sąd nad nauczycielem, gdzieś na północy powiatu. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6)
+
 **1863** — Wolna posada wędrownego nauczyciela. [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82)
 
 **14 XII 1864** — Termin licytacji sześciuset sosen i kloców. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10)
@@ -618,7 +654,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1870** — Giese z Upiłki pisze do parlamentu w Berlinie. [114](https://www.digitale-sammlungen.de/de/view/bsb10518330?page=295)
 
+**XI 1870** — Johann Rutz z Osusznicy zostaje posłem do pruskiego sejmu. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11)
+
 **1 XII 1871** — Spis: 757 osób. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+**10 II 1872** — Rutz głosuje przeciw państwowemu nadzorowi nad szkołami. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2)
 
 **1875** — Szkołę katolicką zaczyna nadzorować urzędnik z Mielna. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361)
 
@@ -673,6 +713,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 35 nazwiskach słowo „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
 
 **wiosna 1916** — Kościół gotowy, bez wieży. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
+
+**jesień 1918** — Strzały koło nadleśnictwa Eisenbrück. Zna to tylko jedna niemiecka gazeta. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
 
 **1920** — Spór o granicę. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
 
@@ -778,6 +820,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jakub Szypryt** — gospodarz, 1828 rok
 
 **Giese** — leśnik, pisał do sejmu
+
+**Johann Rutz** — z Osusznicy, poseł do pruskiego sejmu w latach 1870–1873
 
 **Marianna Jesewska** — wdowa po karczmarzu Rudniku, 1862 rok
 
@@ -1358,6 +1402,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) · PL  
    S. 12: gimnazjada wojewódzka w Debrznie, wśród dziewcząt wygrało gimnazjum w Borowym Młynie. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Glauchauer Tageblatt, 23 III 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) · DE  
+   S. 6: sąd nad nauczycielem W. we wsi O., na północy powiatu człuchowskiego. — Odczyt ze skanu · XII 2026
+
+144. [Aachener Zeitung, 24 III 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4V3DJSKOHW5FB7VAY6XL5SIMHNB54K7M?issuepage=3) · DE  
+   S. 3: ta sama historia, trochę inne słowa. — Tekst rozpoznany maszynowo · XII 2026
+
+145. [Königsberger Hartungsche Zeitung, 2 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5) · DE  
+   S. 5: wyrok sądu przysięgłych w Chojnicach. — Odczyt ze skanu · XII 2026
+
+146. [Berlinische Nachrichten, 7 V 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIRVTF3WKQQ46RTMY6Q7RCEBXMGFCELG?issuepage=6) · DE  
+   S. 6: kandydaci katolików. Nazwa majątku przekręcona: Ossanken. — Odczyt ze skanu · XII 2026
+
+147. [National-Zeitung, 8 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) · DE  
+   S. 9: umowa polskich wyborców z niemieckimi katolikami. Gazeta powołuje się na „Gazetę Toruńską”. — Odczyt ze skanu · XII 2026
+
+148. [Düsseldorfer Zeitung, 18 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TOIKTO6TF246KPRXUS475ZQ5R72DKZB?issuepage=3) · DE  
+   S. 3: wynik wyborów, 241 do 216 głosów. — Tekst rozpoznany maszynowo · XII 2026
+
+149. [National-Zeitung, 17 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11) · DE  
+   S. 11: wybrany Johann Rutz, 241 głosów. — Odczyt ze skanu · XII 2026
+
+150. [Breslauer Zeitung, 20 XII 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2) · DE  
+   S. 2: „kaszubski chłop Rutz” w polskiej frakcji. — Odczyt ze skanu · XII 2026
+
+151. [National-Zeitung, 11 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S5H3FNXN5BWCCM7OTY3TAYNX2EDDYKTS?issuepage=14) · DE  
+   S. 14: imienna lista głosów nad ustawą o nadzorze szkolnym, Rutz i Kehler na „nie”. — Odczyt ze skanu · XII 2026
+
+152. [Düsseldorfer Zeitung, 13 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) · DE  
+   S. 2: data głosowania (10 lutego), wynik 197 do 171 i Rutz wśród głosujących na „nie”. — Tekst rozpoznany maszynowo · XII 2026
+
+153. [Fränkisches Volksblatt, 14 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5AQLCES43VXWAP465ICASKMGM7656UH?issuepage=2) · DE  
+   S. 2: ustawa o nadzorze szkolnym przyjęta w ostatnim głosowaniu, 207 do 155 głosów. — Odczyt ze skanu · XII 2026
+
+154. [Deutscher Reichsanzeiger, 29 XI 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRKVA2OFUPSCGVJJSDG632A4SOVLIR75?issuepage=8) · DE  
+   S. 8: spis posłów, „Rutz, Gutsbesitzer, Osusznica bei Liepnitz”. — Odczyt ze skanu · XII 2026
+
+155. [Königsberger Hartungsche Zeitung, 21 X 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY26X3H2NCQDVKFOIKFLBBC22N4JANQO?issuepage=1) · DE  
+   S. 1: kandydaci w 1873 roku. Zamiast Rutza von Kobylinski. — Odczyt ze skanu · XII 2026
+
+156. [National-Zeitung, 5 XI 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HYS2CGO4UGLNHBLM32OCPTK62JQS6BB?issuepage=2) · DE  
+   S. 2: wybrani von Oven i Wehr, dotychczasowi posłowie Kehler i Rutz. — Odczyt ze skanu · XII 2026
+
+157. [Deutscher Reichsanzeiger, 7 X 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) · DE  
+   S. 12: prawo do połowu ryb dóbr Ossusnitza, ziemia Johanna Josepha Rutza. — Odczyt ze skanu · XII 2026
+
+158. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu rozjemczego w Człuchowie, wśród nich Rutz z Osusznicy. — Odczyt ze skanu · XII 2026
+
+159. [Ostpreußische Zeitung, 2 XII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5) · DE  
+   S. 5: wiadomość z Czarnego o nadleśnictwie Eisenbrück. Druk słabo czytelny. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
