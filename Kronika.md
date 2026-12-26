@@ -244,7 +244,7 @@ Landrat był najpierw przeciwny całej budowie. W końcu ustąpił, ale wieży 
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 189 wpisów z miejscem Heidemühl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Heidenmühl. To 157 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 35 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Wilhelm Strömer, Stephan Ringwelski, Franz Durawa, Franz Lehmanzyk, Franz Bimczyk. Z 1915 roku: Paul von Malottki, Winzens Krutza, Martin Budnick, Otto Schulz, Wladislaus Koslowski, Franz Myszka, Franz Kapiczka, Michael Tanetzki, Bernhard Ollick. Z 1916 roku: Josef Kapischke, Otto Kroggel, Vinzent Tandetzki, Theodor Rudnick. Z 1917 roku: Joseph Zmuda, Stanislaus von Gliszczynski, Franz Bynczik, Wilhelm Holznagel, Johann von Borczyskowski, Konrad Kanthak, August Mischke, Walter Rückert, Johann Mischke, Johann Felski. Z 1918 roku: Johann Mischnik, Kasimir Rettke, Franz Tandecki, Franz Ollick, Paul Helbing, Johann Tybora, Josef Klepin. [110](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: Wilhelm Strömer, Stephan Ringwelski, Franz Durawa, Franz Lehmanzyk, Franz Bimczyk. Z 1915 roku: Paul von Malottki, Winzens Krutza, Martin Budnick, Otto Schulz, Wladislaus Koslowski, Franz Myszka, Franz Kapiczka, Michael Tanetzki, Bernhard Ollick. Z 1916 roku: Josef Kapischke, Otto Kroggel, Vinzent Tandetzki, Theodor Rudnick. Z 1917 roku: Joseph Zmuda, Stanislaus von Gliszczynski, Franz Bynczik, Wilhelm Holznagel, Johann von Borczyskowski, Konrad Kanthak, August Mischke, Walter Rückert, Johann Mischke, Johann Felski. Z 1918 roku: Johann Mischnik, Kasimir Rettke, Franz Tandecki, Franz Ollick, Paul Helbing, Johann Tybora, Josef Klepin. [110](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Najczęstsze nazwisko to Rudnick, pisane też Rudnik. Ma je kilkunastu żołnierzy. Leon Wirkus był na liście zaginionych w listopadzie 1914 i we wrześniu 1918 roku. W lutym 1919 roku podano, że jest w niewoli. Czy to wciąż ten sam człowiek, nie wiemy. [110](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -1123,7 +1123,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Lista odznaczonych. Wśród nich kowal August Falk z Borowego Młyna — Odczyt ze skanu · XII 2026
 
 110. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 189 wpisów z miejscem Heidemühl, Kreis Schlochau, 157 różnych nazwisk z imieniem, 35 ze słowem „tot”. Także z przekręconą nazwą, na przykład Heidenmühl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 189 wpisów z miejscem Heidemühl, Kreis Schlochau, 157 różnych nazwisk z imieniem, 35 ze słowem „tot”. Także z przekręconą nazwą, na przykład Heidenmühl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
