@@ -378,6 +378,10 @@ W sali Rudnika przemówił delegat mieszkańców, Adamczyk. Powiedział, że to
 
 Przemówienie Adamczyka do wojewody w „Dzienniku Pomorskim”. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002)
 
+### Sto czterdzieści osiem dzieci
+
+Tyle uczniów miała szkoła w grudniu 1925 roku. Uczyli się w trzech izbach. Piętnaścioro dzieci miało na lekcje ponad trzy kilometry. [78](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9)
+
 ### Czternaście próśb
 
 Wieś miała ich czternaście. Chciała kolei, szosy, jarmarków i lekarza. „Dzieci i dorośli umierają tu bez lekarza”. Do Chojnic było czterdzieści pięć kilometrów. Załatwienie jednej sprawy w urzędzie zajmowało tydzień, bo nie każdego stać było na furmankę. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002)
@@ -385,10 +389,6 @@ Wieś miała ich czternaście. Chciała kolei, szosy, jarmarków i lekarza. „
 Ludzie prosili też, żeby łatwiej im było chodzić przez granicę. Chcieli robić zakupy w Miastku i Bytowie bez cła albo za małą opłatą. Chcieli sprzedawać tam gęsi, masło i jajka. Do pracy w Niemczech prosili o bezpłatne przepustki na osiem miesięcy, bo na miejscu pracy nie było. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Nowa granica odcięła ich od sklepów.
 
 Wojewoda obiecał, że rząd pomoże zbudować kolejkę i że będzie lekarz. Co najmniej raz na dwa tygodnie miał przyjeżdżać starosta albo jego urzędnik. Przepustki graniczne miały być na miejscu. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) W październiku gazeta zapowiedziała lekarza, doktora Kalickiego. [50](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_228_266563) W 1929 roku do Chojnic jeździł już autobus pana Rudnika. [56](https://archive.org/details/kpbc.umk.pl.KM_01205_1929_290_238730) Kolei wieś nie ma do dziś. [82](https://www.openstreetmap.org/#map=15/53.9682/17.3152)
-
-### Sto czterdzieści osiem dzieci
-
-Tyle uczniów miała szkoła w grudniu 1925 roku. Uczyli się w trzech izbach. Piętnaścioro dzieci miało na lekcje ponad trzy kilometry. [78](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9)
 
 ### Niemieckie piosenki
 
