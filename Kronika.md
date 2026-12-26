@@ -1386,7 +1386,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 11: Johann Stanislawski będzie się nazywał Stenzeler. — Odczyt ze skanu · XII 2026
 
 137. [Deutscher Reichsanzeiger, 9 X 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVOBLETJRJ54E3743JYHDSPLEYFDYIUT?issuepage=5) · DE  
-   S. 5: Leo Stanislawski będzie się nazywał Staus. — Tekst rozpoznany maszynowo · XII 2026
+   S. 5: Leo Stanislawski będzie się nazywał Staus. — Odczyt ze skanu · XII 2026
 
 138. [Głos Pomorza, 22 III 1983, nr 68 (9579)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786) · PL  
    S. 8: ogłoszenie przedsiębiorstwa z Koszalina, terminarz spędów zwierząt na kwiecień, maj i czerwiec 1983 roku. — Tekst rozpoznany maszynowo · XII 2026
@@ -1407,7 +1407,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 6: sąd nad nauczycielem W. we wsi O., na północy powiatu człuchowskiego. — Odczyt ze skanu · XII 2026
 
 144. [Aachener Zeitung, 24 III 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4V3DJSKOHW5FB7VAY6XL5SIMHNB54K7M?issuepage=3) · DE  
-   S. 3: ta sama historia, trochę inne słowa. — Tekst rozpoznany maszynowo · XII 2026
+   S. 3: ta sama historia, trochę inne słowa. — Odczyt ze skanu · XII 2026
 
 145. [Königsberger Hartungsche Zeitung, 2 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5) · DE  
    S. 5: wyrok sądu przysięgłych w Chojnicach. — Odczyt ze skanu · XII 2026
@@ -1419,7 +1419,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 9: umowa polskich wyborców z niemieckimi katolikami. Gazeta powołuje się na „Gazetę Toruńską”. — Odczyt ze skanu · XII 2026
 
 148. [Düsseldorfer Zeitung, 18 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TOIKTO6TF246KPRXUS475ZQ5R72DKZB?issuepage=3) · DE  
-   S. 3: wynik wyborów, 241 do 216 głosów. — Tekst rozpoznany maszynowo · XII 2026
+   S. 3: wynik wyborów, 241 do 216 głosów. — Odczyt ze skanu · XII 2026
 
 149. [National-Zeitung, 17 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11) · DE  
    S. 11: wybrany Johann Rutz, 241 głosów. — Odczyt ze skanu · XII 2026
