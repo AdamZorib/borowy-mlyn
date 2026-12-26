@@ -1477,7 +1477,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 14: imienna lista głosów nad ustawą o nadzorze szkolnym, Rutz i Kehler na „nie”. — Odczyt ze skanu · XII 2026
 
 152. [Düsseldorfer Zeitung, 13 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) · DE  
-   S. 2: data głosowania (10 lutego), wynik 197 do 171 i Rutz wśród głosujących na „nie”. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: data głosowania (10 lutego), wynik 197 do 171 i Rutz wśród głosujących na „nie”. — Odczyt ze skanu · XII 2026
 
 153. [Fränkisches Volksblatt, 14 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5AQLCES43VXWAP465ICASKMGM7656UH?issuepage=2) · DE  
    S. 2: ustawa o nadzorze szkolnym przyjęta w ostatnim głosowaniu, 207 do 155 głosów. — Odczyt ze skanu · XII 2026
