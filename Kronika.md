@@ -212,6 +212,10 @@ W XX wieku Bernard Sychta zapisał przezwisko mieszkańców parafii: Kukełkowi
 
 W październiku 1912 roku kowal August Falk z Borowego Młyna dostał medal za ratowanie życia. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1) Kogo uratował, gazeta nie napisała.
 
+![„Schmiedemeister August Falk”](assets/u_falk1912.webp)
+
+Kowal August Falk na końcu listy odznaczonych. Heidemühl to Borowy Młyn. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1)
+
 ### Kamień młyński na szyi
 
 Przed 1914 rokiem językoznawca Friedrich Lorentz zapisywał słowo w słowo, jak ludzie mówią po kaszubsku. Dwie bajki ma z Borowego Młyna. Jeden gospodarz, około trzydziestu lat, opowiedział mu bajkę o silnym parobku. [38](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
