@@ -114,6 +114,12 @@ Marianna Jesewska była wdową po karczmarzu Rudniku i wyszła za mąż po raz 
 
 W 1843 roku katolik Johann Georg Schlumm dostał we wsi stałą posadę nauczyciela. [10](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=301) W 1863 roku władze szukały ewangelika na „posadę wędrownego nauczyciela”. Miał uczyć na zmianę w Borowym Młynie i w Lipnicy. Dwa lata później posada znów była wolna. [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82) [16](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=107)
 
+### Sześćset sosen
+
+W grudniu 1864 roku nadleśnictwo Eisenbrück ogłosiło w Berlinie licytację drewna. Wystawiono około sześciuset ściętych sosen i kloców z czterech części lasu. Jedna nazywała się Heidemühl, tak jak Borowy Młyn po niemiecku. Kto chciał obejrzeć drewno, mógł poprosić leśniczego. Większość leżała od niecałego kilometra do prawie czterech kilometrów od Brdy, którą dało się je spławić. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10)
+
+Licytację wyznaczono na 14 grudnia o dziesiątej rano w osadzie Glashütte Eisenbrück. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10) Kto kupił drewno, nie wiemy.
+
 ### Kanonier z Upiłki
 
 Mathias Ringwelski z Upiłki miał 23 lata. Służył w pruskiej artylerii jako kanonier, czyli żołnierz przy armacie. 3 lipca 1866 roku pod Königgrätz, dzisiejszym Hradcem Králové w Czechach, Prusacy bili się z Austriakami. Ringwelski został ranny w lewy bark. [113](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391)
@@ -160,17 +166,41 @@ W lipcu 1881 roku prokurator z Chojnic szukał siedmiu młodych ludzi z Boro
 
 Niektórzy ewangelicy mieli do pastora ponad trzy pruskie [mile](https://adamzorib.github.io/czarne/slownik.html#mila). Byli tak biedni, że na plebanię nie mogli dać nic. [26](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185) W 1885 roku dostali własną parafię. Pastora mieli wspólnego z [Pietrzykowem](https://adamzorib.github.io/pietrzykowo/). [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) W 1887 roku Towarzystwo Gustawa Adolfa, które wspierało ubogie parafie ewangelickie, przyznało tej parafii 820 marek. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2)
 
-Kościoła nie mieli nadal. Modlili się w klasie szkolnej. W 1892 roku pismo ewangelickie podało, że trwa to już dwadzieścia cztery lata. Wielu umarło „z tęsknotą w sercu za własnym domem Bożym”. Na budowę leżało już ponad piętnaście tysięcy marek. O dar od króla kazano jeszcze poczekać. [29](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148) Kościół stanął przed końcem 1896 roku. Był pierwszy we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11865195?page=1029)
+Kościoła nie mieli nadal. Modlili się w klasie szkolnej. W 1892 roku pismo ewangelickie podało, że trwa to już dwadzieścia cztery lata. Wielu umarło „z tęsknotą w sercu za własnym domem Bożym”. Na budowę leżało już ponad piętnaście tysięcy marek. O dar od króla kazano jeszcze poczekać. [29](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148) Kościół poświęcono jednak już w listopadzie 1892 roku. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2) Był pierwszy we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11865195?page=1029)
 
 ### Jedna szkoła, dwa wyznania
 
 Około 1887 roku we wsi była szkoła wspólna dla katolików i ewangelików. Uczyli w niej dwaj katolicy, Franz Schust i Bernhard Prabucki, oraz ewangelik Paul Kuschel. Schust miał czterdzieści trzy lata, pozostali po niecałe trzydzieści. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+### Dzwony od cesarza
+
+W 1887 roku ewangelicy z Borowego Młyna poprosili cesarza Wilhelma I o dzwony. W styczniu 1888 roku przyszły dwa. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/STXS2QHM7TPV5IOTNJSCOQPK56NV2FYO?issuepage=17) [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AHGPXGWPBZ4B6YJ76ZAT33FKFCR2QLAK?issuepage=2) Kościoła jeszcze nie było, więc zbudowano dla nich osobną dzwonnicę. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/STXS2QHM7TPV5IOTNJSCOQPK56NV2FYO?issuepage=17)
+
+Ledwie zawisły, przyszła wiadomość, że cesarz nie żyje. Dzwoniono czternaście dni, po trzy godziny dziennie. W dniu pogrzebu dzwony biły od siódmej rano do szóstej wieczorem, z krótkimi przerwami. Ciągnęli je na zmianę mężczyźni i kobiety. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/STXS2QHM7TPV5IOTNJSCOQPK56NV2FYO?issuepage=17) Rok później opowiadał o tym kaznodzieja na zebraniu towarzystwa z Poczdamu. [132](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2EUZNFX6BUVLXWB23RNH5TFZSSVHOXCP?issuepage=6)
+
+![Cesarskie dzwony](assets/u_dzwony1888.webp)
+
+Gazeta ze Stuttgartu opowiada, jak ewangelicy z Borowego Młyna dostali od cesarza dzwony i jak mu nimi dzwonili. Heidemühl to Borowy Młyn. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/STXS2QHM7TPV5IOTNJSCOQPK56NV2FYO?issuepage=17)
+
+Gazeta ze Stuttgartu podała, skąd wzięła się prośba. Katolicy mieli odmówić ewangelikom swoich dzwonów na pogrzeby. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/STXS2QHM7TPV5IOTNJSCOQPK56NV2FYO?issuepage=17) To opowieść strony ewangelickiej, która zbierała wtedy pieniądze na budowę kościołów. Katolickiego kościoła we wsi nie było, więc mogło chodzić o dzwony w Borzyszkowach. Co mówili o tym katolicy, nie wiemy.
 
 ### Drzewa w piasku
 
 W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciela. Kilkanaście kilometrów na wschód od Borowego Młyna, koło Kłonecznicy, miejscami prawie nie było widać dróg. Zasypał je lotny piasek. W ogrodach drzewa owocowe stały w nim nieraz po same korony. Schultz uznał to za bardzo osobliwy widok. [97](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
 
 O całym powiecie zapisał, że chleb piecze się z suszonych i zmielonych ziemniaków. Mąki dodawano jedną część na pięć. Taki chleb miał kolor torfu. [97](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
+
+### Kościół w urodziny Lutra
+
+10 listopada 1892 roku ewangelicy z Borowego Młyna poświęcili swój kościół. To dzień urodzin Marcina Lutra. Wierni mieszkali w osiemnastu miejscowościach, wśród polskich katolików. Dotąd modlili się w ciasnej izbie katolickiej szkoły. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2)
+
+![Długo oczekiwane święto](assets/u_kosciol1892.webp)
+
+Początek wiadomości o poświęceniu kościoła 10 listopada 1892 roku. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2)
+
+Pastor Gerner pożegnał szkolną izbę. Potem wszyscy poszli do nowego kościoła. Biły dzwony i brzmiała pieśń Lutra „Warownym grodem jest nasz Bóg”. Było czternastu duchownych. Goście byli nawet z Pomorza. Po kazaniu odbyły się dwa pierwsze chrzty. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2)
+
+Opisała to gazeta ewangelicka. Pisała, że plac, pieniądze i budowę dała „chrześcijańska miłość”, czyli najpewniej dary. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2) Ile to kosztowało, nie podała.
 
 ### Dziesięć marek na obiady
 
@@ -246,6 +276,16 @@ W XX wieku Bernard Sychta zapisał przezwisko mieszkańców parafii: Kukełkowi
 
 W sierpniu 1910 roku gazeta z Torunia podała, że w Borzyszkowach powstał polski bank ludowy. Założył go ksiądz prałat Wawrzyniak. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_188_165315/page/n2)
 
+### Sprzedali i wyjechali
+
+Hermann i Albertine Gohlowie sprzedali w październiku 1898 roku ziemię w Wierzchocinie, po niemiecku Oberchotzen. Razem z nią oddali swój udział w kawałku ziemi w Borowym Młynie. Kupili to Hermann i Auguste Kasischke za 1200 marek. Umowę spisano prywatnie. Potem Gohlowie wyjechali do Ameryki i słuch o nich zaginął. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RC2ERPABMOPMRJFHTKJDL6WRBTHIYHEV?issuepage=16)
+
+W księgach ziemia nadal należała do nich. Kasischkowie poszli więc do sądu, żeby przepisać ją na siebie. W styczniu 1908 roku sąd w Chojnicach wezwał Gohlów przez gazetę na 24 marca. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RC2ERPABMOPMRJFHTKJDL6WRBTHIYHEV?issuepage=16) Tak przedstawili sprawę kupujący. Wyroku nie znamy.
+
+### Gospoda na sprzedaż
+
+W czerwcu 1910 roku karczmarz B. Strömer ogłosił w berlińskiej gazecie, że sprzeda albo wydzierżawi gospodę w Borowym Młynie. Pisał o nowych budynkach, sali, 33 morgach ziemi i lepszych klientach. Wieś opisał krótko: „duża wieś z kościołem”. Chciał 25 000 marek, z tego około 6000 od razu. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV4HG4MQPN2L6SV4QU2GKF4Z5FUXMFHT?issuepage=4) Czy znalazł kupca, nie wiemy.
+
 ### Medal dla kowala
 
 W październiku 1912 roku gazeta podała, że kowal August Falk z Borowego Młyna dostał medal za ratowanie życia. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1) Kogo uratował, gazeta nie napisała.
@@ -315,6 +355,12 @@ Ta opowieść opiera się głównie na wspomnieniach rodzin, które wydrukowano 
 Najlepsza scena też pochodzi z późnej opowieści. W imieniu mieszkańców mówił Józef Spiczak-Brzeziński, inwalida bez ręki. Polski oficer odpowiedział, że ma rozkaz i go wykona. Na to Brzeziński: „Ja też w 1914 roku otrzymałem rozkaz od cesarza Wilhelma zajęcia Paryża i do tej pory go nie wykonałem”. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) Spiczak-Brzeziński zostawił też własną relację. Znamy tylko jej fragment, o przygotowaniach do spotkania nad jeziorem. Nie wiemy, kiedy powstała. [87](https://pl.wikipedia.org/wiki/Wojna_palikowa)
 
 Najbardziej różni się liczba ludzi. Raz jest ich kilkuset, raz prawie tysiąc, a raz trzy tysiące. [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261) [87](https://pl.wikipedia.org/wiki/Wojna_palikowa) Cała parafia miała w 1924 roku tysiąc dwustu. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Zabitych nie wymienia nikt.
+
+### Dwaj Stanislawscy
+
+Po wojnie w Niemczech można było starać się o nowe nazwisko. Zrobili tak dwaj ludzie urodzeni w Borowym Młynie. Obaj nazywali się Stanislawski. Johann pracował na poczcie w Hanowerze i w 1921 roku został Stenzelerem. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CYIFAG2VDR6FNA7V3GHUHNYPCOFLOBP7?issuepage=11) Leo był górnikiem w Oberhausen i w 1922 roku został Stausem. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVOBLETJRJ54E3743JYHDSPLEYFDYIUT?issuepage=5)
+
+Zgodę dawał minister sprawiedliwości. Nowe nazwisko przechodziło na żonę i dzieci. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CYIFAG2VDR6FNA7V3GHUHNYPCOFLOBP7?issuepage=11) [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVOBLETJRJ54E3743JYHDSPLEYFDYIUT?issuepage=5) Dlaczego je zmienili, urzędowe ogłoszenia nie mówią. Czy byli rodziną, nie wiemy. Podobnie zrobili ludzie z [Brzeźna Szlacheckiego](https://adamzorib.github.io/brzezno-szlacheckie/).
 
 ### Bal na plebanii
 
@@ -556,6 +602,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1863** — Wolna posada wędrownego nauczyciela. [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82)
 
+**14 XII 1864** — Termin licytacji sześciuset sosen i kloców. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10)
+
 **3 VII 1866** — Mathias Ringwelski z Upiłki ranny w bitwie w Czechach. [113](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391)
 
 **1870** — Giese z Upiłki pisze do parlamentu w Berlinie. [114](https://www.digitale-sammlungen.de/de/view/bsb10518330?page=295)
@@ -573,6 +621,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **jesień 1884** — Tyfus plamisty w czterech sąsiednich wsiach. [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80)
 
 **1885** — Parafia ewangelicka, z pastorem wspólnym z Pietrzykowem. [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
+
+**I 1888** — Ewangelicy dostają dwa dzwony od cesarza. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/STXS2QHM7TPV5IOTNJSCOQPK56NV2FYO?issuepage=17)
+
+**10 XI 1892** — Poświęcenie kościoła ewangelickiego. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2)
 
 **24 XI 1894** — Dziesięć marek na obiady dla biednych uczniów. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_278_247877/page/n1)
 
@@ -600,6 +652,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1905** — 1072 osoby mówią po kaszubsku. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
+**I 1908** — Sąd szuka małżeństwa, które wyjechało do Ameryki. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RC2ERPABMOPMRJFHTKJDL6WRBTHIYHEV?issuepage=16)
+
+**VI 1910** — Karczmarz Strömer chce sprzedać gospodę. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV4HG4MQPN2L6SV4QU2GKF4Z5FUXMFHT?issuepage=4)
+
 **X 1912** — Medal dla kowala Falka. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1)
 
 **1914** — Początek budowy kościoła. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
@@ -609,6 +665,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **wiosna 1916** — Kościół gotowy, bez wieży. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
 **1920** — Spór o granicę. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
+
+**1921–1922** — Dwaj Stanislawscy w Niemczech zmieniają nazwiska. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CYIFAG2VDR6FNA7V3GHUHNYPCOFLOBP7?issuepage=11)
 
 **24 XI 1924** — Poświęcenie plebanii i bal. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
@@ -1242,6 +1300,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [„Der Gesellige”, Grudziądz, nr 244, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1) · DE  
    Wiadomość z 16 października: pożary w powiecie — Odczyt ze skanu · XII 2026
+
+129. [Berlinische Nachrichten, 9 XII 1864](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10) · DE  
+   S. 10: licytacja drewna w nadleśnictwie Eisenbrück. — Odczyt ze skanu · XII 2026
+
+130. [Saale-Zeitung, 8 IX 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AHGPXGWPBZ4B6YJ76ZAT33FKFCR2QLAK?issuepage=2) · DE  
+   Dodatek 1, s. 2: radca Koch z Gdańska opowiada w Halle o Borowym Młynie. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Schwäbischer Merkur, 29 XI 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/STXS2QHM7TPV5IOTNJSCOQPK56NV2FYO?issuepage=17) · DE  
+   S. 17: dzwony od cesarza dla ewangelików z Borowego Młyna. — Odczyt ze skanu · XII 2026
+
+132. [National-Zeitung, 4 VI 1889](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2EUZNFX6BUVLXWB23RNH5TFZSSVHOXCP?issuepage=6) · DE  
+   S. 6: kaznodzieja Ritter opowiada o dzwonach z Borowego Młyna. — Odczyt ze skanu · XII 2026
+
+133. [Der Reichsbote, 23 XI 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2) · DE  
+   S. 2: poświęcenie kościoła ewangelickiego w Borowym Młynie. — Odczyt ze skanu · XII 2026
+
+134. [Deutscher Reichsanzeiger, 15 I 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RC2ERPABMOPMRJFHTKJDL6WRBTHIYHEV?issuepage=16) · DE  
+   S. 16: pozew przeciw małżeństwu, które wyjechało do Ameryki. — Odczyt ze skanu · XII 2026
+
+135. [Berliner Morgen-Zeitung, 4 VI 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV4HG4MQPN2L6SV4QU2GKF4Z5FUXMFHT?issuepage=4) · DE  
+   S. 4: ogłoszenie: gospoda w Borowym Młynie na sprzedaż. — Odczyt ze skanu · XII 2026
+
+136. [Deutscher Reichsanzeiger, 21 III 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CYIFAG2VDR6FNA7V3GHUHNYPCOFLOBP7?issuepage=11) · DE  
+   S. 11: Johann Stanislawski będzie się nazywał Stenzeler. — Odczyt ze skanu · XII 2026
+
+137. [Deutscher Reichsanzeiger, 9 X 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVOBLETJRJ54E3743JYHDSPLEYFDYIUT?issuepage=5) · DE  
+   S. 5: Leo Stanislawski będzie się nazywał Staus. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
