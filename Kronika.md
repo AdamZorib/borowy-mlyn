@@ -82,6 +82,16 @@ We wsi mieszkały w 1821 roku 163 osoby, a na folwarku i w młynie jeszcze 
 
 Posłowie nic nie zrobili. Pastor nie udowodnił, że najpierw zapytał właściwe urzędy. [11](https://www.digitale-sammlungen.de/de/view/bsb10517736?page=29)
 
+### Woda na bagno
+
+Koło Upiłki leżało bagno Rosocha. W 1850 roku państwo chciało je nawadniać wodą z dwóch strug, Upiłki i Osusznicy. Najpewniej miały tam powstać łąki. Przez trzy miesiące każdy mógł zgłosić sprzeciw. Ogłoszenie wspomina o zgłoszonych sprzeciwach, ale nie podaje, czyje były. [111](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=318)
+
+Rok później nad bagnem, ćwierć mili od Upiłki, czyli niecałe dwa kilometry, była już nowa osada strażnika łąk. 15 listopada 1851 roku ogłoszono jej nazwę: Wilhelmsthal. [112](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=364) W 1874 roku osada nadal istniała. Należała do urzędu stanu cywilnego w Borowym Młynie. [18](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404)
+
+![„¼ Meile von Upilka”](assets/u_wilhelmsthal1851.webp)
+
+Po polsku: ćwierć mili od Upiłki. Urząd ogłasza nazwę nowej osady. [112](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=364)
+
 ### Leśnik, który pisał do sejmu
 
 W 1857 roku leśnik Giese z Borowego Młyna zapytał sejm w Berlinie, czy ważne są niektóre przepisy z 1852 i 1853 roku, między innymi o karaniu urzędników. [12](https://www.digitale-sammlungen.de/de/view/bsb10517760?page=127) Czy sam był ukarany, nie wiemy.
@@ -94,6 +104,8 @@ Dziś trudno powiedzieć, czy był chory, czy rozżalony. Znamy tylko streszczen
 
 Komisja sejmu streszcza pismo leśnika Giesego. [13](https://www.digitale-sammlungen.de/de/view/bsb10517773?page=277)
 
+W 1870 roku do parlamentu w Berlinie napisał Giese, były leśniczy z sąsiedniej Upiłki. Prosił, żeby posłowie kazali prokuraturze w Chojnicach albo w Kwidzynie dokładnie zbadać jego doniesienie na gospodarza Zielinskiego. Powołał się na kodeks karny i na przepisy o ochronie pól. [114](https://www.digitale-sammlungen.de/de/view/bsb10518330?page=295) O co go oskarżał, w spisie nie napisano. Czy to ten sam Giese, nie wiemy.
+
 ### Sto talarów za jezioro
 
 Marianna Jesewska była wdową po karczmarzu Rudniku i wyszła za mąż po raz drugi. W 1862 roku napisała do sejmu. Pierwszemu mężowi odebrano kiedyś na pewien czas połów na jeziorze Długim. Chciała za to sto talarów. [14](https://www.digitale-sammlungen.de/de/view/bsb10517786?page=82) Odpowiedzi nie znamy.
@@ -101,6 +113,12 @@ Marianna Jesewska była wdową po karczmarzu Rudniku i wyszła za mąż po raz 
 ### Nauczyciel na dwie wsie
 
 W 1843 roku katolik Johann Georg Schlumm dostał we wsi stałą posadę nauczyciela. [10](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=301) W 1863 roku władze szukały ewangelika na „posadę wędrownego nauczyciela”. Miał uczyć na zmianę w Borowym Młynie i w Lipnicy. Dwa lata później posada znów była wolna. [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82) [16](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=107)
+
+### Kanonier z Upiłki
+
+Mathias Ringwelski z Upiłki miał 23 lata. Służył w pruskiej artylerii jako kanonier, czyli żołnierz przy armacie. 3 lipca 1866 roku pod Königgrätz, dzisiejszym Hradcem Králové w Czechach, Prusacy bili się z Austriakami. Ringwelski został ranny w lewy bark. [113](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391)
+
+W sierpniu leżał w szpitalu w Libercu, a potem w Görlitz. 17 sierpnia lekarze go zoperowali. Zmarł 23 września. [113](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391) Wiemy o nim z książki dla lekarzy, wydanej trzynaście lat później.
 
 ## 1871–1918 · Czternaście tysięcy w czternaście dni
 
@@ -500,9 +518,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 I 1850** — Sejm odkłada prośbę o szkołę. [11](https://www.digitale-sammlungen.de/de/view/bsb10517736?page=29)
 
+**15 XI 1851** — Osada nad bagnem koło Upiłki dostaje nazwę Wilhelmsthal. [112](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=364)
+
 **12 XII 1859** — Leśnik Giese wysyła do sejmu 144 strony. [13](https://www.digitale-sammlungen.de/de/view/bsb10517773?page=277)
 
 **1863** — Wolna posada wędrownego nauczyciela. [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82)
+
+**3 VII 1866** — Mathias Ringwelski z Upiłki ranny w bitwie w Czechach. [113](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391)
+
+**1870** — Giese z Upiłki pisze do parlamentu w Berlinie. [114](https://www.digitale-sammlungen.de/de/view/bsb10518330?page=295)
 
 **1 XII 1871** — Spis: 757 osób. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
@@ -1124,6 +1148,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 110. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 189 wpisów z miejscem Heidemühl, Kreis Schlochau, 157 różnych nazwisk z imieniem, 35 ze słowem „tot”. Także z przekręconą nazwą, na przykład Heidenmühl. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+111. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1850](https://www.digitale-sammlungen.de/de/view/bsb10014922?page=318) · DE  
+   S. 286, ogłoszenie z 23 sierpnia: nawadnianie bagna Rosocha koło „Upilka” w powiecie Schlochau — Odczyt ze skanu · XII 2026
+
+112. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1851](https://www.digitale-sammlungen.de/de/view/bsb10014923?page=364) · DE  
+   S. 284, ogłoszenie z 15 listopada: nazwa Wilhelmsthal dla osady nad bagnem Rosocha — Odczyt ze skanu · XII 2026
+
+113. [Die Gelenk-Resectionen nach Schussverletzungen, Berlin 1879](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391) · DE  
+   S. 365–366, nr 18: Mathias Ringwelski, „aus Upilka, Kreis Schlochau in Westpreussen” — Odczyt ze skanu · XII 2026
+
+114. [Verhandlungen des Reichstages des Norddeutschen Bundes, 1870](https://www.digitale-sammlungen.de/de/view/bsb10518330?page=295) · DE  
+   Drugi spis petycji, nr 35, pozycja 4: Giese, były leśniczy z „Upilka, Kreis Schlochau” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
