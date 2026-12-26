@@ -216,6 +216,10 @@ W 1889 roku rośliny powiatu spisywał Richard Schultz, kandydat na nauczyciel
 
 O całym powiecie zapisał, że chleb piecze się z suszonych i zmielonych ziemniaków. Mąki dodawano jedną część na pięć. Taki chleb miał kolor torfu. [97](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=174)
 
+### Las zamiast pola
+
+Jesienią 1890 roku urzędowa gazeta ogłosiła scalanie pól w sąsiednich wsiach, między innymi w Prądzonce, Kiedrowicach i Mielnie. Cel był zapisany wprost: na tych polach miał wyrosnąć las. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) W grudniu ten sam urząd podał odszkodowania dla właścicieli. Adalbert von Pluto-Prondzinski z Prądzonki miał dostać 8361 marek, a August Josef von Prondzinski 7656. [161](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Pieniądze pochodziły ze scalania pól w Prądzonce i okolicy. Za co dokładnie je przyznano, lista nie mówi.
+
 ### Kościół w urodziny Lutra
 
 10 listopada 1892 roku ewangelicy z Borowego Młyna poświęcili swój kościół. To dzień urodzin Marcina Lutra. Wierni mieszkali w osiemnastu miejscowościach, wśród polskich katolików. Dotąd modlili się w ciasnej izbie katolickiej szkoły. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2)
@@ -290,7 +294,7 @@ W lipcu 1899 roku ogłoszono, że Pietrzykowo i Borowy Młyn szukają pastora
 
 ### Pięć zagród w jedno popołudnie
 
-We wtorek 8 sierpnia 1899 roku po południu wybuchł wielki pożar na wybudowaniach Borowego Młyna. Pięciu gospodarzy straciło cały dobytek. Żaden nie był ubezpieczony. O podpalenie podejrzewano chorego psychicznie człowieka, którego widziano tego dnia w okolicy. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1) Dowodu gazeta nie podała. Paliło się tu też wcześniej. W październiku 1892 roku gazeta podała, że chałupnik Schulz stracił stodołę i budynek dla zwierząt. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1)
+We wtorek 8 sierpnia 1899 roku po południu wybuchł wielki pożar na wybudowaniach Borowego Młyna. Pięciu gospodarzy straciło cały dobytek. Żaden nie był ubezpieczony. O podpalenie podejrzewano chorego psychicznie człowieka, którego widziano tego dnia w okolicy. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1) Dowodu gazeta nie podała. Paliło się tu też wcześniej. W październiku 1892 roku gazeta podała, że chałupnik Schulz stracił stodołę i budynek dla zwierząt. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1) W tej samej wiadomości były jeszcze dwa pożary u sąsiadów. Na wybudowaniach w Kiedrowicach spłonęło kilka budynków gospodarza Wirkusa, a w Mielnie dwie zagrody, w tym karczmarza Paula Rudnicka. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1)
 
 ### Po kaszubsku
 
@@ -1453,6 +1457,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 159. [Ostpreußische Zeitung, 2 XII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5) · DE  
    S. 5: wiadomość z Czarnego o nadleśnictwie Eisenbrück. Druk słabo czytelny. — Odczyt ze skanu · XII 2026
+
+160. [Deutscher Reichsanzeiger, 7 X 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) · DE  
+   S. 12: zapowiedź scalania pól pod zalesienie, między innymi w Prądzonce, Kiedrowicach i Mielnie. — Odczyt ze skanu · XII 2026
+
+161. [Deutscher Reichsanzeiger, 27 XII 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) · DE  
+   S. 8: kwoty dla właścicieli z Prądzonki. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
