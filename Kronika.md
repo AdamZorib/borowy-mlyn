@@ -436,6 +436,22 @@ Tyle uczniów miała szkoła w grudniu 1925 roku. Uczyli się w trzech izbach
 
 Zimą 1926 roku ktoś poskarżył się w gazecie, że zabawa rzemieślników była niemiecka. Przyszła odpowiedź. „Nie było dotąd w Borowym Młynie zabawy, na którejby nie rozlegały się niemieckie rozmowy i piosnki”. A prezes Powstańców i Wojaków tydzień wcześniej sam bawił się z Niemcami. [51](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_051_266180)
 
+### Lina, bieg i strzelanie
+
+W niedzielę 4 lipca 1926 roku Towarzystwo Powstańców i Wojaków, czyli dawnych żołnierzy, świętowało poświęcenie swojego sztandaru. Pobudka była o piątej rano. Potem były msza, obiad w sali pani Rudnikowej i zawody. Pięciobój wygrał Henryk Symtera z Borowego Młyna. Franciszek Brzeziński przebiegł 800 metrów w 2 minuty i 14 sekund. Najlepiej strzelał Józef Olik. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
+
+Przeciąganie liny gospodarze przegrali z drużyną z Mielna i Kiedrowic. Przez godzinę lało, ale zawodów nie przerwano. Wieczorem miejscowi amatorzy zagrali sztukę „Obrona Trembowli”. Tańczono do rana. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
+
+### Trzy oberże i dwie kuźnie
+
+We wrześniu 1926 roku gazeta z Chojnic wymieniła, co jest w gminie Borowy Młyn. Były dwa kościoły, trzy oberże i sześć sklepów z towarami spożywczymi. Była piekarnia i dwa sklepy rzeźnika. Buty robiono w pięciu warsztatach, a ubrania szyto w czterech. Działały też dwie kuźnie. Budowano szosę. [165](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
+
+Obok sołtys Urowski ogłosił jarmark. Miał być we wtorek 19 października, z końmi, bydłem i kramami. [165](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2) O jarmarki wieś prosiła wojewodę półtora roku wcześniej.
+
+![Co jest w Borowym Młynie](assets/u_jarmark1926_115.webp)
+
+Notatka z września 1926 roku i ogłoszenie sołtysa Urowskiego o jarmarku. [165](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
+
 ### Modlitwa albo zabawa
 
 1 lipca 1928 roku Kółko Rolnicze urządziło zabawę. Tego samego dnia proboszcz modlił się po mszy o dobre żniwa. Ktoś napisał do gazety, że jeden z większych gospodarzy strasznie się oburzył. Ksiądz miał to zrobić umyślnie, żeby zaszkodzić zabawie. „Panowie, gdzież wasz rozum!”, wołał autor listu. [53](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_156_269847) Jakub Zieliński odpisał ostro. Nazwał to szczytem „głupoty i osobistej nienawiści”. Nabożeństwo było o dwunastej, a zabawa o ósmej wieczorem. [54](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_167_269859)
@@ -487,6 +503,14 @@ W marcu 1939 roku gazeta pochwaliła Rodzinę Wojskową, czyli związek żon i
 ### Niespodziewany gość
 
 25 lipca 1939 roku do wsi przyjechał niespodziewanie wojewoda Władysław Raczkiewicz. Ślad po nim został w szkolnej kronice. Dwa miesiące później, już we Francji, został prezydentem Polski. [90](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article)
+
+### Siedemnaście rodzin
+
+W sierpniu 1939 roku Polacy z sąsiedniego powiatu bytowskiego uciekali z Niemiec. Polska gazeta z 18 sierpnia podała, że mają być wysiedleni w głąb Rzeszy, a ich gospodarstwa zajmują niemieccy osadnicy. Według niej Polakom odbierano siłą dzieci i oddawano je do zakładów wychowawczych. [166](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12)
+
+Granicę przeszło według gazety 17 rodzin, razem 76 osób. Część zabrała zwierzęta: 32 krowy i sześć koni. Niemiecka straż graniczna strzelała do nich i ścigała ich dwoma samochodami. Zatrzymali się w Borowym Młynie, Brzeźnie, Borzyszkowach i Prądzonie. Był wśród nich gospodarz, który miał 500 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) ziemi, i kobieta w wieku 92 lat. [166](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) Ich nazwisk gazeta nie podała.
+
+22 sierpnia ta sama gazeta napisała, że miejscowi Kaszubi pomagają uciekinierom i dają im też pieniądze. Tym razem podała liczbę 46 osób. [167](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) Co stało się z tymi rodzinami po 1 września, nie wiemy.
 
 ## 1939–1989 · Jeden kamień, różne mundury
 
@@ -734,6 +758,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 III 1925** — Wojewoda we wsi, czternaście próśb. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
+**4 VII 1926** — Poświęcenie sztandaru, zawody i tańce do rana. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
+
+**19 X 1926** — Na ten dzień sołtys Urowski zapowiada jarmark na konie i bydło. [165](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
+
 **29 IV 1928** — Józef Brzeziński strzela jedną ręką. [52](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_108_269782)
 
 **1929** — Rodzice z Wierzchociny nie posyłają dzieci do szkoły. [55](https://archive.org/details/kpbc.umk.pl.publikacja29203_188067)
@@ -751,6 +779,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1938** — Malich oświetla gospody prądem z rzeczki. [63](https://polona.pl/preview/8bd39689-b639-4291-8003-299e9347bbf9)
 
 **25 VII 1939** — Niespodziewana wizyta wojewody Raczkiewicza. [90](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article)
+
+**VIII 1939** — Z Niemiec przychodzą uciekinierzy: 17 polskich rodzin. [166](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12)
 
 **11 VII 1940** — Ksiądz Gończ umiera w obozie Sachsenhausen. [67](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
 
@@ -864,6 +894,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Kalicki** — lekarz, zapowiedziany w 1925 roku
 
 **Jakub Zieliński** — z Kółka Rolniczego, 1928 rok
+
+**Henryk Symtera** — wygrał pięciobój w 1926 roku
+
+**Józef Olik** — najlepszy strzelec zawodów w 1926 roku
 
 **Józef Brzeziński** — inwalida, strzelec
 
@@ -1477,6 +1511,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 163. [Deutscher Reichsanzeiger, 2 X 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1) · DE  
    S. 1: lista odznaczonych, wśród nich nauczyciel Rowinski z Heidemühl w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+164. [Dziennik Pomorski, 22 VII 1926](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2) · PL  
+   S. 2–3: poświęcenie sztandaru i zawody w Borowym Młynie. — Odczyt ze skanu · XII 2026
+
+165. [Dziennik Pomorski, 15 IX 1926](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2) · PL  
+   S. 3: co jest we wsi: oberże, sklepy, warsztaty. Obok ogłoszenie sołtysa Urowskiego o jarmarku. — Odczyt ze skanu · XII 2026
+
+166. [Dziennik Bydgoski, 18 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) · PL  
+   S. 13: z Niemiec uciekło 17 polskich rodzin, 76 osób. — Odczyt ze skanu · XII 2026
+
+167. [Dziennik Bydgoski, 22 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) · PL  
+   S. 3: 46 Polaków zza granicy jest na Gochach. Opowiadają o prześladowaniach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
