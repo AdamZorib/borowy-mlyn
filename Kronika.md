@@ -32,12 +32,6 @@ W 1664 roku na młynie siedział Michał Trzebiatowski. Młyn miał jedno koł
 
 W 1748 roku urzędnicy spisali majątek starostwa. Dzięki nim znamy prawie wszystkich gospodarzy. Było piętnaście [dymów](https://adamzorib.github.io/czarne/slownik.html#dym) i dwóch sołtysów, Jakub Rekowski i Ignacy Tyborski. Gospodarzyli Paweł Koza, czterej Rudnikowie, Tomasz Kapiszka i Maciej Dorowa. Karczmę trzymał Krzysztof Kapiszka. Byli też kowal, krawiec, bednarz i Marcin Szram, „borowy i strzelec wolny”. [4](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
-### 185 dusz
-
-W 1753 roku w parafii w Borzyszkowach policzono ludzi. W Borowym Młynie było 185 dusz, w tym sześć wyznania luterskiego. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Proboszcz Jan Gotfryd Bork zapisał w tamtych latach, że najpierw stał tu młyn, a wieś zbudowano przy nim później. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
-
-Jego zapiski wydał w 1905 roku Konstanty Kościński. Dodał nazwy pól: Borowa niwa, Ostrów, Kaliska, Pieczyska i jeszcze pole „Chojami nazwane”. Jedna łąka nazywała się Okop. Kościński myślał, że to ślad ludzi z bardzo dawnych czasów. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
-
 ### Pstrągi, niewód i żyto
 
 We wsi łowiło się pstrągi, więc wieś płaciła za nie dwadzieścia cztery złote rocznie. Przez całą zimę każdy gospodarz posyłał jednego człowieka do zamkowego niewodu, czyli wielkiej sieci. Każdy wiózł też do Gdańska piętnaście korców żyta. [4](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
@@ -58,6 +52,12 @@ Krzysztof Szypryt wypalał smołę i węgiel. Młynarz Szypryt i Trzebiatowski
 
 Początek opisu wsi: powinności, sołtysi i pierwsi gospodarze. [4](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
+### 185 dusz
+
+W 1753 roku w parafii w Borzyszkowach policzono ludzi. W Borowym Młynie było 185 dusz, w tym sześć wyznania luterskiego. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Proboszcz Jan Gotfryd Bork zapisał w tamtych latach, że najpierw stał tu młyn, a wieś zbudowano przy nim później. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+
+Jego zapiski wydał w 1905 roku Konstanty Kościński. Dodał nazwy pól: Borowa niwa, Ostrów, Kaliska, Pieczyska i jeszcze pole „Chojami nazwane”. Jedna łąka nazywała się Okop. Kościński myślał, że to ślad ludzi z bardzo dawnych czasów. [94](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+
 ## 1772–1871 · Sto czterdzieści cztery strony
 
 Pod Prusami wieś rosła szybko, choć leżała na piaskach i daleko od miast. W 1821 roku miała 163 mieszkańców, a w 1871 już 757. [6](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=162) [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Była tu huta szkła. Nauczyciel uczył na zmianę w dwóch wsiach. A pewien leśnik wysłał do sejmu 144 strony. [5](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82) [13](https://www.digitale-sammlungen.de/de/view/bsb10517773?page=277)
@@ -74,7 +74,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [98](https://w
 
 ### Dwie włóki Jakuba Szypryta
 
-We wsi mieszkały w 1821 roku 163 osoby, a na folwarku i w młynie jeszcze dwadzieścia siedem. [6](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=162) Siedem lat później Jakub Szypryt nie zapłacił na czas podatków. Urząd ogłosił, że wydzierżawi komuś jego gospodarstwo, ponad dwie włóki. Termin wyznaczono na 21 marca 1828 roku. [7](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=168) Jak się to skończyło, nie wiemy.
+Jakub Szypryt nie zapłacił na czas podatków. Urząd ogłosił, że wydzierżawi komuś jego gospodarstwo, ponad dwie włóki. Termin wyznaczono na 21 marca 1828 roku. [7](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=168) Jak się to skończyło, nie wiemy.
 
 ### „Ledwo umieją składać litery”
 
@@ -108,13 +108,13 @@ W 1870 roku do parlamentu w Berlinie napisał Giese, były leśniczy z sąsi
 
 ### Proces o gęś
 
-Wiosną 1862 roku gazety opisały zdarzenie z północy powiatu człuchowskiego. Nauczyciel W. ze wsi S. wszedł do gospodarza we wsi O. Siedziało tam kilku ludzi i piło trunek, który gazeta nazywa „kaszubskim winem”. Zarzucili nauczycielowi morderstwo i kradzież. Na dowód przynieśli z podwórza nieżywą gęś. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4V3DJSKOHW5FB7VAY6XL5SIMHNB54K7M?issuepage=3)
+Wiosną 1862 roku gazety opisały zdarzenie z północy powiatu człuchowskiego. Nauczyciel W. ze wsi S. wszedł do gospodarza we wsi O. Siedziało tam kilku ludzi i piło trunek, który gazeta nazywa „kaszubskim winem”. Zarzucili nauczycielowi morderstwo i kradzież. Na dowód przynieśli z podwórza nieżywą gęś. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4V3DJSKOHW5FB7VAY6XL5SIMHNB54K7M?issuepage=3)
 
-Potem urządzili sąd. Jeden ogłosił się prokuratorem. Przewodniczył handlarz koni L. Do składu posłali jeszcze po wiejskiego przysięgłego, a on chętnie przyszedł. Wyrok brzmiał: pięć lat ciężkiego więzienia i 50 talarów kary. Więzienie zamienili na bicie i sami bili. Zabrali nauczycielowi talara za gęś i zegarek. Ktoś pożyczył im pod ten zegarek jeszcze talara. Przepili go. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6)
+Potem urządzili sąd. Jeden ogłosił się prokuratorem. Przewodniczył handlarz koni L. Do składu posłali jeszcze po wiejskiego przysięgłego, a on chętnie przyszedł. Wyrok brzmiał: pięć lat ciężkiego więzienia i 50 talarów kary. Więzienie zamienili na bicie i sami bili. Zabrali nauczycielowi talara za gęś i zegarek. Ktoś pożyczył im pod ten zegarek jeszcze talara. Przepili go. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6)
 
-Latem sprawa trafiła do prawdziwego sądu, w Chojnicach. Trzech oskarżonych uniewinniono. „Przewodniczący” dostał osiem miesięcy więzienia. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5)
+Latem sprawa trafiła do prawdziwego sądu, w Chojnicach. Trzech oskarżonych uniewinniono. „Przewodniczący” dostał osiem miesięcy więzienia. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5)
 
-Nazwy wsi gazety nie podały, tylko pierwszą literę. Pewne jest jedno: działo się to na północy powiatu człuchowskiego, w okolicy, gdzie mieszkali Kaszubi. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) Na literę O zaczynają się tu Osusznica, Osowo i Ostrowite. [18](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80) Czy to któraś z tych wsi, nie wiemy. Letnia wiadomość opisuje to trochę inaczej. Pobity uczył w tej samej wsi, a do karczmy go zwabiono. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5)
+Nazwy wsi gazety nie podały, tylko pierwszą literę. Pewne jest jedno: działo się to na północy powiatu człuchowskiego, w okolicy, gdzie mieszkali Kaszubi. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) Na literę O zaczynają się tu Osusznica, Osowo i Ostrowite. [18](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80) Czy to któraś z tych wsi, nie wiemy. Letnia wiadomość opisuje to trochę inaczej. Pobity uczył w tej samej wsi, a do karczmy go zwabiono. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5)
 
 ### Sto talarów za jezioro
 
@@ -128,7 +128,7 @@ W 1843 roku katolik Johann Georg Schlumm dostał we wsi stałą posadę nauczy
 
 W grudniu 1864 roku nadleśnictwo Eisenbrück ogłosiło w Berlinie licytację drewna. Wystawiono około sześciuset ściętych sosen i kloców z czterech części lasu. Jedna nazywała się Heidemühl, tak jak Borowy Młyn po niemiecku. Kto chciał obejrzeć drewno, mógł poprosić leśniczego. Większość leżała od niecałego kilometra do prawie czterech kilometrów od Brdy, którą dało się je spławić. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10)
 
-Licytację wyznaczono na 14 grudnia o dziesiątej rano w osadzie Glashütte Eisenbrück. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10) Kto kupił drewno, nie wiemy. „Glashütte” to huta szkła. Jej firmę wykreślono dopiero w 1905 roku. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Pisze o niej [kronika Rudnik](https://adamzorib.github.io/rudniki/#huta1870).
+Licytację wyznaczono na 14 grudnia o dziesiątej rano w osadzie Glashütte Eisenbrück. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10) Kto kupił drewno, nie wiemy. „Glashütte” to huta szkła. Jej firmę wykreślono dopiero w 1905 roku. [161](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Pisze o niej [kronika Rudnik](https://adamzorib.github.io/rudniki/#huta1870).
 
 ### Kanonier z Upiłki
 
@@ -138,23 +138,23 @@ W sierpniu leżał w szpitalu w Libercu, a potem w Görlitz. 17 sierpnia le
 
 ### Kaszubski chłop w sejmie
 
-W Osusznicy, około sześciu kilometrów na wschód stąd, gospodarzył Johann Rutz. Urzędowy spis nazywa go właścicielem majątku, a gazeta z Wrocławia „kaszubskim chłopem”. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRKVA2OFUPSCGVJJSDG632A4SOVLIR75?issuepage=8) [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2) W listopadzie 1870 roku został posłem do pruskiego sejmu w Berlinie. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11)
+W Osusznicy, około sześciu kilometrów na wschód stąd, gospodarzył Johann Rutz. Urzędowy spis nazywa go właścicielem majątku, a gazeta z Wrocławia „kaszubskim chłopem”. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRKVA2OFUPSCGVJJSDG632A4SOVLIR75?issuepage=8) [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2) W listopadzie 1870 roku został posłem do pruskiego sejmu w Berlinie. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11)
 
-Powiaty chojnicki i człuchowski wybierały posłów razem. Polscy wyborcy umówili się z niemieckimi katolikami, że poprą dwóch ludzi: Rutza i Friedricha von Kehlera, byłego dyplomatę z Berlina. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) Obaj dostali po 241 głosów, a ich przeciwnicy po 216. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TOIKTO6TF246KPRXUS475ZQ5R72DKZB?issuepage=3)
+Powiaty chojnicki i człuchowski wybierały posłów razem. Polscy wyborcy umówili się z niemieckimi katolikami, że poprą dwóch ludzi: Rutza i Friedricha von Kehlera, byłego dyplomatę z Berlina. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) Obaj dostali po 241 głosów, a ich przeciwnicy po 216. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TOIKTO6TF246KPRXUS475ZQ5R72DKZB?issuepage=3)
 
 ![Umowa przed wyborami](assets/u_rutz1870.webp)
 
-Berlińska gazeta z 8 listopada 1870 roku pisze, że Polacy i niemieccy katolicy poprą Rutza z Osusznicy i Friedricha von Kehlera. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9)
+Berlińska gazeta z 8 listopada 1870 roku pisze, że Polacy i niemieccy katolicy poprą Rutza z Osusznicy i Friedricha von Kehlera. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9)
 
-Kim był Rutz, gazety pisały różnie. Wiosną 1870 roku jedna podała, że jest niemieckim katolikiem. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIRVTF3WKQQ46RTMY6Q7RCEBXMGFCELG?issuepage=6) Jesienią inna nazwała go „polskim Kaszubą”. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) W Berlinie wstąpił do polskiej frakcji. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2)
+Kim był Rutz, gazety pisały różnie. Wiosną 1870 roku jedna podała, że jest niemieckim katolikiem. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIRVTF3WKQQ46RTMY6Q7RCEBXMGFCELG?issuepage=6) Jesienią inna nazwała go „polskim Kaszubą”. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) W Berlinie wstąpił do polskiej frakcji. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2)
 
-W lutym 1872 roku sejm głosował nad ustawą o nadzorze nad szkołami. Inspektorów szkolnych miało wyznaczać tylko państwo. Tych, którzy robili to obok innej pracy, mogło w każdej chwili odwołać. Byli wśród nich duchowni. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) 10 lutego głosy zapisywano po nazwisku. Rutz głosował przeciw, Kehler też. Za było 197 posłów, przeciw 171. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S5H3FNXN5BWCCM7OTY3TAYNX2EDDYKTS?issuepage=14) [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) Trzy dni później, w ostatnim głosowaniu, sejm przyjął ustawę 207 głosami do 155. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5AQLCES43VXWAP465ICASKMGM7656UH?issuepage=2) Trzy lata później urzędnik zaczął sprawdzać katolicką szkołę w Borowym Młynie. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361)
+W lutym 1872 roku sejm głosował nad ustawą o nadzorze nad szkołami. Inspektorów szkolnych miało wyznaczać tylko państwo. Tych, którzy robili to obok innej pracy, mogło w każdej chwili odwołać. Byli wśród nich duchowni. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) 10 lutego głosy zapisywano po nazwisku. Rutz głosował przeciw, Kehler też. Za było 197 posłów, przeciw 171. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S5H3FNXN5BWCCM7OTY3TAYNX2EDDYKTS?issuepage=14) [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) Trzy dni później, w ostatnim głosowaniu, sejm przyjął ustawę 207 głosami do 155. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5AQLCES43VXWAP465ICASKMGM7656UH?issuepage=2) Trzy lata później urzędnik zaczął sprawdzać katolicką szkołę w Borowym Młynie. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361)
 
-Przemówienia Rutza nie znaleźliśmy. W 1873 roku na jego miejsce wystawiono kogoś innego i wybory wygrali przeciwnicy. [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY26X3H2NCQDVKFOIKFLBBC22N4JANQO?issuepage=1) [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HYS2CGO4UGLNHBLM32OCPTK62JQS6BB?issuepage=2) W 1890 roku majątek w Osusznicy należał do Johanna Josepha Rutza. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) Rok później właściciel majątku Rutz z Osusznicy był ławnikiem w Człuchowie, w sądzie do spraw nowych rent. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Czy to dawny poseł, czy ktoś z rodziny, nie wiemy.
+Przemówienia Rutza nie znaleźliśmy. W 1873 roku na jego miejsce wystawiono kogoś innego i wybory wygrali przeciwnicy. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY26X3H2NCQDVKFOIKFLBBC22N4JANQO?issuepage=1) [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HYS2CGO4UGLNHBLM32OCPTK62JQS6BB?issuepage=2) W 1890 roku majątek w Osusznicy należał do Johanna Josepha Rutza. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) Rok później właściciel majątku Rutz z Osusznicy był ławnikiem w Człuchowie, w sądzie do spraw nowych rent. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Czy to dawny poseł, czy ktoś z rodziny, nie wiemy.
 
 ## 1871–1918 · Czternaście tysięcy w czternaście dni
 
-W 1871 roku mieszkało tu 757 osób. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Ziemia była licha, a do pastora i do dworca daleko. Wieś przeszła tyfus. Potem sama zebrała pieniądze na kościół. [23](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
+Ziemia była licha, a do pastora i do dworca daleko. Wieś przeszła tyfus. Potem katolicy sami zebrali pieniądze na kościół. [23](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
 ### Stu umiało pisać
 
@@ -190,7 +190,7 @@ W lipcu 1881 roku prokurator z Chojnic szukał siedmiu młodych ludzi z Boro
 
 ### Odznaka dla nauczyciela
 
-W październiku 1884 roku urzędowa gazeta z Berlina podała, że król odznaczył nauczyciela Rowinskiego z Borowego Młyna. Dostał Powszechną Odznakę Honorową. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1) Za co i jak długo uczył we wsi, nie wiemy. Około 1887 roku uczyli tu już inni. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+W październiku 1884 roku urzędowa gazeta z Berlina podała, że król odznaczył nauczyciela Rowinskiego z Borowego Młyna. Dostał Powszechną Odznakę Honorową. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1) Za co i jak długo uczył we wsi, nie wiemy. Około 1887 roku uczyli tu już inni. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
 ### „Z tęsknotą w sercu”
 
@@ -222,7 +222,7 @@ O całym powiecie zapisał, że chleb piecze się z suszonych i zmielonych zi
 
 ### Las zamiast pola
 
-Jesienią 1890 roku urzędowa gazeta ogłosiła scalanie pól w sąsiednich wsiach, między innymi w Prądzonce, Kiedrowicach i Mielnie. Cel był zapisany wprost: na tych polach miał wyrosnąć las. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) W grudniu ten sam urząd podał odszkodowania dla właścicieli. Adalbert von Pluto-Prondzinski z Prądzonki miał dostać 8361 marek, a August Josef von Prondzinski 7656. [161](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Pieniądze pochodziły ze scalania pól w Prądzonce i okolicy. Za co dokładnie je przyznano, lista nie mówi.
+Jesienią 1890 roku urzędowa gazeta ogłosiła scalanie pól w sąsiednich wsiach, między innymi w Prądzonce, Kiedrowicach i Mielnie. Cel był zapisany wprost: na tych polach miał wyrosnąć las. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) W grudniu ten sam urząd podał odszkodowania dla właścicieli. Adalbert von Pluto-Prondzinski z Prądzonki miał dostać 8361 marek, a August Josef von Prondzinski 7656. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Pieniądze pochodziły ze scalania pól w Prądzonce i okolicy. Za co dokładnie je przyznano, lista nie mówi.
 
 ### Kościół w urodziny Lutra
 
@@ -270,7 +270,7 @@ Złapano go i w piątek 19 czerwca przywieziono do Upiłki ze związanymi ręk
 
 Na początku 1897 roku otwarto we wsi mały punkt pomocy pocztowej. Drugi powstał w Kiedrowicach. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1) W maju nauczyciel Kanthak został agentem pocztowym, czyli prowadził we wsi pocztę. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_107_264474/page/n4) W lipcu własny punkt pomocy dostała Upiłka. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_162_264647/page/n4)
 
-Kanthak był też urzędnikiem stanu cywilnego i zapisywał burze. [42](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=73) [43](https://www.digitale-sammlungen.de/de/view/bsb12024816?page=39) Naczelnikiem okręgu Borowy Młyn został na początku 1896 roku leśnik Dalchow z Osusznicy. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_006_257365/page/n1)
+Kanthak był też urzędnikiem stanu cywilnego, [42](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=73) a w 1897 roku zapisywał burze. [43](https://www.digitale-sammlungen.de/de/view/bsb12024816?page=39) Naczelnikiem okręgu Borowy Młyn został na początku 1896 roku leśnik Dalchow z Osusznicy. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_006_257365/page/n1)
 
 ### Kapelusz na stole
 
@@ -290,7 +290,7 @@ Skarga w sprawie Johanna i Jakoba Ollików, w druku pruskiego sejmu. [33](htt
 
 ### Telegraf i deszcz
 
-Od 10 maja 1899 roku poczta we wsi miała telegraf i telefon. W razie wypadku działał także nocą. [34](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=196) We wsi mierzono też codziennie deszcz. [32](https://www.digitale-sammlungen.de/de/view/bsb11855973?page=326) Burze zapisywał w 1897 roku nauczyciel Kanthak. [43](https://www.digitale-sammlungen.de/de/view/bsb12024816?page=39)
+Od 10 maja 1899 roku poczta we wsi miała telegraf i telefon. W razie wypadku działał także nocą. [34](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=196) We wsi mierzono też codziennie deszcz. [32](https://www.digitale-sammlungen.de/de/view/bsb11855973?page=326)
 
 ### Trzech do wyboru
 
@@ -308,17 +308,17 @@ Pięć lat później kaszubski zapisano już tylko u 733 osób. Przybyło za t
 
 W XX wieku Bernard Sychta zapisał przezwisko mieszkańców parafii: Kukełkowie. Podobno często mówili „kukla” albo „kukełka”. To mały, okrągły bochenek chleba z resztek ciasta. [40](https://archive.org/details/sychta-sgk)
 
-W sierpniu 1910 roku gazeta z Torunia podała, że w Borzyszkowach powstał polski bank ludowy. Założył go ksiądz prałat Wawrzyniak. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_188_165315/page/n2)
-
 ### Sprzedali i wyjechali
 
 Hermann i Albertine Gohlowie sprzedali w październiku 1898 roku ziemię w Wierzchocinie, po niemiecku Oberchotzen. Razem z nią oddali swój udział w kawałku ziemi w Borowym Młynie. Kupili to Hermann i Auguste Kasischke za 1200 marek. Umowę spisano prywatnie. Potem Gohlowie wyjechali do Ameryki i słuch o nich zaginął. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RC2ERPABMOPMRJFHTKJDL6WRBTHIYHEV?issuepage=16)
 
 W księgach ziemia nadal należała do nich. Kasischkowie poszli więc do sądu, żeby przepisać ją na siebie. W styczniu 1908 roku sąd w Chojnicach wezwał Gohlów przez gazetę na 24 marca. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RC2ERPABMOPMRJFHTKJDL6WRBTHIYHEV?issuepage=16) Tak przedstawili sprawę kupujący. Wyroku nie znamy.
 
-### Gospoda na sprzedaż
+### Gospoda na sprzedaż i polski bank
 
 W czerwcu 1910 roku karczmarz B. Strömer ogłosił w berlińskiej gazecie, że sprzeda albo wydzierżawi gospodę w Borowym Młynie. Pisał o nowych budynkach, sali, 33 morgach ziemi i lepszych klientach. Wieś opisał krótko: „duża wieś z kościołem”. Chciał 25 000 marek, z tego około 6000 od razu. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV4HG4MQPN2L6SV4QU2GKF4Z5FUXMFHT?issuepage=4) Czy znalazł kupca, nie wiemy.
+
+W sierpniu 1910 roku gazeta z Torunia podała, że w Borzyszkowach powstał polski bank ludowy. Założył go ksiądz prałat Wawrzyniak. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_188_165315/page/n2)
 
 ### Medal dla kowala
 
@@ -350,13 +350,13 @@ Katolicy chcieli mieć własny kościół. Biskup zażądał czternastu tysięcy
 
 Przyjechał ksiądz Bernard Gończ. Przez dwa lata odprawiał msze w salce pana Rudnika. Parafianie sami zwieźli materiał z dalekiego dworca. W 1914 roku zaczęto budowę. Wybuchła wojna, mężczyźni poszli na front, a na budowie zastąpiły ich kobiety. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) W czerwcu 1915 roku niemieckie pismo podało, że niedawno położono kamień węgielny. [39](https://www.digitale-sammlungen.de/de/view/bsb00004261?page=314) Wiosną 1916 roku kościół stał. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
-Landrat był najpierw przeciwny całej budowie. W końcu ustąpił, ale wieży zabronił. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Dziś kościół ma wysoką wieżę z zegarem. [83](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg)
+Landrat był najpierw przeciwny całej budowie. W końcu ustąpił, ale wieży zabronił. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 189 wpisów z miejscem Heidemühl w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Heidenmühl. To 157 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 35 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [110](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Wilhelm Strömer, Stephan Ringwelski, Franz Durawa, Franz Lehmanzyk, Franz Bimczyk. Z 1915 roku: Paul von Malottki, Winzens Krutza, Martin Budnick, Otto Schulz, Wladislaus Koslowski, Franz Myszka, Franz Kapiczka, Michael Tanetzki, Bernhard Ollick. Z 1916 roku: Josef Kapischke, Otto Kroggel, Vinzent Tandetzki, Theodor Rudnick. Z 1917 roku: Joseph Zmuda, Stanislaus von Gliszczynski, Franz Bynczik, Wilhelm Holznagel, Johann von Borczyskowski, Konrad Kanthak, August Mischke, Walter Rückert, Johann Mischke, Johann Felski. Z 1918 roku: Johann Mischnik, Kasimir Rettke, Franz Tandecki, Franz Ollick, Paul Helbing, Johann Tybora, Josef Klepin. Nazwisko Martina Budnicka poprawiono kilka dni później na Rudnick. Przy nazwisku Theodor Rudnick „tot” stoi w grudniu 1916 roku. W styczniu 1917 roku podano, że jest ranny, a w lutym znowu stoi „tot”. [110](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1914 roku: Wilhelm Strömer, Stephan Ringwelski, Franz Durawa, Franz Lehmanzyk, Franz Bimczyk. Z 1915 roku: Paul von Malottki, Winzens Krutza, Martin Budnick, Otto Schulz, Wladislaus Koslowski, Franz Myszka, Franz Kapiczka, Michael Tanetzki, Bernhard Ollick. Z 1916 roku: Josef Kapischke, Otto Kroggel, Vinzent Tandetzki, Theodor Rudnick. Z 1917 roku: Joseph Zmuda, Stanislaus von Gliszczynski, Franz Bynczik, Wilhelm Holznagel, Johann von Borczyskowski, Konrad Kanthak, August Mischke, Walter Rückert, Johann Mischke, Johann Felski. Z 1918 roku: Johann Mischnik, Kasimir Rettke, Franz Tandecki, Franz Ollick, Paul Helbing, Johann Tybora, Josef Klepin. Nazwisko Martina Budnicka poprawiono kilka dni później na Rudnick. Przy nazwisku Theodor Rudnick „tot” stoi w grudniu 1916 roku. W styczniu 1917 roku podano, że jest ranny, a w lutym znowu stoi „tot”. [110](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Najczęstsze nazwisko to Rudnick, pisane też Rudnik. Ma je kilkunastu żołnierzy. Leon Wirkus był na liście zaginionych w listopadzie 1914 i we wrześniu 1918 roku. W lutym 1919 roku podano, że jest w niewoli. Czy to wciąż ten sam człowiek, nie wiemy. [110](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -366,11 +366,11 @@ W 1920 roku wieś znalazła się w Polsce, tuż przy granicy. O tym, jak ta 
 
 ### Strzały koło nadleśnictwa
 
-Na początku grudnia 1918 roku, kilka tygodni po końcu wojny, gazeta z Królewca podała wiadomość z Czarnego. Uzbrojeni ludzie mieli niedawno oblegać nadleśnictwo Eisenbrück, dzisiejszą Żołnę. Mocno przy tym strzelano. Według gazety byli to polscy żołnierze z Borowego Młyna i Upiłki, którzy rabowali, oraz zbiegli jeńcy. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
+Na początku grudnia 1918 roku, kilka tygodni po końcu wojny, gazeta z Królewca podała wiadomość z Czarnego. Uzbrojeni ludzie mieli niedawno oblegać nadleśnictwo Eisenbrück, dzisiejszą Żołnę. Mocno przy tym strzelano. Według gazety byli to polscy żołnierze z Borowego Młyna i Upiłki, którzy rabowali, oraz zbiegli jeńcy. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
 
-Z Czarnego pojechało tam trzydziestu ludzi z karabinem maszynowym. Byli to ranni z tamtejszych szpitali, którzy sami się zgłosili. Rozpędzili oblegających i zatrzymali przywódców. W Czarnem powstała straż obywatelska. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
+Z Czarnego pojechało tam trzydziestu ludzi z karabinem maszynowym. Byli to ranni z tamtejszych szpitali, którzy sami się zgłosili. Rozpędzili oblegających i zatrzymali przywódców. W Czarnem powstała straż obywatelska. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
 
-Znamy to tylko z jednej niemieckiej gazety, wrogiej Polakom. Pisała o „bandzie” i o rabowaniu, ale dowodów nie podała. Co mówiła druga strona, nie wiemy. Nie podała dnia ani nazwisk. Nie napisała też, czy ktoś zginął. „Polscy żołnierze” to może miejscowi Kaszubi i Polacy, którzy wrócili z niemieckiego wojska. To nasz domysł.
+Znamy to tylko z jednej niemieckiej gazety, wrogiej Polakom. Pisała o „bandzie” i o rabowaniu, ale nie podała dowodów, dnia ani nazwisk. Nie napisała też, czy ktoś zginął. Co mówiła druga strona, nie wiemy. „Polscy żołnierze” to może miejscowi Kaszubi i Polacy, którzy wrócili z niemieckiego wojska. To nasz domysł.
 
 ### Kije
 
@@ -422,7 +422,7 @@ Przemówienie Adamczyka do wojewody w „Dzienniku Pomorskim”. [46](https://a
 
 ### Czternaście próśb
 
-Wieś miała ich czternaście. Chciała kolei, szosy, jarmarków i lekarza. „Dzieci i dorośli umierają tu bez lekarza”. Do Chojnic było czterdzieści pięć kilometrów. Załatwienie jednej sprawy w urzędzie zajmowało tydzień, bo nie każdego stać było na furmankę. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002)
+Wieś miała do wojewody czternaście próśb. Chciała kolei, szosy, jarmarków i lekarza. „Dzieci i dorośli umierają tu bez lekarza”. Do Chojnic było czterdzieści pięć kilometrów. Załatwienie jednej sprawy w urzędzie zajmowało tydzień, bo nie każdego stać było na furmankę. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002)
 
 Ludzie prosili też, żeby łatwiej im było chodzić przez granicę. Chcieli robić zakupy w Miastku i Bytowie bez cła albo za małą opłatą. Chcieli sprzedawać tam gęsi, masło i jajka. Do pracy w Niemczech prosili o bezpłatne przepustki na osiem miesięcy, bo na miejscu pracy nie było. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Nowa granica odcięła ich od sklepów.
 
@@ -430,7 +430,7 @@ Wojewoda obiecał, że rząd pomoże zbudować kolejkę i że będzie lekarz. C
 
 ### Sto czterdzieści osiem dzieci
 
-Tyle uczniów miała szkoła w grudniu 1925 roku. Uczyli się w trzech izbach. Piętnaścioro dzieci miało na lekcje ponad trzy kilometry. [78](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9)
+W grudniu 1925 roku do szkoły chodziło 148 dzieci. Uczyli się w trzech izbach. Piętnaścioro dzieci miało na lekcje ponad trzy kilometry. [78](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9)
 
 ### Niemieckie piosenki
 
@@ -438,27 +438,27 @@ Zimą 1926 roku ktoś poskarżył się w gazecie, że zabawa rzemieślników b
 
 ### Lina, bieg i strzelanie
 
-W niedzielę 4 lipca 1926 roku Towarzystwo Powstańców i Wojaków, czyli dawnych żołnierzy, świętowało poświęcenie swojego sztandaru. Pobudka była o piątej rano. Potem były msza, obiad w sali pani Rudnikowej i zawody. Pięciobój wygrał Henryk Symtera z Borowego Młyna. Franciszek Brzeziński przebiegł 800 metrów w 2 minuty i 14 sekund. Najlepiej strzelał Józef Olik. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
+W niedzielę 4 lipca 1926 roku Towarzystwo Powstańców i Wojaków, czyli dawnych żołnierzy, świętowało poświęcenie swojego sztandaru. Pobudka była o piątej rano. Potem były msza, obiad w sali pani Rudnikowej i zawody. Pięciobój wygrał Henryk Symtera z Borowego Młyna. Franciszek Brzeziński przebiegł 800 metrów w 2 minuty i 14 sekund. Najlepiej strzelał Józef Olik. [163](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
 
-Przeciąganie liny gospodarze przegrali z drużyną z Mielna i Kiedrowic. Przez godzinę lało, ale zawodów nie przerwano. Wieczorem miejscowi amatorzy zagrali sztukę „Obrona Trembowli”. Tańczono do rana. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
+Przeciąganie liny gospodarze przegrali z drużyną z Mielna i Kiedrowic. Przez godzinę lało, ale zawodów nie przerwano. Wieczorem miejscowi amatorzy zagrali sztukę „Obrona Trembowli”. Tańczono do rana. [163](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
 
 ### Trzy oberże i dwie kuźnie
 
-We wrześniu 1926 roku gazeta z Chojnic wymieniła, co jest w gminie Borowy Młyn. Były dwa kościoły, trzy oberże i sześć sklepów z towarami spożywczymi. Była piekarnia i dwa sklepy rzeźnika. Buty robiono w pięciu warsztatach, a ubrania szyto w czterech. Działały też dwie kuźnie. Budowano szosę. [165](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
+We wrześniu 1926 roku gazeta z Chojnic wymieniła, co jest w gminie Borowy Młyn. Były dwa kościoły, trzy oberże i sześć sklepów z towarami spożywczymi. Była piekarnia i dwa sklepy rzeźnika. Buty robiono w pięciu warsztatach, a ubrania szyto w czterech. Działały też dwie kuźnie. Budowano szosę. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
 
-Obok sołtys Urowski ogłosił jarmark. Miał być we wtorek 19 października, z końmi, bydłem i kramami. [165](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2) O jarmarki wieś prosiła wojewodę półtora roku wcześniej.
+Obok sołtys Urowski ogłosił jarmark. Miał być we wtorek 19 października, z końmi, bydłem i kramami. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2) O jarmarki wieś prosiła wojewodę półtora roku wcześniej.
 
 ![Co jest w Borowym Młynie](assets/u_jarmark1926_115.webp)
 
-Notatka z września 1926 roku i ogłoszenie sołtysa Urowskiego o jarmarku. [165](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
-
-### Modlitwa albo zabawa
-
-1 lipca 1928 roku Kółko Rolnicze urządziło zabawę. Tego samego dnia proboszcz modlił się po mszy o dobre żniwa. Ktoś napisał do gazety, że jeden z większych gospodarzy strasznie się oburzył. Ksiądz miał to zrobić umyślnie, żeby zaszkodzić zabawie. „Panowie, gdzież wasz rozum!”, wołał autor listu. [53](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_156_269847) Jakub Zieliński odpisał ostro. Nazwał to szczytem „głupoty i osobistej nienawiści”. Nabożeństwo było o dwunastej, a zabawa o ósmej wieczorem. [54](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_167_269859)
+Notatka z września 1926 roku i ogłoszenie sołtysa Urowskiego o jarmarku. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
 
 ### Jedną ręką
 
 29 kwietnia 1928 roku Powstańcy i Wojacy strzelali do tarczy ze stu metrów. Józef Brzeziński, inwalida, strzelał jedną ręką. W pięciu strzałach zdobył czterdzieści dwa punkty. [52](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_108_269782) Najpewniej to ten sam Brzeziński, który trzy lata wcześniej przemawiał do wojewody w imieniu inwalidów. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Może był nim też inwalida z opowieści o Paryżu.
+
+### Modlitwa albo zabawa
+
+1 lipca 1928 roku Kółko Rolnicze urządziło zabawę. Tego samego dnia proboszcz modlił się po mszy o dobre żniwa. Ktoś napisał do gazety, że jeden z większych gospodarzy strasznie się oburzył. Ksiądz miał to zrobić umyślnie, żeby zaszkodzić zabawie. „Panowie, gdzież wasz rozum!”, wołał autor listu. [53](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_156_269847) Jakub Zieliński odpisał ostro. Nazwał to szczytem „głupoty i osobistej nienawiści”. Nabożeństwo było o dwunastej, a zabawa o ósmej wieczorem. [54](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_167_269859)
 
 ### Strajk szkolny
 
@@ -486,7 +486,7 @@ Powstańcy i Wojacy przy pracy w lesie. Pismo „Młody Gryf”. [61](https://
 
 ### Stu mężczyzn
 
-W sierpniu 1937 roku gazety powtórzyły za pismem „Gospodarka Zachodnia”, że stu mężczyzn z Borowego Młyna przeszło nielegalnie do Niemiec. Innego potwierdzenia nie znamy. Gazety winiły niemiecką propagandę, popieraną „pieniędzmi i żywnością”. [65](https://polona.pl/preview/540c36bb-356f-4951-93aa-61b8af733ea9) Wieś już w 1925 roku prosiła o przepustki do pracy w Niemczech, bo na miejscu pracy nie było. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Ilu z nich wróciło, nie wiemy.
+W sierpniu 1937 roku gazety powtórzyły za pismem „Gospodarka Zachodnia”, że stu mężczyzn z Borowego Młyna przeszło nielegalnie do Niemiec. Innego potwierdzenia nie znamy. Gazety winiły niemiecką propagandę, popieraną „pieniędzmi i żywnością”. [65](https://polona.pl/preview/540c36bb-356f-4951-93aa-61b8af733ea9) Wieś już w 1925 roku prosiła o przepustki do pracy w Niemczech. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) Ilu z nich wróciło, nie wiemy.
 
 ### Prąd z rzeczki
 
@@ -506,11 +506,11 @@ W marcu 1939 roku gazeta pochwaliła Rodzinę Wojskową, czyli związek żon i
 
 ### Siedemnaście rodzin
 
-W sierpniu 1939 roku Polacy z sąsiedniego powiatu bytowskiego uciekali z Niemiec. Polska gazeta z 18 sierpnia podała, że mają być wysiedleni w głąb Rzeszy, a ich gospodarstwa zajmują niemieccy osadnicy. Według niej Polakom odbierano siłą dzieci i oddawano je do zakładów wychowawczych. [166](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12)
+W sierpniu 1939 roku Polacy z sąsiedniego powiatu bytowskiego uciekali z Niemiec. Polska gazeta z 18 sierpnia podała, że mają być wysiedleni w głąb Rzeszy, a ich gospodarstwa zajmują niemieccy osadnicy. Według niej Polakom odbierano siłą dzieci i oddawano je do zakładów wychowawczych. [165](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12)
 
-Granicę przeszło według gazety 17 rodzin, razem 76 osób. Część zabrała zwierzęta: 32 krowy i sześć koni. Niemiecka straż graniczna strzelała do nich i ścigała ich dwoma samochodami. Zatrzymali się w Borowym Młynie, Brzeźnie, Borzyszkowach i Prądzonie. Był wśród nich gospodarz, który miał 500 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) ziemi, i kobieta w wieku 92 lat. [166](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) Ich nazwisk gazeta nie podała.
+Granicę przeszło według gazety 17 rodzin, razem 76 osób. Część zabrała zwierzęta: 32 krowy i sześć koni. Niemiecka straż graniczna strzelała do nich i ścigała ich dwoma samochodami. Zatrzymali się w Borowym Młynie, Brzeźnie, Borzyszkowach i Prądzonie. Był wśród nich gospodarz, który miał 500 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) ziemi, i kobieta w wieku 92 lat. [165](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) Ich nazwisk gazeta nie podała.
 
-22 sierpnia ta sama gazeta napisała, że miejscowi Kaszubi pomagają uciekinierom i dają im też pieniądze. Tym razem podała liczbę 46 osób. [167](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) Co stało się z tymi rodzinami po 1 września, nie wiemy.
+22 sierpnia ta sama gazeta napisała, że miejscowi Kaszubi pomagają uciekinierom i dają im też pieniądze. Tym razem podała liczbę 46 osób. [166](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) Co stało się z tymi rodzinami po 1 września, nie wiemy.
 
 ## 1939–1989 · Jeden kamień, różne mundury
 
@@ -526,6 +526,12 @@ Prawie dwa lata siedział w obozie. Potem kazano mu pracować w Zagłębiu Ruh
 
 Budowniczy kościoła wyjechał stąd jesienią 1920 roku. Został proboszczem w Luzinie. Tam w kwietniu 1940 roku aresztowali go Niemcy. Był w Stutthofie. Zmarł w obozie Sachsenhausen 11 lipca 1940 roku. Miał sześćdziesiąt dwa lata. [67](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa) Dziś jego imię nosi szkoła we wsi. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66626)
 
+### Chleb
+
+To znamy tylko z późnego opisu. Jego autor przyznaje, że mimo wielu świadków nie wszystko udało się wyjaśnić. W lipcu 1942 roku trzech obcych ukryło się na skraju wsi. Na podwórku stał piec, a w nim świeży chleb. Zabrali go i uciekli w zboże. Ktoś to zauważył i zawiadomił żandarmów w Brzeźnie. Złapanym kazano wykopać dół. Potem ich zastrzelono. [88](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
+
+Kim byli? Najczęściej opowiada się, że to Polacy: ksiądz, lekarz i nauczyciel. Mieli uciec z obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/) albo w Bornem Sulinowie. Autor opisu w to nie wierzy. Uważa, że byli to jeńcy radzieccy, którzy uciekli z bliższego obozu albo z gospodarstwa. Ich ciał szukano przez kilka lat. Autor pisze, że do dziś ich nie znaleziono. [88](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
+
 ### Strażnik w leśnym bunkrze
 
 Franciszek Golis przyjechał spod Kutna i w 1930 roku zaczął pilnować granicy w Wierzchocinie. W Borowym Młynie był instruktorem „Sokoła”. Ożenił się z Joanną Zielińską z Upiłki. [77](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-wierzchocina/franciszek-golis)
@@ -533,12 +539,6 @@ Franciszek Golis przyjechał spod Kutna i w 1930 roku zaczął pilnować gran
 Po klęsce we wrześniu 1939 roku ukrył się w Łodzi. W marcu wrócił w te strony. Najpierw ukrywał się u leśniczego Stysa w Wieczywnie. Potem zamieszkał u żony w Upiłce i pracował u teścia. Później znów musiał się ukrywać, między innymi w bunkrach koło Zgnitego Mostu. Był łącznikiem „Gryfa Pomorskiego”, tajnej polskiej organizacji. 23 marca 1944 roku niemieccy żandarmi złapali go w lesie koło Zielonej Chociny. Przeżył obóz Stutthof i marsz więźniów zimą 1945 roku. [77](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-wierzchocina/franciszek-golis)
 
 Już w lipcu był w Borowym Młynie i spisywał, co wojna zniszczyła. Nie brał za to pieniędzy. [77](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-wierzchocina/franciszek-golis)
-
-### Chleb
-
-To znamy tylko z późnego opisu. Jego autor przyznaje, że mimo wielu świadków nie wszystko udało się wyjaśnić. W lipcu 1942 roku trzech obcych ukryło się na skraju wsi. Na podwórku stał piec, a w nim świeży chleb. Zabrali go i uciekli w zboże. Ktoś to zauważył i zawiadomił żandarmów w Brzeźnie. Złapanym kazano wykopać dół. Potem ich zastrzelono. [88](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
-
-Kim byli? Najczęściej opowiada się, że to Polacy: ksiądz, lekarz i nauczyciel. Mieli uciec z obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/) albo w Bornem Sulinowie. Autor opisu w to nie wierzy. Uważa, że byli to jeńcy radzieccy, którzy uciekli z bliższego obozu albo z gospodarstwa. Ich ciał szukano przez kilka lat. Autor pisze, że do dziś ich nie znaleziono. [88](https://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=721:egzekucje-na-polakach&catid=21&lang=pl&Itemid=293)
 
 ### Wywiezione rodziny
 
@@ -580,10 +580,6 @@ W niedzielę 6 marca 1983 roku, kilka minut po północy, zapaliła się w Bo
 
 Stodoły nie udało się uratować. Spłonęło w niej trzydzieści owiec. Zagrożone były jeszcze trzy budynki. Ochotnicy z okolicy obronili dobytek wart sześć milionów złotych. Pożar zaczął się prawdopodobnie od zwarcia w przewodach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3774)
 
-### Konie na mocnych postronkach
-
-W marcu 1983 roku gazeta wydrukowała terminy spędów, czyli dni, w których skupowano zwierzęta od rolników. W Borowym Młynie wyznaczono je na 18 kwietnia, 16 maja i 13 czerwca, na dziesiątą rano. Przedsiębiorstwo z Koszalina chciało kupować cielne jałówki, cielęta, a na eksport także owce i konie rzeźne. Wełna owiec mogła mieć najwyżej centymetr. Konie „powinny być na mocnych postronkach i rozkute”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786) Ile zwierząt przyprowadzono, nie wiemy.
-
 ### Czterdzieści metrów płotu
 
 Wiosną 1985 roku trzydziestu młodych ludzi postawiło płot przy szkolnym boisku. Miał czterdzieści metrów. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388) Dwa lata później młodzież pomagała budować remizę. We wsi było wtedy sześćdziesięciu członków Związku Młodzieży Wiejskiej, najwięcej w gminie. A na Święcie Ludowym wystąpił kabaret. Nazywał się „Firma Rino”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3839)
@@ -602,13 +598,13 @@ W 1921 roku wieś miała 910 mieszkańców. Sto lat później miała ich 915. 
 
 ### Jak mówił ksiądz z Kanady
 
-W styczniu 1999 roku gazeta opisała podróż trzech profesorów z Uniwersytetu Gdańskiego do Kanady. Przez trzy tygodnie spotykali się z potomkami Kaszubów, którzy popłynęli tam ponad 130 lat wcześniej. W parafii świętej Jadwigi poznali proboszcza, księdza Pika. Jego dziadek pochodził z Borowego Młyna. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541)
+W styczniu 1999 roku gazeta opisała podróż trzech profesorów z Uniwersytetu Gdańskiego do Kanady. Przez trzy tygodnie spotykali się z potomkami Kaszubów, którzy popłynęli tam ponad 130 lat wcześniej. W parafii świętej Jadwigi poznali proboszcza, księdza Pika. Jego dziadek pochodził z Borowego Młyna. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541)
 
-Profesor Edward Breza słuchał, jak ksiądz wymawia kaszubskie słowa, na przykład „stolórrz”, czyli stolarz. Uznał tę wymowę za bardzo starą. Jego zdaniem tak mówiono kiedyś najpewniej na południu Kaszub, a dziś nikt już tego tam nie słyszy. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541) Gazeta nie napisała, o który Borowy Młyn chodzi ani kiedy dziadek wyjechał. Najpewniej o nasz, bo według profesora do Kanady jechali głównie Kaszubi z południa. Miejscowość zapisała „Berris Bay”. To najpewniej Barry’s Bay w Ontario.
+Profesor Edward Breza słuchał, jak ksiądz wymawia kaszubskie słowa, na przykład „stolórrz”, czyli stolarz. Uznał tę wymowę za bardzo starą. Jego zdaniem tak mówiono kiedyś najpewniej na południu Kaszub, a dziś nikt już tego tam nie słyszy. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541) Gazeta nie napisała, o który Borowy Młyn chodzi ani kiedy dziadek wyjechał. Najpewniej o nasz, bo według profesora do Kanady jechali głównie Kaszubi z południa. Miejscowość zapisała „Berris Bay”. To najpewniej Barry’s Bay w Ontario.
 
 ### Kościół z wieżą
 
-Kościół Ducha Świętego jest od 2000 roku zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski)) Dziś ma wieżę, której kiedyś zabronił landrat. [83](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg) [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Kiedy ją zbudowano, jeszcze nie ustaliliśmy.
+Kościół Ducha Świętego jest od 2000 roku zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski)) Dziś ma wysoką wieżę z zegarem. [83](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg) Kiedyś landrat jej zabronił. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Kiedy ją zbudowano, jeszcze nie ustaliliśmy.
 
 ### Szkoła, która biega
 
@@ -620,13 +616,17 @@ Stary budynek z czerwonej cegły i nowsza część. Zdjęcie: Gdaniec, CC BY-S
 
 ### Obóz i tenis stołowy
 
-Ostatnie dwa tygodnie wakacji 2005 roku spędzili tu na obozie lekkoatleci z [Przechlewa](https://adamzorib.github.io/przechlewo/). Było ich czternaścioro. Trenowali dwa razy dziennie. W wolnych chwilach plażowali nad jeziorami i jeździli po okolicy na rowerach. „Tylko trochę grymasiliśmy na myśl o porannym rozruchu”, przyznała jedna z zawodniczek. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
+Ostatnie dwa tygodnie wakacji 2005 roku spędzili tu na obozie lekkoatleci z [Przechlewa](https://adamzorib.github.io/przechlewo/). Było ich czternaścioro. Trenowali dwa razy dziennie. W wolnych chwilach plażowali nad jeziorami i jeździli po okolicy na rowerach. „Tylko trochę grymasiliśmy na myśl o porannym rozruchu”, przyznała jedna z zawodniczek. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
 
-W listopadzie 2005 roku w szkolnej sali miał ruszyć cykl turniejów tenisa stołowego dla całej gminy. Urządzał go miejscowy klub Gwiazda. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) W tym samym miesiącu gazeta podała, że dziewczęta z gimnazjum w Borowym Młynie wygrały drużynowy turniej szkół z całego województwa. Rozegrano go w [Debrznie](https://adamzorib.github.io/debrzno/). [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) W tenisa stołowego grano tu już dawniej. Zimą 1985 roku odbyły się we wsi mistrzostwa gminy. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
+W listopadzie 2005 roku w szkolnej sali miał ruszyć cykl turniejów tenisa stołowego dla całej gminy. Urządzał go miejscowy klub Gwiazda. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) W tym samym miesiącu gazeta podała, że dziewczęta z gimnazjum w Borowym Młynie wygrały drużynowy turniej szkół z całego województwa. Rozegrano go w [Debrznie](https://adamzorib.github.io/debrzno/). [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) W tenisa stołowego grano tu już dawniej. Zimą 1985 roku odbyły się we wsi mistrzostwa gminy. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
 
 ### Kaszubskie słówka
 
 W 2007 roku dzieci i młodzież z Borowego Młyna pojechały do przedszkola w [Człuchowie](https://adamzorib.github.io/czluchow/). Śpiewały po kaszubsku. Potem przedszkolaki zgadywały, co znaczą kaszubskie słowa, a goście im podpowiadali. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+
+### Kamień w lesie
+
+Ślad dawnej granicy widać w lesie. Biegnie nią przecinka, a stare kamienie rozdzielają dziś dwa nadleśnictwa. W 2010 roku leśniczy z Wierzchociny pokazał dziennikarzowi stary kamień graniczny. Stał na swoim miejscu. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3718)
 
 ### Sto lat później
 
@@ -641,10 +641,6 @@ Nad jeziorem Gwiazdy stoi od 2008 roku Leśna Strażnica Tradycji i Patriotyzm
 W 1982 roku harcerze z Borowego Młyna opiekowali się cmentarzem wojennym w Upiłce. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3685) Jesienią 2020 roku sprzątali tam groby uczniowie z Borowego Młyna. Odwiedzili też groby zasłużonych osób, między innymi nauczycieli. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69202)
 
 Tej samej jesieni koło gospodyń „Borowianki” uporządkowało teren poniżej ruin dawnego kościoła ewangelickiego. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69195)
-
-### Kamień w lesie
-
-Ślad dawnej granicy widać w lesie. Biegnie nią przecinka, a stare kamienie rozdzielają dziś dwa nadleśnictwa. W 2010 roku leśniczy z Wierzchociny pokazał dziennikarzowi stary kamień graniczny. Stał na swoim miejscu. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3718)
 
 ### Dwanaście chałup
 
@@ -682,21 +678,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 XII 1859** — Leśnik Giese wysyła do sejmu 144 strony. [13](https://www.digitale-sammlungen.de/de/view/bsb10517773?page=277)
 
-**III 1862** — Gazety opisują samozwańczy sąd nad nauczycielem, gdzieś na północy powiatu. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6)
+**III 1862** — Gazety opisują samozwańczy sąd nad nauczycielem, gdzieś na północy powiatu. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6)
 
 **1863** — Wolna posada wędrownego nauczyciela. [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82)
-
-**14 XII 1864** — Termin licytacji sześciuset sosen i kloców. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10)
 
 **3 VII 1866** — Mathias Ringwelski z Upiłki ranny w bitwie w Czechach. [113](https://www.digitale-sammlungen.de/de/view/bsb11387703?page=391)
 
 **1870** — Giese z Upiłki pisze do parlamentu w Berlinie. [114](https://www.digitale-sammlungen.de/de/view/bsb10518330?page=295)
 
-**XI 1870** — Johann Rutz z Osusznicy zostaje posłem do pruskiego sejmu. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11)
+**XI 1870** — Johann Rutz z Osusznicy zostaje posłem do pruskiego sejmu. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11)
 
 **1 XII 1871** — Spis: 757 osób. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-**10 II 1872** — Rutz głosuje przeciw państwowemu nadzorowi nad szkołami. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2)
+**10 II 1872** — Rutz głosuje przeciw państwowemu nadzorowi nad szkołami. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2)
 
 **1875** — Szkołę katolicką zaczyna nadzorować urzędnik z Mielna. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361)
 
@@ -706,7 +700,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 VII 1881** — Prokurator szuka siedmiu młodych ludzi. [24](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=751)
 
-**X 1884** — Odznaka dla nauczyciela Rowinskiego. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1)
+**X 1884** — Odznaka dla nauczyciela Rowinskiego. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1)
 
 **jesień 1884** — Tyfus plamisty w czterech sąsiednich wsiach. [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80)
 
@@ -722,7 +716,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 III 1896** — Wóz Lorenza Topki wpada nocą do dołu po torfie. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_065_257569/page/n2)
 
-**7–8 VI 1896** — Dwa pożary niszczą większość Upiłki. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_137_257700/page/n1)
+**7–8 VI 1896** — Dwa pożary niszczą dużą część Upiłki. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_137_257700/page/n1)
 
 **28 X 1896** — Dziesięć lat ciężkiego więzienia dla podpalacza. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
 
@@ -742,11 +736,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1905** — 1072 osoby mówią po kaszubsku. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
-**I 1908** — Sąd szuka małżeństwa, które wyjechało do Ameryki. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RC2ERPABMOPMRJFHTKJDL6WRBTHIYHEV?issuepage=16)
-
-**VI 1910** — Karczmarz Strömer chce sprzedać gospodę. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VV4HG4MQPN2L6SV4QU2GKF4Z5FUXMFHT?issuepage=4)
-
-**X 1912** — Medal dla kowala Falka. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1)
+**X 1912** — Kowal August Falk dostaje medal za ratowanie życia. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1)
 
 **1914** — Początek budowy kościoła. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
@@ -754,7 +744,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **wiosna 1916** — Kościół gotowy, bez wieży. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
-**jesień 1918** — Strzały koło nadleśnictwa Eisenbrück. Zna to tylko jedna niemiecka gazeta. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
+**jesień 1918** — Strzały koło nadleśnictwa Eisenbrück. Pisze o tym tylko jedna niemiecka gazeta. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5)
 
 **1920** — Spór o granicę. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) [49](https://www.naszekaszuby.pl/modules/artykuly/article.php?articleid=261)
 
@@ -764,9 +754,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 III 1925** — Wojewoda we wsi, czternaście próśb. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_054_266002) [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
-**4 VII 1926** — Poświęcenie sztandaru, zawody i tańce do rana. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
+**4 VII 1926** — Poświęcenie sztandaru, zawody i tańce do rana. [163](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2)
 
-**19 X 1926** — Na ten dzień sołtys Urowski zapowiada jarmark na konie i bydło. [165](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
+**19 X 1926** — Na ten dzień sołtys Urowski zapowiada jarmark na konie i bydło. [164](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2)
 
 **29 IV 1928** — Józef Brzeziński strzela jedną ręką. [52](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_108_269782)
 
@@ -786,7 +776,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 VII 1939** — Niespodziewana wizyta wojewody Raczkiewicza. [90](https://brzeznoszlacheckie.pl/index.php?Itemid=292&catid=28&id=353%3Aborowy-mlyn&lang=pl&option=com_content&view=article)
 
-**VIII 1939** — Z Niemiec przychodzą uciekinierzy: 17 polskich rodzin. [166](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12)
+**VIII 1939** — Z Niemiec przychodzą uciekinierzy: 17 polskich rodzin. [165](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12)
 
 **11 VII 1940** — Ksiądz Gończ umiera w obozie Sachsenhausen. [67](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
 
@@ -794,29 +784,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 III 1944** — Żandarmi chwytają Franciszka Golisa. [77](http://strazgranicznabrzezno.cba.pl/index.php/placowka-i-lini-wierzchocina/franciszek-golis)
 
+**1945** — Do wsi przychodzi Armia Czerwona. Wielu ludzi zostaje wywiezionych na Syberię. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72419)
+
 **16 VIII 1945** — Giną trzej saperzy. [89](https://polska-org.pl/9976007,Borowy_Mlyn,Grob_Saperow.html)
 
 **1954–1961** — Wieś jest siedzibą gromady. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski))
 
 **1966** — Rozbudowana szkoła ma ósmą klasę. [79](https://zsborowymlyn.pl/historia-szkoly,31,pl)
 
-**8 I 1969** — Gazeta pisze o siedmiu murarzach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69538)
-
 **6 III 1983** — Pożar stodoły. Straże dowiadują się po czterdziestu minutach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3774)
-
-**22 III 1983** — Gazeta ogłasza terminy trzech spędów zwierząt. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786)
 
 **1985** — Tablica na szkole. [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
 
-**I 1999** — Gazeta pisze o księdzu z Kanady. Jego dziadek pochodził najpewniej stąd. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541)
+**I 1999** — Gazeta pisze o księdzu z Kanady. Jego dziadek pochodził najpewniej stąd. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541)
 
 **28 VI 2000** — Kościół zostaje zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski))
 
 **X 2001** — Spotkanie z autorem książki „Czas zła”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72419)
 
-**VIII 2005** — Obóz lekkoatletów z Przechlewa. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
-
-**XI 2005** — Gimnazjum wygrywa wojewódzki turniej tenisa stołowego dziewcząt. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
+**XI 2005** — Gimnazjum wygrywa wojewódzki turniej tenisa stołowego dziewcząt. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
 **2007** — Tablica z nazwiskami w Wierzchocinie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3718)
 
@@ -1442,97 +1428,94 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 137. [Deutscher Reichsanzeiger, 9 X 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVOBLETJRJ54E3743JYHDSPLEYFDYIUT?issuepage=5) · DE  
    S. 5: Leo Stanislawski będzie się nazywał Staus. — Odczyt ze skanu · XII 2026
 
-138. [Głos Pomorza, 22 III 1983, nr 68 (9579)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786) · PL  
-   S. 8: ogłoszenie przedsiębiorstwa z Koszalina, terminarz spędów zwierząt na kwiecień, maj i czerwiec 1983 roku. — Tekst rozpoznany maszynowo · XII 2026
-
-139. [Głos Pomorza, 28 II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) · PL  
+138. [Głos Pomorza, 28 II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) · PL  
    S. 8: mistrzostwa gminy w tenisie stołowym w Borowym Młynie. — Tekst rozpoznany maszynowo · XII 2026
 
-140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+139. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
    S. 7: obóz sportowy lekkoatletów z Przechlewa w Borowym Młynie, 14 zawodników. — Tekst rozpoznany maszynowo · XII 2026
 
-141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) · PL  
+140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) · PL  
    S. 12: zaproszenie na Grand Prix Gminy Lipnica w tenisie stołowym, sala Zespołu Szkół w Borowym Młynie, organizator UKS Gwiazda. — Tekst rozpoznany maszynowo · XII 2026
 
-142. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) · PL  
+141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) · PL  
    S. 12: gimnazjada wojewódzka w Debrznie, wśród dziewcząt wygrało gimnazjum w Borowym Młynie. — Tekst rozpoznany maszynowo · XII 2026
 
-143. [Glauchauer Tageblatt, 23 III 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) · DE  
+142. [Glauchauer Tageblatt, 23 III 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6) · DE  
    S. 6: sąd nad nauczycielem W. we wsi O., na północy powiatu człuchowskiego. — Odczyt ze skanu · XII 2026
 
-144. [Aachener Zeitung, 24 III 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4V3DJSKOHW5FB7VAY6XL5SIMHNB54K7M?issuepage=3) · DE  
+143. [Aachener Zeitung, 24 III 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4V3DJSKOHW5FB7VAY6XL5SIMHNB54K7M?issuepage=3) · DE  
    S. 3: ta sama historia, trochę inne słowa. — Odczyt ze skanu · XII 2026
 
-145. [Königsberger Hartungsche Zeitung, 2 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5) · DE  
+144. [Königsberger Hartungsche Zeitung, 2 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JPRMCWOBRACWRK4WQURV4F3XE5DHVEXG?issuepage=5) · DE  
    S. 5: wyrok sądu przysięgłych w Chojnicach. — Odczyt ze skanu · XII 2026
 
-146. [Berlinische Nachrichten, 7 V 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIRVTF3WKQQ46RTMY6Q7RCEBXMGFCELG?issuepage=6) · DE  
+145. [Berlinische Nachrichten, 7 V 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IIRVTF3WKQQ46RTMY6Q7RCEBXMGFCELG?issuepage=6) · DE  
    S. 6: kandydaci katolików. Nazwa majątku przekręcona: Ossanken. — Odczyt ze skanu · XII 2026
 
-147. [National-Zeitung, 8 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) · DE  
+146. [National-Zeitung, 8 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M3H4SSCP2LFQZTSMF3GDTAL7YFE5Y2HX?issuepage=9) · DE  
    S. 9: umowa polskich wyborców z niemieckimi katolikami. Gazeta powołuje się na „Gazetę Toruńską”. — Odczyt ze skanu · XII 2026
 
-148. [Düsseldorfer Zeitung, 18 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TOIKTO6TF246KPRXUS475ZQ5R72DKZB?issuepage=3) · DE  
+147. [Düsseldorfer Zeitung, 18 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2TOIKTO6TF246KPRXUS475ZQ5R72DKZB?issuepage=3) · DE  
    S. 3: wynik wyborów, 241 do 216 głosów. — Odczyt ze skanu · XII 2026
 
-149. [National-Zeitung, 17 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11) · DE  
+148. [National-Zeitung, 17 XI 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GXIWKPNRSDYINB5NW4QGE7SM2K6F6ODJ?issuepage=11) · DE  
    S. 11: wybrany Johann Rutz, 241 głosów. — Odczyt ze skanu · XII 2026
 
-150. [Breslauer Zeitung, 20 XII 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2) · DE  
+149. [Breslauer Zeitung, 20 XII 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPZ76WYG7HFFBJPS3UO7ZYRABGP2HH6B?issuepage=2) · DE  
    S. 2: „kaszubski chłop Rutz” w polskiej frakcji. — Odczyt ze skanu · XII 2026
 
-151. [National-Zeitung, 11 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S5H3FNXN5BWCCM7OTY3TAYNX2EDDYKTS?issuepage=14) · DE  
+150. [National-Zeitung, 11 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S5H3FNXN5BWCCM7OTY3TAYNX2EDDYKTS?issuepage=14) · DE  
    S. 14: imienna lista głosów nad ustawą o nadzorze szkolnym, Rutz i Kehler na „nie”. — Odczyt ze skanu · XII 2026
 
-152. [Düsseldorfer Zeitung, 13 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) · DE  
+151. [Düsseldorfer Zeitung, 13 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XREYSX4XE5UPZWEAMGLHNTREULWZQZXO?issuepage=2) · DE  
    S. 2: data głosowania (10 lutego), wynik 197 do 171 i Rutz wśród głosujących na „nie”. — Odczyt ze skanu · XII 2026
 
-153. [Fränkisches Volksblatt, 14 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5AQLCES43VXWAP465ICASKMGM7656UH?issuepage=2) · DE  
+152. [Fränkisches Volksblatt, 14 II 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5AQLCES43VXWAP465ICASKMGM7656UH?issuepage=2) · DE  
    S. 2: ustawa o nadzorze szkolnym przyjęta w ostatnim głosowaniu, 207 do 155 głosów. — Odczyt ze skanu · XII 2026
 
-154. [Deutscher Reichsanzeiger, 29 XI 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRKVA2OFUPSCGVJJSDG632A4SOVLIR75?issuepage=8) · DE  
+153. [Deutscher Reichsanzeiger, 29 XI 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRKVA2OFUPSCGVJJSDG632A4SOVLIR75?issuepage=8) · DE  
    S. 8: spis posłów, „Rutz, Gutsbesitzer, Osusznica bei Liepnitz”. — Odczyt ze skanu · XII 2026
 
-155. [Königsberger Hartungsche Zeitung, 21 X 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY26X3H2NCQDVKFOIKFLBBC22N4JANQO?issuepage=1) · DE  
+154. [Königsberger Hartungsche Zeitung, 21 X 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY26X3H2NCQDVKFOIKFLBBC22N4JANQO?issuepage=1) · DE  
    S. 1: kandydaci w 1873 roku. Zamiast Rutza von Kobylinski. — Odczyt ze skanu · XII 2026
 
-156. [National-Zeitung, 5 XI 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HYS2CGO4UGLNHBLM32OCPTK62JQS6BB?issuepage=2) · DE  
+155. [National-Zeitung, 5 XI 1873](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HYS2CGO4UGLNHBLM32OCPTK62JQS6BB?issuepage=2) · DE  
    S. 2: wybrani von Oven i Wehr, dotychczasowi posłowie Kehler i Rutz. — Odczyt ze skanu · XII 2026
 
-157. [Deutscher Reichsanzeiger, 7 X 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) · DE  
+156. [Deutscher Reichsanzeiger, 7 X 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) · DE  
    S. 12: prawo do połowu ryb dóbr Ossusnitza, ziemia Johanna Josepha Rutza. — Odczyt ze skanu · XII 2026
 
-158. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+157. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
    S. 7: ławnicy sądu rozjemczego w Człuchowie, wśród nich Rutz z Osusznicy. — Odczyt ze skanu · XII 2026
 
-159. [Ostpreußische Zeitung, 2 XII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5) · DE  
+158. [Ostpreußische Zeitung, 2 XII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ASA2ODZLQPCFBVT547CE75XD7QFZJ637?issuepage=5) · DE  
    S. 5: wiadomość z Czarnego o nadleśnictwie Eisenbrück. Druk słabo czytelny. — Odczyt ze skanu · XII 2026
 
-160. [Deutscher Reichsanzeiger, 7 X 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) · DE  
+159. [Deutscher Reichsanzeiger, 7 X 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) · DE  
    S. 12: zapowiedź scalania pól pod zalesienie, między innymi w Prądzonce, Kiedrowicach i Mielnie. — Odczyt ze skanu · XII 2026
 
-161. [Deutscher Reichsanzeiger, 27 XII 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) · DE  
+160. [Deutscher Reichsanzeiger, 27 XII 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) · DE  
    S. 8: kwoty dla właścicieli z Prądzonki. — Odczyt ze skanu · XII 2026
 
-162. [Deutscher Reichsanzeiger, 20 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) · DE  
+161. [Deutscher Reichsanzeiger, 20 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) · DE  
    S. 31: wykreślenie tej firmy 3 kwietnia. — Odczyt ze skanu · XII 2026
 
-163. [Deutscher Reichsanzeiger, 2 X 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1) · DE  
+162. [Deutscher Reichsanzeiger, 2 X 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1) · DE  
    S. 1: lista odznaczonych, wśród nich nauczyciel Rowinski z Heidemühl w powiecie człuchowskim — Odczyt ze skanu · XII 2026
 
-164. [Dziennik Pomorski, 22 VII 1926](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2) · PL  
+163. [Dziennik Pomorski, 22 VII 1926](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_165_266469/page/n2) · PL  
    S. 2–3: poświęcenie sztandaru i zawody w Borowym Młynie. — Odczyt ze skanu · XII 2026
 
-165. [Dziennik Pomorski, 15 IX 1926](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2) · PL  
+164. [Dziennik Pomorski, 15 IX 1926](https://archive.org/details/kpbc.umk.pl.KM_01052_1926_212_266517/page/n2) · PL  
    S. 3: co jest we wsi: oberże, sklepy, warsztaty. Obok ogłoszenie sołtysa Urowskiego o jarmarku. — Odczyt ze skanu · XII 2026
 
-166. [Dziennik Bydgoski, 18 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) · PL  
+165. [Dziennik Bydgoski, 18 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) · PL  
    S. 13: z Niemiec uciekło 17 polskich rodzin, 76 osób. — Odczyt ze skanu · XII 2026
 
-167. [Dziennik Bydgoski, 22 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) · PL  
+166. [Dziennik Bydgoski, 22 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) · PL  
    S. 3: 46 Polaków zza granicy jest na Gochach. Opowiadają o prześladowaniach. — Odczyt ze skanu · XII 2026
 
-168. [Dziennik Bałtycki, dodatek „Norda”, 15 I 1999](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541) · PL  
+167. [Dziennik Bałtycki, dodatek „Norda”, 15 I 1999](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541) · PL  
    S. 10: „U naszych ziomków za oceanem”, podróż naukowców do Kaszubów w Kanadzie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
