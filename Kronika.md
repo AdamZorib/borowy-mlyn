@@ -196,6 +196,10 @@ Skarga w sprawie Johanna i Jakoba Ollików, w druku pruskiego sejmu. [33](htt
 
 Od 10 maja 1899 roku poczta we wsi miała telegraf i telefon. W razie wypadku działał także nocą. [34](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=196) We wsi mierzono też codziennie deszcz. [32](https://www.digitale-sammlungen.de/de/view/bsb11855973?page=326) Burze zapisywał w 1897 roku nauczyciel Kanthak. [43](https://www.digitale-sammlungen.de/de/view/bsb12024816?page=39) Był też urzędnikiem stanu cywilnego. [42](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=73)
 
+### Pięć zagród w jedno popołudnie
+
+We wtorek 8 sierpnia 1899 roku po południu wybuchł wielki pożar na wybudowaniach Borowego Młyna. Pięciu gospodarzy straciło cały dobytek. Żaden nie był ubezpieczony. O podpalenie podejrzewano chorego psychicznie człowieka, którego widziano tego dnia w okolicy. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1) Dowodu gazeta nie podała.
+
 ### Po kaszubsku
 
 W 1905 roku w gminie mieszkało 1331 osób, razem z Upiłką, Wierzchociną i Rosenbergiem. 1072 z nich podało „inny język”. W przypisie urzędnik wyjaśnił, że wszyscy oni mówią po kaszubsku. Polski podało sześćdziesiąt osób. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
@@ -513,6 +517,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 III 1899** — Komisja sejmu w Berlinie przyznaje rację Ollikom. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
 
 **10 V 1899** — Telegraf i telefon na poczcie. [34](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=196)
+
+**8 VIII 1899** — Pięciu gospodarzy traci w pożarze cały dobytek. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1)
 
 **1 XII 1905** — 1072 osoby mówią po kaszubsku. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
@@ -1089,6 +1095,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [„Der Gesellige”, Grudziądz, nr 219, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1) · DE  
    Wiadomość z Chojnic z 16 września: kto przyniósł kapelusz do karczmy Babylon — Odczyt ze skanu · XII 2026
+
+108. [„Der Gesellige”, Grudziądz, nr 188, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 10 sierpnia: pożar u pięciu gospodarzy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
