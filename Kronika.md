@@ -188,6 +188,10 @@ Jesienią 1884 roku tyfus plamisty wybuchł w sąsiednich wsiach: w Lipnicy, 
 
 W lipcu 1881 roku prokurator z Chojnic szukał siedmiu młodych ludzi z Borowego Młyna. Byli wśród nich Martin Zypritt, Joseph Tiborra i Franz Tandetzki. Mieli po dwadzieścia parę lat. Zarzucano im, że uchylili się od wojska. [24](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=751) Może wyjechali za pracą albo za morze. Tego ogłoszenie nie mówi.
 
+### Odznaka dla nauczyciela
+
+W październiku 1884 roku urzędowa gazeta z Berlina podała, że król odznaczył nauczyciela Rowinskiego z Borowego Młyna. Dostał Powszechną Odznakę Honorową. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1) Za co i jak długo uczył we wsi, nie wiemy. Około 1887 roku uczyli tu już inni. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
 ### „Z tęsknotą w sercu”
 
 Niektórzy ewangelicy mieli do pastora ponad trzy pruskie [mile](https://adamzorib.github.io/czarne/slownik.html#mila). Byli tak biedni, że na plebanię nie mogli dać nic. [26](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185) W 1885 roku dostali własną parafię. Pastora mieli wspólnego z [Pietrzykowem](https://adamzorib.github.io/pietrzykowo/). [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) W 1887 roku Towarzystwo Gustawa Adolfa, które wspierało ubogie parafie ewangelickie, przyznało tej parafii 820 marek. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2)
@@ -286,7 +290,7 @@ Skarga w sprawie Johanna i Jakoba Ollików, w druku pruskiego sejmu. [33](htt
 
 ### Telegraf i deszcz
 
-Od 10 maja 1899 roku poczta we wsi miała telegraf i telefon. W razie wypadku działał także nocą. [34](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=196) We wsi mierzono też codziennie deszcz. [32](https://www.digitale-sammlungen.de/de/view/bsb11855973?page=326) Burze zapisywał w 1897 roku nauczyciel Kanthak. [43](https://www.digitale-sammlungen.de/de/view/bsb12024816?page=39) Był też urzędnikiem stanu cywilnego. [42](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=73)
+Od 10 maja 1899 roku poczta we wsi miała telegraf i telefon. W razie wypadku działał także nocą. [34](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=196) We wsi mierzono też codziennie deszcz. [32](https://www.digitale-sammlungen.de/de/view/bsb11855973?page=326) Burze zapisywał w 1897 roku nauczyciel Kanthak. [43](https://www.digitale-sammlungen.de/de/view/bsb12024816?page=39)
 
 ### Trzech do wyboru
 
@@ -672,6 +676,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 VII 1881** — Prokurator szuka siedmiu młodych ludzi. [24](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=751)
 
+**X 1884** — Odznaka dla nauczyciela Rowinskiego. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1)
+
 **jesień 1884** — Tyfus plamisty w czterech sąsiednich wsiach. [100](https://www.digitale-sammlungen.de/de/view/bsb11465133?page=80)
 
 **1885** — Parafia ewangelicka, z pastorem wspólnym z Pietrzykowem. [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
@@ -832,6 +838,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johann Georg Schlumm** — nauczyciel, stała posada w 1843 roku
 
 **Lassmann** — urzędnik z Mielna, nadzorował szkołę
+
+**Rowinski** — nauczyciel, odznaczony w 1884 roku
 
 **Franz Schust, Paul Kuschel i Bernhard Prabucki** — nauczyciele, około 1887 roku
 
@@ -1466,6 +1474,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 162. [Deutscher Reichsanzeiger, 20 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) · DE  
    S. 31: wykreślenie tej firmy 3 kwietnia. — Odczyt ze skanu · XII 2026
+
+163. [Deutscher Reichsanzeiger, 2 X 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KS5QN4AWH36NT5SLJW7QXENSIRWUEQU5?issuepage=1) · DE  
+   S. 1: lista odznaczonych, wśród nich nauczyciel Rowinski z Heidemühl w powiecie człuchowskim — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
