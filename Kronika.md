@@ -600,6 +600,12 @@ Rzeźbiona tablica na ścianie szkoły. Zdjęcie: Gdaniec, CC BY-SA 3.0, Wikimed
 
 W 1921 roku wieś miała 910 mieszkańców. Sto lat później miała ich 915. [62](https://archive.org/details/skorowidzmiejsco11pola) [75](https://www.polskawliczbach.pl/wies_Borowy_Mlyn_lipnica_pomorskie)
 
+### Jak mówił ksiądz z Kanady
+
+W styczniu 1999 roku gazeta opisała podróż trzech profesorów z Uniwersytetu Gdańskiego do Kanady. Przez trzy tygodnie spotykali się z potomkami Kaszubów, którzy popłynęli tam ponad 130 lat wcześniej. W parafii świętej Jadwigi poznali proboszcza, księdza Pika. Jego dziadek pochodził z Borowego Młyna. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541)
+
+Profesor Edward Breza słuchał, jak ksiądz wymawia kaszubskie słowa, na przykład „stolórrz”, czyli stolarz. Uznał tę wymowę za bardzo starą. Jego zdaniem tak mówiono kiedyś najpewniej na południu Kaszub, a dziś nikt już tego tam nie słyszy. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541) Gazeta nie napisała, o który Borowy Młyn chodzi ani kiedy dziadek wyjechał. Najpewniej o nasz, bo według profesora do Kanady jechali głównie Kaszubi z południa. Miejscowość zapisała „Berris Bay”. To najpewniej Barry’s Bay w Ontario.
+
 ### Kościół z wieżą
 
 Kościół Ducha Świętego jest od 2000 roku zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski)) Dziś ma wieżę, której kiedyś zabronił landrat. [83](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg) [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016) Kiedy ją zbudowano, jeszcze nie ustaliliśmy.
@@ -801,6 +807,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 III 1983** — Gazeta ogłasza terminy trzech spędów zwierząt. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786)
 
 **1985** — Tablica na szkole. [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
+
+**I 1999** — Gazeta pisze o księdzu z Kanady. Jego dziadek pochodził najpewniej stąd. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541)
 
 **28 VI 2000** — Kościół zostaje zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski))
 
@@ -1523,6 +1531,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 167. [Dziennik Bydgoski, 22 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) · PL  
    S. 3: 46 Polaków zza granicy jest na Gochach. Opowiadają o prześladowaniach. — Odczyt ze skanu · XII 2026
+
+168. [Dziennik Bałtycki, dodatek „Norda”, 15 I 1999](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541) · PL  
+   S. 10: „U naszych ziomków za oceanem”, podróż naukowców do Kaszubów w Kanadzie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
