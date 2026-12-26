@@ -210,7 +210,7 @@ W XX wieku Bernard Sychta zapisał przezwisko mieszkańców parafii: Kukełkowi
 
 ### Medal dla kowala
 
-W październiku 1912 roku kowal August Falk z Borowego Młyna dostał medal za ratowanie życia. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1) Kogo uratował, gazeta nie napisała.
+W październiku 1912 roku gazeta podała, że kowal August Falk z Borowego Młyna dostał medal za ratowanie życia. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1) Kogo uratował, gazeta nie napisała.
 
 ![„Schmiedemeister August Falk”](assets/u_falk1912.webp)
 
