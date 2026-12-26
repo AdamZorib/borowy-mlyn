@@ -244,6 +244,8 @@ Pięć lat później kaszubski zapisano już tylko u 733 osób. Przybyło za t
 
 W XX wieku Bernard Sychta zapisał przezwisko mieszkańców parafii: Kukełkowie. Podobno często mówili „kukla” albo „kukełka”. To mały, okrągły bochenek chleba z resztek ciasta. [40](https://archive.org/details/sychta-sgk)
 
+W sierpniu 1910 roku gazeta z Torunia podała, że w Borzyszkowach powstał polski bank ludowy. Założył go ksiądz prałat Wawrzyniak. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_188_165315/page/n2)
+
 ### Medal dla kowala
 
 W październiku 1912 roku gazeta podała, że kowal August Falk z Borowego Młyna dostał medal za ratowanie życia. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1) Kogo uratował, gazeta nie napisała.
@@ -1234,6 +1236,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Głos Dziennik Pomorza, 7–8 XI 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69202) · PL  
    S. 3: uczniowie z Borowego Młyna sprzątają groby na cmentarzu wojennym w Upiłce — Tekst rozpoznany maszynowo · XII 2026
+
+127. [„Die Presse”, Toruń, nr 188, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_188_165315/page/n2) · DE  
+   Wiadomość o banku ludowym w Borzyszkowach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
