@@ -158,7 +158,7 @@ W lipcu 1881 roku prokurator z Chojnic szukał siedmiu młodych ludzi z Boro
 
 ### „Z tęsknotą w sercu”
 
-Niektórzy ewangelicy mieli do pastora ponad trzy pruskie [mile](https://adamzorib.github.io/czarne/slownik.html#mila). Byli tak biedni, że na plebanię nie mogli dać nic. [26](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185) W 1885 roku dostali własną parafię. Pastora mieli wspólnego z [Pietrzykowem](https://adamzorib.github.io/pietrzykowo/). [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
+Niektórzy ewangelicy mieli do pastora ponad trzy pruskie [mile](https://adamzorib.github.io/czarne/slownik.html#mila). Byli tak biedni, że na plebanię nie mogli dać nic. [26](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185) W 1885 roku dostali własną parafię. Pastora mieli wspólnego z [Pietrzykowem](https://adamzorib.github.io/pietrzykowo/). [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) W 1887 roku Towarzystwo Gustawa Adolfa, które wspierało ubogie parafie ewangelickie, przyznało tej parafii 820 marek. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2)
 
 Kościoła nie mieli nadal. Modlili się w klasie szkolnej. W 1892 roku pismo ewangelickie podało, że trwa to już dwadzieścia cztery lata. Wielu umarło „z tęsknotą w sercu za własnym domem Bożym”. Na budowę leżało już ponad piętnaście tysięcy marek. O dar od króla kazano jeszcze poczekać. [29](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148) Kościół stanął przed końcem 1896 roku. Był pierwszy we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11865195?page=1029)
 
@@ -182,6 +182,14 @@ Dwóch mieszkańców Borowego Młyna oskarżono o to, że w czasie ochronnym z
 
 Wtedy zgłosili się ci, którzy naprawdę strzelali. Żal im było, że niewinni mają siedzieć za nich. 16 stycznia 1896 roku sąd w Chojnicach uniewinnił obu skazanych. Prawdziwi sprawcy też wyszli wolno, bo ich czyn się przedawnił. Gazeta nazwała ten proces osobliwym. Nazwisk nie podała. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_017_257403/page/n5)
 
+### Wóz w torfowisku
+
+W nocy na 15 marca 1896 roku Lorenz Topka, dzierżawca z Borowego Młyna, jechał wozem do Lipnicy, najpewniej z Borzyszków. Było bardzo ciemno. Wóz wpadł do dołu po torfie. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_065_257569/page/n2)
+
+Gazeta pisze, że znaleźli go przechodnie. Próbowali go ratować, ale się nie udało. Zostawili go i nikomu nic nie powiedzieli. Po kilku godzinach znalazł go żandarm z Lipnicy i zaczął ratować. Topka wkrótce zmarł. Zostawił żonę i dwoje dzieci. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_065_257569/page/n2)
+
+20 marca przyjechała do wsi komisja sądowa. Uznała, że zmarł z wycieńczenia. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_070_257574/page/n1)
+
 ### „A Schweda jeszcze stoi?”
 
 W niedzielę 7 czerwca 1896 roku wieczorem zapaliła się sąsiednia wieś, Upiłka. Spłonęło osiem gospodarstw, prawie pół wsi. Następnego dnia przed południem płonął młody las w nadleśnictwie Eisenbrück, 800 morgów, czyli około dwustu hektarów. Jeszcze tego samego dnia ogień wyszedł z dachu stajni karczmarza Schwedy i zniszczył gospodarstwa Alberta i Johanna Schwedów. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
@@ -193,6 +201,12 @@ Podejrzenie padło na robotnika z Upiłki, Johanna Ernsta Stanislawskiego. Mia�
 W noc po pierwszym pożarze ktoś spotkał go przy pogorzelisku. Stanislawski pytał, kto się spalił. „A Schweda jeszcze stoi?”, dodał. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
 
 Złapano go i w piątek 19 czerwca przywieziono do Upiłki ze związanymi rękami i nogami. Gazeta pisze, że z uśmiechem przyznał się do podpalenia. Zrobił to z zemsty. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_148_257711/page/n1) 28 października sąd przysięgłych w Chojnicach obradował dziewięć godzin. Skazał go na dziesięć lat ciężkiego więzienia za kradzież i za dwa pożary, wsi i lasu. O trzecim obrona dowiodła, że nie mógł go podłożyć. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2) Kto podpalił Schwedów, nie wiemy.
+
+### Nauczyciel i poczta
+
+Na początku 1897 roku otwarto we wsi mały punkt pomocy pocztowej. Drugi powstał w Kiedrowicach. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1) W maju nauczyciel Kanthak został agentem pocztowym, czyli prowadził we wsi pocztę. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_107_264474/page/n4) W lipcu własny punkt pomocy dostała Upiłka. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_162_264647/page/n4)
+
+Kanthak był też urzędnikiem stanu cywilnego i zapisywał burze. [42](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=73) [43](https://www.digitale-sammlungen.de/de/view/bsb12024816?page=39) Naczelnikiem okręgu Borowy Młyn został na początku 1896 roku leśnik Dalchow z Osusznicy. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_006_257365/page/n1)
 
 ### Kapelusz na stole
 
@@ -213,6 +227,10 @@ Skarga w sprawie Johanna i Jakoba Ollików, w druku pruskiego sejmu. [33](htt
 ### Telegraf i deszcz
 
 Od 10 maja 1899 roku poczta we wsi miała telegraf i telefon. W razie wypadku działał także nocą. [34](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=196) We wsi mierzono też codziennie deszcz. [32](https://www.digitale-sammlungen.de/de/view/bsb11855973?page=326) Burze zapisywał w 1897 roku nauczyciel Kanthak. [43](https://www.digitale-sammlungen.de/de/view/bsb12024816?page=39) Był też urzędnikiem stanu cywilnego. [42](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=73)
+
+### Trzech do wyboru
+
+W lipcu 1899 roku ogłoszono, że Pietrzykowo i Borowy Młyn szukają pastora. Miejsce miało być wolne od 1 września. Podstawowa pensja wynosiła 1800 marek. Obie parafie miały razem wskazać trzech kandydatów. Jednego z nich wybierał [konsystorz](https://adamzorib.github.io/czarne/slownik.html#konsystorz). [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) Kogo wybrano, z ogłoszenia się nie dowiemy.
 
 ### Pięć zagród w jedno popołudnie
 
@@ -442,6 +460,12 @@ W 1963 roku zaczęto starania o rozbudowę szkoły. Trzy lata później była
 
 Od 1954 do 1961 roku wieś miała własną [gromadę](https://adamzorib.github.io/czarne/slownik.html#gromada). [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski)) Pracy nadal szukano gdzie indziej. W 1969 roku gazeta pochwaliła brygadę siedmiu młodych murarzy z Borowego Młyna i Upiłki. Byli synami rolników i robotników leśnych. Budowali w **Miastku** i chcieli tam zamieszkać. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69538)
 
+### Czterdzieści minut
+
+W niedzielę 6 marca 1983 roku, kilka minut po północy, zapaliła się w Borowym Młynie stodoła. Najbliższe straże dowiedziały się o tym dopiero po czterdziestu minutach. Zawodowym strażakom w Miastku powiedziano, gdy było już po wszystkim. Gazeta winiła kiepskie telefony. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3774)
+
+Stodoły nie udało się uratować. Spłonęło w niej trzydzieści owiec. Zagrożone były jeszcze trzy budynki. Ochotnicy z okolicy obronili dobytek wart sześć milionów złotych. Pożar zaczął się prawdopodobnie od zwarcia w przewodach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3774)
+
 ### Czterdzieści metrów płotu
 
 Wiosną 1985 roku trzydziestu młodych ludzi postawiło płot przy szkolnym boisku. Miał czterdzieści metrów. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388) Dwa lata później młodzież pomagała budować remizę. We wsi było wtedy sześćdziesięciu członków Związku Młodzieży Wiejskiej, najwięcej w gminie. A na Święcie Ludowym wystąpił kabaret. Nazywał się „Firma Rino”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3839)
@@ -481,6 +505,12 @@ Nad jeziorem Gwiazdy stoi od 2008 roku Leśna Strażnica Tradycji i Patriotyzm
 ![Leśna Strażnica](assets/straznica.webp)
 
 „Tu bëła - je - ji bãdze Polskô”, głosi kamień po lewej. Zdjęcie: YazJazz, CC BY-SA 4.0, Wikimedia Commons. [85](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn_-_Le%C5%9Bna_Stra%C5%BCnica_Tradycji_i_Patriotyzmu.jpg)
+
+### Groby i ruiny
+
+W 1982 roku harcerze z Borowego Młyna opiekowali się cmentarzem wojennym w Upiłce. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3685) Jesienią 2020 roku sprzątali tam groby uczniowie z Borowego Młyna. Odwiedzili też groby zasłużonych osób, między innymi nauczycieli. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69202)
+
+Tej samej jesieni koło gospodyń „Borowianki” uporządkowało teren poniżej ruin dawnego kościoła ewangelickiego. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69195)
 
 ### Kamień w lesie
 
@@ -546,9 +576,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 I 1896** — Sąd uniewinnia dwóch ludzi skazanych za cudzą sarnę. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_017_257403/page/n5)
 
+**15 III 1896** — Wóz Lorenza Topki wpada nocą do dołu po torfie. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_065_257569/page/n2)
+
 **7–8 VI 1896** — Dwa pożary niszczą większość Upiłki. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_137_257700/page/n1)
 
 **28 X 1896** — Dziesięć lat ciężkiego więzienia dla podpalacza. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_256_257819/page/n2)
+
+**V 1897** — Nauczyciel Kanthak prowadzi pocztę. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_107_264474/page/n4)
 
 **IX 1897** — Nauczyciel wyjaśnia, skąd wziął się kapelusz zabitego pocztyliona. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1)
 
@@ -557,6 +591,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 III 1899** — Komisja sejmu w Berlinie przyznaje rację Ollikom. [33](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=20)
 
 **10 V 1899** — Telegraf i telefon na poczcie. [34](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=196)
+
+**VII 1899** — Dwie parafie szukają jednego pastora. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1)
 
 **8 VIII 1899** — Pięciu gospodarzy traci w pożarze cały dobytek. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1)
 
@@ -607,6 +643,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1966** — Rozbudowana szkoła ma ósmą klasę. [79](https://zsborowymlyn.pl/historia-szkoly,31,pl)
 
 **8 I 1969** — Gazeta pisze o siedmiu murarzach. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69538)
+
+**6 III 1983** — Pożar stodoły. Straże dowiadują się po czterdziestu minutach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3774)
 
 **1985** — Tablica na szkole. [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
 
@@ -1160,6 +1198,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [Verhandlungen des Reichstages des Norddeutschen Bundes, 1870](https://www.digitale-sammlungen.de/de/view/bsb10518330?page=295) · DE  
    Drugi spis petycji, nr 35, pozycja 4: Giese, były leśniczy z „Upilka, Kreis Schlochau” — Odczyt ze skanu · XII 2026
+
+115. [„Thorner Presse”, Toruń, nr 255, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2) · DE  
+   Relacja ze święta Towarzystwa Gustawa Adolfa w Toruniu: 820 marek dla parafii „Peterkau-Heidemühl” — Odczyt ze skanu · XII 2026
+
+116. [„Der Gesellige”, Grudziądz, nr 6, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_006_257365/page/n1) · DE  
+   Wiadomość urzędowa: leśnik Dalchow z „Ossusnitza” naczelnikiem okręgu Heidemühl w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+117. [„Der Gesellige”, Grudziądz, nr 65, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_065_257569/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 15 marca: wypadek dzierżawcy Lorenza Topki — Odczyt ze skanu · XII 2026
+
+118. [„Der Gesellige”, Grudziądz, nr 70, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_070_257574/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 20 marca: komisja sądowa w Borowym Młynie — Odczyt ze skanu · XII 2026
+
+119. [„Der Gesellige”, Grudziądz, nr 62, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1) · DE  
+   Wiadomość urzędowa: punkty pomocy pocztowej w Heidemühl i Kiedrau „bei Liepnitz” — Odczyt ze skanu · XII 2026
+
+120. [„Der Gesellige”, Grudziądz, nr 107, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_107_264474/page/n4) · DE  
+   Wiadomość urzędowa: nauczyciel Kanthak agentem pocztowym w „Heidemühl (Westpr.)” — Odczyt ze skanu · XII 2026
+
+121. [„Der Gesellige”, Grudziądz, nr 162, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_162_264647/page/n4) · DE  
+   Wiadomość urzędowa: punkt pomocy pocztowej w Upiłce, powiat człuchowski — Odczyt ze skanu · XII 2026
+
+122. [„Der Gesellige”, Grudziądz, nr 165, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) · DE  
+   Ogłoszenie: wolna posada pastora w Pietrzykowie i Borowym Młynie — Odczyt ze skanu · XII 2026
+
+123. [Głos Pomorza, nr 58 z 8 III 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3774) · PL  
+   „Zawodowa straż nie zdążyła”: pożar stodoły w Borowym Młynie w niedzielę po północy — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Głos Pomorza, nr 214 z 29 X 1982](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3685) · PL  
+   Harcerze z Borowego Młyna opiekują się cmentarzem wojennym w Upiłce — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Głos Dziennik Pomorza, 31 X – 1 XI 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69195) · PL  
+   Koło Gospodyń Wiejskich „Borowianki” porządkuje teren poniżej ruin kościoła ewangelickiego — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Głos Dziennik Pomorza, 7–8 XI 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69202) · PL  
+   S. 3: uczniowie z Borowego Młyna sprzątają groby na cmentarzu wojennym w Upiłce — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
