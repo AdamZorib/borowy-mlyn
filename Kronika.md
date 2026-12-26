@@ -234,7 +234,7 @@ W lipcu 1899 roku ogłoszono, że Pietrzykowo i Borowy Młyn szukają pastora
 
 ### Pięć zagród w jedno popołudnie
 
-We wtorek 8 sierpnia 1899 roku po południu wybuchł wielki pożar na wybudowaniach Borowego Młyna. Pięciu gospodarzy straciło cały dobytek. Żaden nie był ubezpieczony. O podpalenie podejrzewano chorego psychicznie człowieka, którego widziano tego dnia w okolicy. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1) Dowodu gazeta nie podała.
+We wtorek 8 sierpnia 1899 roku po południu wybuchł wielki pożar na wybudowaniach Borowego Młyna. Pięciu gospodarzy straciło cały dobytek. Żaden nie był ubezpieczony. O podpalenie podejrzewano chorego psychicznie człowieka, którego widziano tego dnia w okolicy. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1) Dowodu gazeta nie podała. Paliło się tu też wcześniej. W październiku 1892 roku gazeta podała, że chałupnik Schulz stracił stodołę i budynek dla zwierząt. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1)
 
 ### Po kaszubsku
 
@@ -1239,6 +1239,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [„Die Presse”, Toruń, nr 188, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_188_165315/page/n2) · DE  
    Wiadomość o banku ludowym w Borzyszkowach — Odczyt ze skanu · XII 2026
+
+128. [„Der Gesellige”, Grudziądz, nr 244, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1) · DE  
+   Wiadomość z 16 października: pożary w powiecie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
