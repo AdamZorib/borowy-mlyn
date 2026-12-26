@@ -136,7 +136,7 @@ W 1871 roku urzędnicy zapytali mieszkańców, czy umieją czytać i pisać. 
 
 ### Urzędnik pilnuje szkoły
 
-Od 1875 roku katolicką szkołę we wsi sprawdzał urzędnik, naczelnik okręgu Lassmann z Mielna. Przejął to po inspektorze szkolnym z [Debrzna](https://adamzorib.github.io/debrzno/). Robił to przez dwadzieścia sześć lat. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361) [35](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=407)
+Od 1875 roku katolicką szkołę we wsi sprawdzał urzędnik, naczelnik okręgu Lassmann z Mielna. Przejął to po inspektorze szkolnym z Debrzna. Robił to przez dwadzieścia sześć lat. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361) [35](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=407)
 
 ### Strach
 
@@ -514,6 +514,10 @@ W niedzielę 6 marca 1983 roku, kilka minut po północy, zapaliła się w Bo
 
 Stodoły nie udało się uratować. Spłonęło w niej trzydzieści owiec. Zagrożone były jeszcze trzy budynki. Ochotnicy z okolicy obronili dobytek wart sześć milionów złotych. Pożar zaczął się prawdopodobnie od zwarcia w przewodach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3774)
 
+### Konie na mocnych postronkach
+
+W marcu 1983 roku gazeta wydrukowała terminy spędów, czyli dni, w których skupowano zwierzęta od rolników. W Borowym Młynie wyznaczono je na 18 kwietnia, 16 maja i 13 czerwca, na dziesiątą rano. Przedsiębiorstwo z Koszalina chciało kupować cielne jałówki, cielęta, a na eksport także owce i konie rzeźne. Wełna owiec mogła mieć najwyżej centymetr. Konie „powinny być na mocnych postronkach i rozkute”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786) Ile zwierząt przyprowadzono, nie wiemy.
+
 ### Czterdzieści metrów płotu
 
 Wiosną 1985 roku trzydziestu młodych ludzi postawiło płot przy szkolnym boisku. Miał czterdzieści metrów. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388) Dwa lata później młodzież pomagała budować remizę. We wsi było wtedy sześćdziesięciu członków Związku Młodzieży Wiejskiej, najwięcej w gminie. A na Święcie Ludowym wystąpił kabaret. Nazywał się „Firma Rino”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3839)
@@ -541,6 +545,12 @@ W kwietniu 2001 roku w [Koczale](https://adamzorib.github.io/koczala/) ściga�
 ![Szkoła](assets/szkola.webp)
 
 Stary budynek z czerwonej cegły i nowsza część. Zdjęcie: Gdaniec, CC BY-SA 4.0, Wikimedia Commons. [84](https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_szko%C5%82a_1368.jpg)
+
+### Obóz i tenis stołowy
+
+Ostatnie dwa tygodnie wakacji 2005 roku spędzili tu na obozie lekkoatleci z [Przechlewa](https://adamzorib.github.io/przechlewo/). Było ich czternaścioro. Trenowali dwa razy dziennie. W wolnych chwilach plażowali nad jeziorami i jeździli po okolicy na rowerach. „Tylko trochę grymasiliśmy na myśl o porannym rozruchu”, przyznała jedna z zawodniczek. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
+
+W listopadzie 2005 roku w szkolnej sali miał ruszyć cykl turniejów tenisa stołowego dla całej gminy. Urządzał go miejscowy klub Gwiazda. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) W tym samym miesiącu gazeta podała, że dziewczęta z gimnazjum w Borowym Młynie wygrały drużynowy turniej szkół z całego województwa. Rozegrano go w [Debrznie](https://adamzorib.github.io/debrzno/). [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) W tenisa stołowego grano tu już dawniej. Zimą 1985 roku odbyły się we wsi mistrzostwa gminy. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327)
 
 ### Kaszubskie słówka
 
@@ -706,11 +716,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 III 1983** — Pożar stodoły. Straże dowiadują się po czterdziestu minutach. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3774)
 
+**22 III 1983** — Gazeta ogłasza terminy trzech spędów zwierząt. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786)
+
 **1985** — Tablica na szkole. [86](https://commons.wikimedia.org/wiki/File:B%C3%B2rowi_M%C5%82ijn_-_Wojna_Palikowa.jpg)
 
 **28 VI 2000** — Kościół zostaje zabytkiem. [76](https://pl.wikipedia.org/wiki/Borowy_M%C5%82yn_(powiat_bytowski))
 
 **X 2001** — Spotkanie z autorem książki „Czas zła”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72419)
+
+**VIII 2005** — Obóz lekkoatletów z Przechlewa. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956)
+
+**XI 2005** — Gimnazjum wygrywa wojewódzki turniej tenisa stołowego dziewcząt. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
 **2007** — Tablica z nazwiskami w Wierzchocinie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3718)
 
@@ -1327,6 +1343,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [Deutscher Reichsanzeiger, 9 X 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVOBLETJRJ54E3743JYHDSPLEYFDYIUT?issuepage=5) · DE  
    S. 5: Leo Stanislawski będzie się nazywał Staus. — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Głos Pomorza, 22 III 1983, nr 68 (9579)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786) · PL  
+   S. 8: ogłoszenie przedsiębiorstwa z Koszalina, terminarz spędów zwierząt na kwiecień, maj i czerwiec 1983 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Głos Pomorza, 28 II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) · PL  
+   S. 8: mistrzostwa gminy w tenisie stołowym w Borowym Młynie. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+   S. 7: obóz sportowy lekkoatletów z Przechlewa w Borowym Młynie, 14 zawodników. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81964) · PL  
+   S. 12: zaproszenie na Grand Prix Gminy Lipnica w tenisie stołowym, sala Zespołu Szkół w Borowym Młynie, organizator UKS Gwiazda. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) · PL  
+   S. 12: gimnazjada wojewódzka w Debrznie, wśród dziewcząt wygrało gimnazjum w Borowym Młynie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
