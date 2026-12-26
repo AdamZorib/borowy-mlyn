@@ -128,7 +128,7 @@ W 1843 roku katolik Johann Georg Schlumm dostał we wsi stałą posadę nauczy
 
 W grudniu 1864 roku nadleśnictwo Eisenbrück ogłosiło w Berlinie licytację drewna. Wystawiono około sześciuset ściętych sosen i kloców z czterech części lasu. Jedna nazywała się Heidemühl, tak jak Borowy Młyn po niemiecku. Kto chciał obejrzeć drewno, mógł poprosić leśniczego. Większość leżała od niecałego kilometra do prawie czterech kilometrów od Brdy, którą dało się je spławić. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10)
 
-Licytację wyznaczono na 14 grudnia o dziesiątej rano w osadzie Glashütte Eisenbrück. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10) Kto kupił drewno, nie wiemy.
+Licytację wyznaczono na 14 grudnia o dziesiątej rano w osadzie Glashütte Eisenbrück. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFGMEDZOG3OWEKL77VS25R2LZXFEAPJI?issuepage=10) Kto kupił drewno, nie wiemy. „Glashütte” to huta szkła. Jej firmę wykreślono dopiero w 1905 roku. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) Pisze o niej [kronika Rudnik](https://adamzorib.github.io/rudniki/#huta1870).
 
 ### Kanonier z Upiłki
 
@@ -1463,6 +1463,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 161. [Deutscher Reichsanzeiger, 27 XII 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) · DE  
    S. 8: kwoty dla właścicieli z Prądzonki. — Odczyt ze skanu · XII 2026
+
+162. [Deutscher Reichsanzeiger, 20 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VAIREXERWVYZ6Y3LXJ3YZP7QFNFLTMOZ?issuepage=31) · DE  
+   S. 31: wykreślenie tej firmy 3 kwietnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
