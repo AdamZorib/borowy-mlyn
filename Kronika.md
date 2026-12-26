@@ -208,6 +208,10 @@ Pięć lat później kaszubski zapisano już tylko u 733 osób. Przybyło za t
 
 W XX wieku Bernard Sychta zapisał przezwisko mieszkańców parafii: Kukełkowie. Podobno często mówili „kukla” albo „kukełka”. To mały, okrągły bochenek chleba z resztek ciasta. [40](https://archive.org/details/sychta-sgk)
 
+### Medal dla kowala
+
+W październiku 1912 roku kowal August Falk z Borowego Młyna dostał medal za ratowanie życia. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1) Kogo uratował, gazeta nie napisała.
+
 ### Kamień młyński na szyi
 
 Przed 1914 rokiem językoznawca Friedrich Lorentz zapisywał słowo w słowo, jak ludzie mówią po kaszubsku. Dwie bajki ma z Borowego Młyna. Jeden gospodarz, około trzydziestu lat, opowiedział mu bajkę o silnym parobku. [38](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
@@ -521,6 +525,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 VIII 1899** — Pięciu gospodarzy traci w pożarze cały dobytek. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1)
 
 **1 XII 1905** — 1072 osoby mówią po kaszubsku. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+
+**X 1912** — Medal dla kowala Falka. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1)
 
 **1914** — Początek budowy kościoła. [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
 
@@ -1098,6 +1104,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [„Der Gesellige”, Grudziądz, nr 188, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 10 sierpnia: pożar u pięciu gospodarzy — Odczyt ze skanu · XII 2026
+
+109. [„Die Presse”, Toruń, nr 245, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1) · DE  
+   Lista odznaczonych. Wśród nich kowal August Falk z Borowego Młyna — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
