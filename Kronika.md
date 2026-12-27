@@ -194,7 +194,7 @@ W październiku 1884 roku urzędowa gazeta z Berlina podała, że król odzna
 
 ### „Z tęsknotą w sercu”
 
-Niektórzy ewangelicy mieli do pastora ponad trzy pruskie [mile](https://adamzorib.github.io/czarne/slownik.html#mila). Byli tak biedni, że na plebanię nie mogli dać nic. [26](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185) W 1885 roku dostali własną parafię. Pastora mieli wspólnego z [Pietrzykowem](https://adamzorib.github.io/pietrzykowo/). [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) W 1887 roku Towarzystwo Gustawa Adolfa, które wspierało ubogie parafie ewangelickie, przyznało tej parafii 820 marek. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2)
+Niektórzy ewangelicy mieli do pastora ponad trzy pruskie [mile](https://adamzorib.github.io/czarne/slownik.html#mila). Byli tak biedni, że na plebanię nie mogli dać nic. [26](https://www.digitale-sammlungen.de/de/view/bsb11892185?page=185) W 1885 roku dostali własną parafię. Pastora mieli wspólnego z [Pietrzykowem](https://adamzorib.github.io/pietrzykowo/). [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242) Pierwszy, Langhans, przyszedł jednak [dopiero w 1887 roku](https://adamzorib.github.io/pietrzykowo/#mile). W 1887 roku Towarzystwo Gustawa Adolfa, które wspierało ubogie parafie ewangelickie, przyznało tej parafii 820 marek. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_255_153251/page/n2)
 
 Kościoła nie mieli nadal. Modlili się w klasie szkolnej. W 1892 roku pismo ewangelickie podało, że trwa to już dwadzieścia cztery lata. Wielu umarło „z tęsknotą w sercu za własnym domem Bożym”. Na budowę leżało już ponad piętnaście tysięcy marek. O dar od króla kazano jeszcze poczekać. [29](https://www.digitale-sammlungen.de/de/view/bsb11529006?page=148) Kościół poświęcono jednak już w listopadzie 1892 roku. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2) Był pierwszy we wsi. [31](https://www.digitale-sammlungen.de/de/view/bsb11865195?page=1029)
 
@@ -298,7 +298,7 @@ Od 10 maja 1899 roku poczta we wsi miała telegraf i telefon. W razie wypadku
 
 ### Trzech do wyboru
 
-W lipcu 1899 roku ogłoszono, że Pietrzykowo i Borowy Młyn szukają pastora. Miejsce miało być wolne od 1 września. Podstawowa pensja wynosiła 1800 marek. Obie parafie miały razem wskazać trzech kandydatów. Jednego z nich wybierał [konsystorz](https://adamzorib.github.io/czarne/slownik.html#konsystorz). [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) Kogo wybrano, z ogłoszenia się nie dowiemy.
+W lipcu 1899 roku ogłoszono, że Pietrzykowo i Borowy Młyn szukają pastora. Miejsce miało być wolne od 1 września. Podstawowa pensja wynosiła 1800 marek. Obie parafie miały razem wskazać trzech kandydatów. Jednego z nich wybierał [konsystorz](https://adamzorib.github.io/czarne/slownik.html#konsystorz). [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_165_259410/page/n1) Kogo wybrano, z ogłoszenia się nie dowiemy. Najpewniej był to Westphal. W marcu 1900 roku był już [pastorem w Pietrzykowie](https://adamzorib.github.io/pietrzykowo/#pastor1899).
 
 ### Pięć zagród w jedno popołudnie
 
