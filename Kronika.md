@@ -120,6 +120,10 @@ Nazwy wsi gazety nie podały, tylko pierwszą literę. Pewne jest jedno: działo
 
 Marianna Jesewska była wdową po karczmarzu Rudniku i wyszła za mąż po raz drugi. W 1862 roku napisała do sejmu. Pierwszemu mężowi odebrano kiedyś na pewien czas połów na jeziorze Długim. Chciała za to sto talarów. [14](https://www.digitale-sammlungen.de/de/view/bsb10517786?page=82) Odpowiedzi nie znamy.
 
+### Dno jeziora na łąki
+
+Latem 1862 roku gazeta z Gdańska napisała, że w powiecie człuchowskim obniżono wodę w jeziorach, żeby zyskać łąki. Wymieniła zwłaszcza jezioro Piren, które należało do sąsiednich Kiedrowic. Zyskano około pięciuset [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) dna, czyli ponad sto dwadzieścia hektarów. Osuszono przy tym osiemset mórg bagien i część z nich też zamieniono w łąki. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573322/page/n1) Jak to jezioro nazywa się dzisiaj, nie wiemy.
+
 ### Nauczyciel na dwie wsie
 
 W 1843 roku katolik Johann Georg Schlumm dostał we wsi stałą posadę nauczyciela. [10](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=301) W 1863 roku władze szukały ewangelika na „posadę wędrownego nauczyciela”. Miał uczyć na zmianę w Borowym Młynie i w Lipnicy. Dwa lata później posada znów była wolna. [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82) [16](https://www.digitale-sammlungen.de/de/view/bsb10014937?page=107)
@@ -685,6 +689,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **12 XII 1859** — Leśnik Giese wysyła do sejmu 144 strony. [13](https://www.digitale-sammlungen.de/de/view/bsb10517773?page=277)
 
 **III 1862** — Gazety opisują samozwańczy sąd nad nauczycielem, gdzieś na północy powiatu. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJL5QVCKVGIFFTV3MCXMGS55WPZBECTO?issuepage=6)
+
+**VIII 1862** — Gazeta pisze o łąkach na dnie obniżonych jezior. [170](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573322/page/n1)
 
 **1863** — Wolna posada wędrownego nauczyciela. [15](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=82)
 
@@ -1532,6 +1538,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 169. [„Thorner Presse”, Toruń, nr 49, luty 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 22 lutego: „Bewaldung von Oedländereien”. — Odczyt ze skanu · XII 2026
 
+170. [„Danziger Zeitung”, nr 1426, 2 VIII 1862, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573322/page/n1) · DE  
+   Przegląd wiadomości o rolnictwie w prowincji: obniżone jeziora w powiecie człuchowskim, wśród nich jezioro Piren gminy Kiedrau. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Część gazet i starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O sporze o granicę w 1920 roku nie znaleźliśmy żadnego zapisu z tamtych dni. Nie czytaliśmy książek B. Reszki i ks. H. Cyrzana ani wspomnień drukowanych w piśmie „Naji Gòchë”. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Część gazet i starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O sporze o granicę w 1920 roku nie znaleźliśmy żadnego zapisu z tamtych dni. Nie czytaliśmy książek B. Reszki i ks. H. Cyrzana ani wspomnień drukowanych w piśmie „Naji Gòchë”. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Borowego Młyna, w: Ziemia Czarne, https://adamzorib.github.io/borowy-mlyn/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
