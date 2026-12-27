@@ -224,6 +224,10 @@ O całym powiecie zapisał, że chleb piecze się z suszonych i zmielonych zi
 
 Jesienią 1890 roku urzędowa gazeta ogłosiła scalanie pól w sąsiednich wsiach, między innymi w Prądzonce, Kiedrowicach i Mielnie. Cel był zapisany wprost: na tych polach miał wyrosnąć las. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) W grudniu ten sam urząd podał odszkodowania dla właścicieli. Adalbert von Pluto-Prondzinski z Prądzonki miał dostać 8361 marek, a August Josef von Prondzinski 7656. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Pieniądze pochodziły ze scalania pól w Prądzonce i okolicy. Za co dokładnie je przyznano, lista nie mówi.
 
+### Sto osób na saksy
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Borowego Młyna jeździło równo sto osób. Z sąsiednich Kiedrowic wyjeżdżało pięćdziesiąt, z Prądzony dwadzieścia, z Prądzonki czternaście. [168](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Kościół w urodziny Lutra
 
 10 listopada 1892 roku ewangelicy z Borowego Młyna poświęcili swój kościół. To dzień urodzin Marcina Lutra. Wierni mieszkali w osiemnastu miejscowościach, wśród polskich katolików. Dotąd modlili się w ciasnej izbie katolickiej szkoły. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2)
@@ -1517,6 +1521,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 167. [Dziennik Bałtycki, dodatek „Norda”, 15 I 1999](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72541) · PL  
    S. 10: „U naszych ziomków za oceanem”, podróż naukowców do Kaszubów w Kanadzie. — Tekst rozpoznany maszynowo · XII 2026
+
+168. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Heidemühl, 1329 mieszkańców, 100 wyjeżdżających, 7,5 procent. Obok Kiedrowice, Prądzonka i Prądzona. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
