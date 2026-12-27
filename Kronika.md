@@ -222,6 +222,8 @@ O całym powiecie zapisał, że chleb piecze się z suszonych i zmielonych zi
 
 ### Las zamiast pola
 
+W lutym 1889 roku gazeta z Torunia podała, że państwo chce kupić nieużytki na północy powiatu i zasadzić tam las. Były to wrzosowiska długie i szerokie na całe mile. Urzędnicy rozmawiali już z właścicielami w kilku miejscowościach, ale w których, gazeta nie napisała. Gdyby się udało, byłoby to „błogosławieństwo dla całej okolicy”. [169](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1)
+
 Jesienią 1890 roku urzędowa gazeta ogłosiła scalanie pól w sąsiednich wsiach, między innymi w Prądzonce, Kiedrowicach i Mielnie. Cel był zapisany wprost: na tych polach miał wyrosnąć las. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) W grudniu ten sam urząd podał odszkodowania dla właścicieli. Adalbert von Pluto-Prondzinski z Prądzonki miał dostać 8361 marek, a August Josef von Prondzinski 7656. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IMEXTSSTOK7FHP2FDO5JMUOFPRODZKDC?issuepage=8) Pieniądze pochodziły ze scalania pól w Prądzonce i okolicy. Za co dokładnie je przyznano, lista nie mówi.
 
 ### Sto osób na saksy
@@ -711,6 +713,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1885** — Parafia ewangelicka, z pastorem wspólnym z Pietrzykowem. [25](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=242)
 
 **I 1888** — Ewangelicy dostają dwa dzwony od cesarza. [131](https://www.deutsche-digitale-bibliothek.de/newspaper/item/STXS2QHM7TPV5IOTNJSCOQPK56NV2FYO?issuepage=17)
+
+**II 1889** — Gazeta pisze, że państwo chce kupić wrzosowiska i zasadzić las. [169](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1)
 
 **10 XI 1892** — Poświęcenie kościoła ewangelickiego. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/75IRSALPGMSYTGR7LG43F5PYDOKCIGKF?issuepage=2)
 
@@ -1524,6 +1528,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 168. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Heidemühl, 1329 mieszkańców, 100 wyjeżdżających, 7,5 procent. Obok Kiedrowice, Prądzonka i Prądzona. — Odczyt ze skanu · XII 2026
+
+169. [„Thorner Presse”, Toruń, nr 49, luty 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_049_154166/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 22 lutego: „Bewaldung von Oedländereien”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
