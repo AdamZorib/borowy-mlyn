@@ -12,7 +12,7 @@ Stary młyn, zwany prądzońskim, był zrujnowany. Starosta z Człuchowa, Andrz
 
 Bracia zbudowali młyn od fundamentu, w nowym miejscu. „Od początku świata” żaden młyn tam nie stał, czytamy w przywileju. 18 grudnia 1492 roku Górski dał im ten młyn na zawsze, z prawem do dziedziczenia. Do niego staw, łąki, trzy [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi i wolne łowienie ryb w jeziorze. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Zapisano je jako „Quesden”. To dzisiejsze jezioro Gwiazdy, które jeszcze na mapie z 1940 roku nazywa się *Quesensee*. [81](http://igrek.amzp.pl/TK25_2069)
 
-Osiem wsi musiało odtąd wozić zboże do braci, między innymi Prądzona, [Łąkie](https://adamzorib.github.io/lakie/), Lipnica i [Brzeźno](https://adamzorib.github.io/brzezno-szlacheckie/). Za młyn bracia płacili zamkowi osiem starych marek rocznie. Dostali też osobliwą wolność: nie musieli nosić worków. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Osiem wsi musiało odtąd wozić zboże do braci, między innymi Prądzona, Łąkie, Lipnica i [Brzeźno](https://adamzorib.github.io/brzezno-szlacheckie/). Za młyn bracia płacili zamkowi osiem starych marek rocznie. Dostali też osobliwą wolność: nie musieli nosić worków. [1](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![„Zwe brueder, mit Namen Michel und Matthias”](assets/mlyn-1492.webp)
 
@@ -163,6 +163,12 @@ Ziemia była licha, a do pastora i do dworca daleko. Wieś przeszła tyfus. Po
 ### Stu umiało pisać
 
 W 1871 roku urzędnicy zapytali mieszkańców, czy umieją czytać i pisać. Dzieci do dziesięciu lat liczono osobno. Starszych osób było 532. Umiało sto, nie umiało czterysta dziewiętnaście. O trzynastu nic nie zapisano. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+
+### Biskup przejeżdża przez wieś
+
+W sobotę 5 czerwca 1875 roku do Borzyszków przyjechał biskup pomocniczy Jeschke z Pelplina. Ostatni raz biskup był tam siedemnaście lat wcześniej. Na granicy parafii czekało na niego wiele wozów. Mowę powitalną powiedział „były poseł do sejmu pan Ruc z Osusznicy”, czyli najpewniej Johann Rutz. We wsiach po drodze stały bramy z zieleni i kwiatów. Państwo pruskie spierało się wtedy z Kościołem katolickim. W samych Borzyszkowach żandarmi nie pozwolili na uroczysty pochód. Ludzie szli więc przez wieś w milczeniu, tylko z krzyżem. Procesja z pannami w bieli ruszyła dopiero na cmentarzu przy kościele. [171](https://polona.pl/preview/826d31de-5300-4c28-8e5f-db95fa498cfa) Bierzmowano 2218 osób. [173](https://polona.pl/preview/6892fadd-d441-4df9-ae1e-c1d710768747)
+
+W poniedziałek po południu pojechał dalej, przez Prądzonę, „Borowe” i Wierzchocinę. „Borowe” to najpewniej Borowy Młyn. „Lud klękał przed chatami”, ozdobionymi wieńcami, i wołał: „niech żyje nasz pasterz”. Opisał to w „Pielgrzymie” ktoś z parafii, zachwycony gościem. [171](https://polona.pl/preview/826d31de-5300-4c28-8e5f-db95fa498cfa) Według planu wieczorem miał być w [Koczale](https://adamzorib.github.io/koczala/#biskup1875). [172](https://polona.pl/preview/5dc383c7-a8aa-406c-9205-c5acc426c6ae)
 
 ### Urzędnik pilnuje szkoły
 
@@ -317,6 +323,10 @@ W 1905 roku w gminie mieszkało 1331 osób, razem z Upiłką, Wierzchociną
 Pięć lat później kaszubski zapisano już tylko u 733 osób. Przybyło za to katolików, którzy podali niemiecki: z dwudziestu jeden do stu siedemdziesięciu czterech. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [37](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Nikt nowy raczej nie przyjechał, bo mieszkańców nawet trochę ubyło. Najpewniej inaczej pytano albo inaczej zapisywano.
 
 W XX wieku Bernard Sychta zapisał przezwisko mieszkańców parafii: Kukełkowie. Podobno często mówili „kukla” albo „kukełka”. To mały, okrągły bochenek chleba z resztek ciasta. [40](https://archive.org/details/sychta-sgk)
+
+### Strajk w szkole
+
+Jesienią 1906 roku polskie dzieci w Prusach Zachodnich nie chciały uczyć się religii po niemiecku. 15 listopada „Gazeta Grudziądzka” wymieniła wsie, z których nadeszły nowe wiadomości o strajku. Z powiatu człuchowskiego był na liście tylko Borowy Młyn. [174](https://polona.pl/preview/57d0d6a4-60f5-43c7-91ed-3a919440f36d) Ile dzieci strajkowało i jak długo, gazeta nie podała. Strajkowało też pobliskie [Łąkie](https://adamzorib.github.io/lakie/#strajk1906).
 
 ### Sprzedali i wyjechali
 
@@ -706,6 +716,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1875** — Szkołę katolicką zaczyna nadzorować urzędnik z Mielna. [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=361)
 
+**7 VI 1875** — Biskup Jeschke przejeżdża przez „Borowe”, najpewniej Borowy Młyn. [171](https://polona.pl/preview/826d31de-5300-4c28-8e5f-db95fa498cfa)
+
 **III 1877** — Gazety piszą o otwartym grobie dziecka. [20](https://www.digitale-sammlungen.de/de/view/bsb11351329?page=308)
 
 **IX 1877** — Trzy tysiące marek dla chorych na tyfus. [22](https://www.digitale-sammlungen.de/de/view/bsb11325290?page=751)
@@ -749,6 +761,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 VIII 1899** — Pięciu gospodarzy traci w pożarze cały dobytek. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_188_259433/page/n1)
 
 **1 XII 1905** — 1072 osoby mówią po kaszubsku. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+
+**XI 1906** — Gazeta podaje, że dzieci strajkują w szkole. [174](https://polona.pl/preview/57d0d6a4-60f5-43c7-91ed-3a919440f36d)
 
 **X 1912** — Kowal August Falk dostaje medal za ratowanie życia. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_245_166743/page/n1)
 
@@ -1540,6 +1554,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 170. [„Danziger Zeitung”, nr 1426, 2 VIII 1862, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573322/page/n1) · DE  
    Przegląd wiadomości o rolnictwie w prowincji: obniżone jeziora w powiecie człuchowskim, wśród nich jezioro Piren gminy Kiedrau. — Odczyt ze skanu · XII 2026
+
+171. [„Pielgrzym”, Pelplin, 24 VI 1875](https://polona.pl/preview/826d31de-5300-4c28-8e5f-db95fa498cfa) · PL  
+   S. 203: list z Borzyszków o wizycie biskupa Jeschkego 5–7 czerwca, o zakazie pochodu i o drodze przez Prądzonę, „Borowe” i Wierzchocinę. — Odczyt ze skanu · I 2027
+
+172. [„Pielgrzym”, Pelplin, 20 V 1875](https://polona.pl/preview/5dc383c7-a8aa-406c-9205-c5acc426c6ae) · PL  
+   Obraz 4: plan podróży biskupa pomocniczego Jeschkego po dekanacie człuchowskim i kamieńskim, dzień po dniu. — Odczyt ze skanu · I 2027
+
+173. [„Pielgrzym”, Pelplin, 1 VII 1875](https://polona.pl/preview/6892fadd-d441-4df9-ae1e-c1d710768747) · PL  
+   Obraz 4, „Z dyecezyi”: liczby bierzmowanych w Człuchowie, Gwieździnie, Konarzynach, Borzyszkowach, Koczale, Czarnem, Debrznie i innych parafiach. — Odczyt ze skanu · I 2027
+
+174. [„Gazeta Grudziądzka”, 15 XI 1906](https://polona.pl/preview/57d0d6a4-60f5-43c7-91ed-3a919440f36d) · PL  
+   S. 2: lista wsi, w których strajkują dzieci; z powiatu człuchowskiego Borowy Młyn. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
