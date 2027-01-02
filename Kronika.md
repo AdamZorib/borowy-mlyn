@@ -156,6 +156,8 @@ W lutym 1872 roku sejm głosował nad ustawą o nadzorze nad szkołami. Inspe
 
 Przemówienia Rutza nie znaleźliśmy. W 1873 roku na jego miejsce wystawiono kogoś innego i wybory wygrali przeciwnicy. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AY26X3H2NCQDVKFOIKFLBBC22N4JANQO?issuepage=1) [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6HYS2CGO4UGLNHBLM32OCPTK62JQS6BB?issuepage=2) W 1890 roku majątek w Osusznicy należał do Johanna Josepha Rutza. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z2SXSE3BSGQA7Q6TJG63XWWMFJQKAA7G?issuepage=12) Rok później właściciel majątku Rutz z Osusznicy był ławnikiem w Człuchowie, w sądzie do spraw nowych rent. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Czy to dawny poseł, czy ktoś z rodziny, nie wiemy.
 
+Księga adresowa wydana w 1903 roku nie podaje już Rutzów. Osusznica razem z Rutzenwalde należała wtedy do państwowych lasów, a gospodarzył tam leśnik Dalchow. Było to 816 hektarów, ale las zajmował tylko 250. Trzymano tam 154 sztuki bydła i 480 owiec. [175](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
 ## 1871–1918 · Czternaście tysięcy w czternaście dni
 
 Ziemia była licha, a do pastora i do dworca daleko. Wieś przeszła tyfus. Potem katolicy sami zebrali pieniądze na kościół. [23](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) [45](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_287_266016)
@@ -1566,6 +1568,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 174. [„Gazeta Grudziądzka”, 15 XI 1906](https://polona.pl/preview/57d0d6a4-60f5-43c7-91ed-3a919440f36d) · PL  
    S. 2: lista wsi, w których strajkują dzieci; z powiatu człuchowskiego Borowy Młyn. — Odczyt ze skanu · I 2027
+
+175. [Westpreussisches Güter-Adressbuch, Szczecin 1903, s. 144–145](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) · DE  
+   Ossusnitza z Rutzenwalde: skarb leśny, leśnik Dalchow, 816 ha, zwierzęta. Liczby są na stronie lewej, nazwiska na prawej. Przedmowa jest z listopada 1902 roku, więc liczby nie są młodsze. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
